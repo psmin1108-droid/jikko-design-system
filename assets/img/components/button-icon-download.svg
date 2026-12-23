@@ -1,0 +1,12 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Figma "icon / feathericons / download" : 세 개의 벡터를 Figma 좌표 그대로 배치 -->
+<svg x="2.917" y="11.25" width="14.1667" height="5.83333" viewBox="0 0 14.1667 5.83333" fill="none" overflow="visible">
+<path d="M13.3333 0.833333V3.61111C13.3333 3.97947 13.187 4.33274 12.9265 4.5932C12.6661 4.85367 12.3128 5 11.9444 5H2.22222C1.85387 5 1.5006 4.85367 1.24013 4.5932C0.979662 4.33274 0.833333 3.97947 0.833333 3.61111V0.833333" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#21272A"/>
+</svg>
+<svg x="5.694" y="7.774" width="8.61111" height="5.13889" viewBox="0 0 8.61111 5.13889" fill="none" overflow="visible">
+<path d="M0.833333 0.833333L4.30556 4.30556L7.77778 0.833333" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#21272A"/>
+</svg>
+<svg x="9.167" y="2.917" width="1.66667" height="10" viewBox="0 0 1.66667 10" fill="none" overflow="visible">
+<path d="M0.833333 9.16667V0.833333" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#21272A"/>
+</svg>
+</svg>

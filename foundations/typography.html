@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/typography.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Typography · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Typography</span>
+      </nav>
+      <h1>Typography</h1>
+      <p class="doc-desc">Typography는 텍스트의 시각적 일관성과 가독성을 유지하며, 사용자가 브랜드와 상호작용하는 데 중요한 역할을 합니다. 서체, 굵기, 자간 등 타이포그래픽 요소를 디자인 토큰으로 정의하여 작업의 효율성과 일관성을 높입니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Typeface</h2>
+        <p>직코의 모든 UI 는 Pretendard 한 가지 서체를 씁니다. 위계는 크기와 굵기로만 만듭니다.</p>
+        <div class="stage stage--left">
+          <p class="fd-type-hero">경험은 더 <em>직관적</em>으로,<br>변화는 더 <em>선명</em>하게</p>
+        </div>
+        <p class="stage-caption">Pretendard ExtraBold 48px · line-height 1.4 · 자간 −2%</p>
+        <div class="fd-download">
+          <strong>Pretendard Download</strong>
+          <a href="https://cactus.tistory.com/306" target="_blank" rel="noopener">Link</a>
+        </div>
+        <pre class="code"><code>font-family: var(--font-sans);
+/* "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+   "Apple SD Gothic Neo", "Malgun Gothic", sans-serif */</code></pre>
+      </section>
+
+      <section class="doc-section">
+        <h2>Type scale</h2>
+        <p>Figma 의 타입 스케일 표입니다. 표는 글자 크기만 정의하며, Heading 1 과 Tablet · Mobile 열은 아직 정해지지 않았습니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead>
+            <tbody>
+              <tr><td>Heading 1</td><td>-</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 2</td><td>40px</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 3</td><td>28px</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 4</td><td>24px</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 5</td><td>22px</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 6</td><td>20px</td><td>-</td><td>-</td></tr>
+              <tr><td>Heading 7</td><td>14px</td><td>-</td><td>-</td></tr>
+              <tr><td>Body 1</td><td>16px</td><td>-</td><td>-</td></tr>
+              <tr><td>Body 2</td><td>14px</td><td>-</td><td>-</td></tr>
+              <tr><td>Caption 1</td><td>13px</td><td>-</td><td>-</td></tr>
+              <tr><td>Caption 2</td><td>11px</td><td>-</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Specimen</h2>
+        <p>각 스타일을 실제 크기로 보여 줍니다. 굵기와 행간은 스케일 표에 없는 값이라, 아래 견본은 Figma 문서에서 관찰되는 쓰임(제목 Bold · 1.4, 본문 Regular · 1.5)으로 그렸습니다.</p>
+        <div class="fd-specimens">
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 2</b>40px · <code>--fs-heading-2</code></div>
+            <p class="fd-specimen-sample fd-h2">경험은 더 직관적으로</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 3</b>28px · <code>--fs-heading-3</code></div>
+            <p class="fd-specimen-sample fd-h3">변화는 더 선명하게</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 4</b>24px · <code>--fs-heading-4</code></div>
+            <p class="fd-specimen-sample fd-h4">경험은 더 직관적으로, 변화는 더 선명하게</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 5</b>22px · <code>--fs-heading-5</code></div>
+            <p class="fd-specimen-sample fd-h5">경험은 더 직관적으로, 변화는 더 선명하게</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 6</b>20px · <code>--fs-heading-6</code></div>
+            <p class="fd-specimen-sample fd-h6">경험은 더 직관적으로, 변화는 더 선명하게</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Heading 7</b>14px · <code>--fs-heading-7</code></div>
+            <p class="fd-specimen-sample fd-h7">경험은 더 직관적으로, 변화는 더 선명하게</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Body 1</b>16px · <code>--fs-body-1</code></div>
+            <p class="fd-specimen-sample fd-b1">Typography는 텍스트의 시각적 일관성과 가독성을 유지하며, 사용자가 브랜드와 상호작용하는 데 중요한 역할을 합니다.</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Body 2</b>14px · <code>--fs-body-2</code></div>
+            <p class="fd-specimen-sample fd-b2">Typography는 텍스트의 시각적 일관성과 가독성을 유지하며, 사용자가 브랜드와 상호작용하는 데 중요한 역할을 합니다.</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Caption 1</b>13px · <code>--fs-caption-1</code></div>
+            <p class="fd-specimen-sample fd-c1">서체, 굵기, 자간 등 타이포그래픽 요소를 디자인 토큰으로 정의합니다.</p>
+          </div>
+          <div class="fd-specimen">
+            <div class="fd-specimen-meta"><b>Caption 2</b>11px · <code>--fs-caption-2</code></div>
+            <p class="fd-specimen-sample fd-c2">서체, 굵기, 자간 등 타이포그래픽 요소를 디자인 토큰으로 정의합니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Weight</h2>
+        <p>Figma 파일에서 쓰이는 굵기는 다섯 가지입니다.</p>
+        <div class="stage stage--left">
+          <div class="fd-weights">
+            <div class="fd-weight" style="font-weight:var(--fw-light)">직코 Aa<span>Light · 300 · <code>--fw-light</code></span></div>
+            <div class="fd-weight" style="font-weight:var(--fw-regular)">직코 Aa<span>Regular · 400 · <code>--fw-regular</code></span></div>
+            <div class="fd-weight" style="font-weight:var(--fw-medium)">직코 Aa<span>Medium · 500 · <code>--fw-medium</code></span></div>
+            <div class="fd-weight" style="font-weight:var(--fw-bold)">직코 Aa<span>Bold · 700 · <code>--fw-bold</code></span></div>
+            <div class="fd-weight" style="font-weight:var(--fw-extrabold)">직코 Aa<span>ExtraBold · 800 · <code>--fw-extrabold</code></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>자간 · 행간</h2>
+        <p>자간과 행간은 Figma 에 토큰으로 등록되어 있지 않습니다. 아래 값은 Foundation 문서의 텍스트에 공통으로 적용된 값입니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>항목</th><th>값</th><th>CSS variable</th><th>적용</th></tr></thead>
+            <tbody>
+              <tr><td>자간</td><td>−2% (글자 크기 기준)</td><td><code>--ls-default</code></td><td>모든 크기</td></tr>
+              <tr><td>행간</td><td>1.4</td><td><code>--lh-heading</code></td><td>제목, 레이블, 한 줄 문자열</td></tr>
+              <tr><td>행간</td><td>1.5</td><td><code>--lh-body</code></td><td>여러 줄 본문</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

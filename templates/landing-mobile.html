@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="templates/landing-mobile.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing Page · Mobile · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <style>
+    .jt-phone { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 40px; margin: 0 0 24px; }
+    .jt-phone .device { flex: none; }
+    .jt-phone iframe { display: block; width: 375px; max-width: 100%; height: 720px; border: 0; }
+    .jt-phone-side { flex: 1 1 280px; min-width: 0; }
+    .jt-phone-side a { font-weight: 600; }
+  </style>
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Templates</a><span aria-hidden="true">›</span><span>Landing Page · Mobile</span>
+      </nav>
+      <h1>Landing Page · Mobile</h1>
+      <p class="doc-desc">워크숍 · 강의 상세 랜딩의 모바일 템플릿입니다. PC 템플릿과 같은 파일이 375px 시안의 배치로 바뀝니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>미리보기</h2>
+        <div class="jt-phone">
+          <div class="device"><iframe src="preview/landing.html" title="랜딩 페이지 모바일 템플릿 미리보기 (375px)" loading="lazy"></iframe></div>
+          <div class="jt-phone-side">
+            <p>PC 템플릿과 <strong>같은 파일</strong>입니다. 너비가 1024px 보다 좁으면 모바일 시안의 배치로 바뀝니다. 왼쪽 화면은 375px 너비로 띄운 실제 페이지이고, 안에서 스크롤할 수 있습니다.</p>
+            <p><a href="preview/landing.html" target="_blank" rel="noopener">새 창에서 열기 ↗</a> <span class="muted">(창 너비를 줄이면 모바일 배치가 된다)</span></p>
+            <div class="callout"><strong>하단 고정 CTA</strong> 시안에는 화면 아래 고정 버튼 자리(375×88)가 빈 영역으로만 잡혀 있습니다. 디자인이 정해지지 않아 만들지 않았습니다.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>구조</h2>
+        <p>모바일은 한 줄로 쌓입니다. PC 와 순서가 다른 곳은 PurchaseCard(히어로 바로 아래)와 CTA Card(FAQ 뒤)입니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>#</th><th>영역</th><th>블록</th><th>Mobile 배치</th></tr></thead>
+            <tbody>
+            <tr><td>1</td><td>GNB</td><td><code>.jt-gnb</code></td><td>사이트 공통 헤더 (로고 + 햄버거)</td></tr>
+            <tr><td>2</td><td>Hero</td><td><code>.jt-hero</code></td><td>썸네일 → 제목 → 메타 3줄</td></tr>
+            <tr><td>3</td><td>PurchaseCard</td><td><code>.jt-purchase</code></td><td>히어로 바로 아래 요약 블록 (버튼 없음)</td></tr>
+            <tr><td>4</td><td>StickyTabs</td><td><code>.jt-tabs</code></td><td>같은 탭, 가로 스크롤</td></tr>
+            <tr><td>5</td><td>프로그램 정보</td><td><code>.jt-section-title</code></td><td>SectionTitle (eyebrow PROGRAM)</td></tr>
+            <tr><td>6</td><td>└ NoticeBar</td><td><code>.jt-noticebar</code></td><td>2줄 가운데 정렬</td></tr>
+            <tr><td>7</td><td>└ KV 인트로</td><td><code>.jt-kv</code></td><td>375×641, 좌우 꽉 채움</td></tr>
+            <tr><td>8</td><td>└ 혜택 배너</td><td><code>.jt-benefit</code></td><td>좌우 꽉 채움</td></tr>
+            <tr><td>9</td><td>└ 고민 말풍선</td><td><code>.jt-pain</code></td><td>말풍선 제목만</td></tr>
+            <tr><td>10</td><td>└ 특징 포인트</td><td><code>.jt-points</code></td><td>세로 쌓기</td></tr>
+            <tr><td>11</td><td>└ 남는 것 카드</td><td><code>.jt-keep</code></td><td>1열</td></tr>
+            <tr><td>12</td><td>└ 제품 소개</td><td><code>.jt-product</code></td><td>부품은 알약 칩</td></tr>
+            <tr><td>13</td><td>└ 실시간 응대</td><td><code>.jt-live</code></td><td>세로 쌓기</td></tr>
+            <tr><td>14</td><td>커리큘럼</td><td><code>.jt-section-title</code></td><td>SectionTitle (eyebrow CURRICULUM)</td></tr>
+            <tr><td>15</td><td>└ 수업 정보 요약</td><td><code>.jt-classinfo</code></td><td>2×2</td></tr>
+            <tr><td>16</td><td>└ 커리큘럼 PART</td><td><code>.jt-curri</code></td><td>세로 쌓기</td></tr>
+            <tr><td>17</td><td>└ 팁 배너</td><td><code>.jt-tip</code></td><td>세로 카드</td></tr>
+            <tr><td>18</td><td>└ 플랫폼 소개 피처</td><td><code>.jt-platform</code></td><td>번호 없음</td></tr>
+            <tr><td>19</td><td>└ 접속 안내</td><td><code>.jt-access</code></td><td>3줄 안내</td></tr>
+            <tr><td>20</td><td>일정 정보</td><td><code>.jt-section-title</code></td><td>동일</td></tr>
+            <tr><td>21</td><td>└ 일정 카드</td><td><code>.jt-schedule</code></td><td>바깥 카드 없음</td></tr>
+            <tr><td>22</td><td>└ 진행 과정</td><td><code>.jt-process</code></td><td>6단계 타임라인</td></tr>
+            <tr><td>23</td><td>└ 준비물 카드</td><td><code>.jt-prep</code></td><td>1열 (문구 다름)</td></tr>
+            <tr><td>24</td><td>자주 묻는 질문</td><td><code>.jt-faq</code></td><td>섹션 배경 gray-100</td></tr>
+            <tr><td>25</td><td>유의사항 및 환불 규정</td><td><code>.jt-terms</code></td><td>환불 → 유의사항</td></tr>
+            <tr><td>26</td><td>CTA Card</td><td><code>.jt-cta</code></td><td>FAQ 와 유의사항 <strong>사이</strong>, 버튼 2개</td></tr>
+            <tr><td>27</td><td>Footer</td><td><code>.jt-footer</code></td><td>1단</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>PC 와 다른 규격</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>항목</th><th>PC</th><th>Mobile</th></tr></thead>
+            <tbody>
+            <tr><td>캔버스</td><td>1920px (콘텐츠 1140)</td><td>375px</td></tr>
+            <tr><td>좌우 여백</td><td>컨테이너 가운데 정렬</td><td>16px (GNB · Footer 20px)</td></tr>
+            <tr><td>GNB</td><td>98px</td><td>56px</td></tr>
+            <tr><td>Hero</td><td>560px · 2단</td><td>약 577px · 1단 · 패딩 20 16 40 · 간격 32</td></tr>
+            <tr><td>StickyTabs</td><td>64px · 간격 32 · 15px</td><td>48px · 간격 20 · 14px · 가로 스크롤</td></tr>
+            <tr><td>PurchaseCard</td><td>320px 고정 카드</td><td>요약 블록 · 패딩 24 16 32</td></tr>
+            <tr><td>섹션 여백</td><td>섹션 사이 100 + 선 + 100</td><td>섹션마다 패딩 60 16 · 선은 프로그램 정보 → 커리큘럼 사이에만</td></tr>
+            <tr><td>모듈 사이</td><td>100px</td><td>100px</td></tr>
+            <tr><td>SectionTitle</td><td>40px Bold · 콘텐츠까지 40</td><td>28px Bold · 콘텐츠까지 24</td></tr>
+            <tr><td>ModuleHeading</td><td>28px Bold · 설명 15px</td><td>26px Bold · 설명 18px Medium</td></tr>
+            <tr><td>본문 글자</td><td>설명 14~16px Regular</td><td>설명 15px Medium</td></tr>
+            <tr><td>카드 radius</td><td>16px</td><td>12px</td></tr>
+            <tr><td>꽉 채우는 블록</td><td>없음</td><td>KV 인트로 · 혜택 배너 · FAQ 섹션 배경</td></tr>
+            <tr><td>Footer</td><td>3단 · 흰 배경</td><td>1단 · gray-100 배경 · 패딩 32 20</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>PC 와 다른 내용</h2>
+        <p>시안끼리 내용이 다른 곳은 각 시안을 그대로 따랐습니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>위치</th><th>PC</th><th>Mobile</th></tr></thead>
+            <tbody>
+            <tr><td>프로그램 정보 eyebrow</td><td>없음</td><td>PROGRAM</td></tr>
+            <tr><td>결과물 갤러리</td><td>있음 (빈 슬롯)</td><td>없음</td></tr>
+            <tr><td>PurchaseCard</td><td>일정 선택 · 신청하기 · 공유/알림 · 접기</td><td>요약만. 일정 값은 '11월 14일 (토) or 11월 28일 (토)'</td></tr>
+            <tr><td>고민 말풍선</td><td>제목 + 설명</td><td>제목만</td></tr>
+            <tr><td>실시간 응대 · 컬렉션 eyebrow</td><td>LIVE SUPPORT · COLLECTION</td><td>없음</td></tr>
+            <tr><td>플랫폼 소개 피처 번호</td><td>1~4</td><td>없음</td></tr>
+            <tr><td>준비물 카드 문구</td><td>PC (Window/Mac) · 화면이 큰 PC를 권장합니다 등</td><td>윈도우 PC · 노트북 · Chrome이나 Edge로 접속해요 등</td></tr>
+            <tr><td>준비물 알약 색</td><td>권장/가능 노랑 · 필수 주황</td><td>권장 연노랑+주황 글자 · 가능 노랑 · 필수 브라운</td></tr>
+            <tr><td>FAQ 첫 질문</td><td>…따라갈 수 있나요?</td><td>…할 수 있나요?</td></tr>
+            <tr><td>유의사항 순서</td><td>유의사항 → 환불 규정</td><td>환불 규정 → 유의사항</td></tr>
+            <tr><td>CTA Card</td><td>유의사항 뒤 · 문의 버튼 + 캡션</td><td>FAQ 뒤 · 신청 + 문의 버튼</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+/* JIKKO UI — Dropdown
+   출처: Figma "dropbox_open_single-selected" (580:9008), "My" (682:21781), "My-hover" (682:21802) */
+.jk-dropdown {
+  display: flex; flex-direction: column; gap: 4px;
+  width: 740px; max-width: 100%; margin: 0; padding: 11px; list-style: none;
+  background: var(--bg-base); border: 1px solid var(--border-default); border-radius: var(--radius-8);
+  box-shadow: 0 6px 7px 0 rgba(0, 0, 0, .04);
+  overflow: hidden;
+}
+.jk-dropdown[hidden] { display: none; }
+.jk-dropdown:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 2px; }
+
+.jk-dropdown__item {
+  display: flex; align-items: center; gap: 2px;
+  width: 100%; padding: 8px; border: 0; border-radius: var(--radius-8);
+  background: transparent; color: var(--text-secondary);
+  font-family: var(--font-sans); font-size: 14px; font-weight: 400; line-height: 1.4; letter-spacing: -0.02em;
+  text-align: left; text-decoration: none; cursor: pointer;
+}
+.jk-dropdown__item:hover, .jk-dropdown__item.is-hover { background: var(--bg-surface-subtle); }
+.jk-dropdown__item:focus-visible { outline: 2px solid var(--primary-action); outline-offset: -2px; }
+
+/* active (selected) : 체크 아이콘 16px + Gap 4px */
+.jk-dropdown__item[aria-selected="true"], .jk-dropdown__item.is-active {
+  gap: 4px; background: var(--yellow-100); color: var(--yellow-700);
+}
+.jk-dropdown__item[aria-selected="true"]::before, .jk-dropdown__item.is-active::before {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background: url("../../img/components/dropdown-check.svg") center / 16px 16px no-repeat;
+}
+
+/* ---------- My 메뉴 ---------- */
+.jk-dropdown--menu {
+  gap: 8px; width: 216px; padding: 12px; border: 0;
+  box-shadow: 0 0 22px 0 rgba(77, 77, 77, .08);
+}
+.jk-dropdown__profile { display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: var(--radius-8); }
+.jk-dropdown__avatar {
+  flex: none; display: flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 28px; background: var(--yellow-300);
+  font-size: 15px; font-weight: 600; line-height: 1.48; color: var(--text-secondary);
+}
+.jk-dropdown__profile-text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px; letter-spacing: -0.025em; }
+.jk-dropdown__name { font-size: 14px; font-weight: 600; line-height: 18px; color: var(--text-primary); }
+.jk-dropdown__email { font-size: 12px; font-weight: 500; line-height: 1.4; color: var(--text-tertiary); overflow: hidden; text-overflow: ellipsis; }
+.jk-dropdown__group { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.jk-dropdown--menu .jk-dropdown__item { padding: 8px 12px; font-weight: 500; }

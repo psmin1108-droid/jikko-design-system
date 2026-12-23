@@ -1,0 +1,27 @@
+/* JIKKO UI — Tab
+   출처: Figma component "tab" (324:23804) */
+.jk-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.jk-tab {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  height: 40px; padding: 7px 15px;
+  border: 1px solid var(--border-default); border-radius: 30px;
+  background: transparent; color: var(--text-primary);
+  font-family: var(--font-sans); font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: -0.02em;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.jk-tab:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 2px; }
+
+/* default-hover */
+.jk-tab:hover, .jk-tab.is-hover { background: var(--bg-surface-subtle); border-color: var(--button-secondary-border-default); }
+
+/* active */
+.jk-tab[aria-selected="true"], .jk-tab[aria-current="page"], .jk-tab.is-active {
+  background: var(--button-primary-bg-default); border-color: transparent;
+}
+/* active-hover */
+.jk-tab[aria-selected="true"]:hover, .jk-tab[aria-current="page"]:hover, .jk-tab.is-active:hover, .jk-tab.is-active.is-hover {
+  background: var(--button-primary-bg-hover); border-color: transparent;
+}
+
+.jk-tabpanel[hidden] { display: none; }

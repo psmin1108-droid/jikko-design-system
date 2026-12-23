@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/index.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foundations · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <span>Foundations</span>
+      </nav>
+      <h1>Foundations</h1>
+      <p class="doc-desc">직코 화면을 이루는 기본 값입니다. 색, 글자, 간격, 둥글기, 레이아웃, 아이콘, 패턴 그래픽의 규격을 정의합니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>구성</h2>
+        <p>모든 값은 <code>assets/css/tokens.css</code> 에 CSS 변수로 들어 있습니다. 컴포넌트와 템플릿은 이 변수만 써서 만듭니다.</p>
+        <div class="card-grid">
+          <a class="link-card" href="color.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-ramp"><span style="background:var(--yellow-50)"></span><span style="background:var(--yellow-100)"></span><span style="background:var(--yellow-200)"></span><span style="background:var(--yellow-300)"></span><span style="background:var(--yellow-400)"></span><span style="background:var(--yellow-500)"></span><span style="background:var(--yellow-600)"></span><span style="background:var(--yellow-700)"></span><span style="background:var(--yellow-800)"></span><span style="background:var(--yellow-900)"></span></div></div>
+            <div class="link-card-body"><div class="link-card-title">Color</div><div class="link-card-desc">팔레트 6종(50–900)과 역할별 시맨틱 토큰</div></div>
+          </a>
+          <a class="link-card" href="typography.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-type">직<em>코</em> Aa</div></div>
+            <div class="link-card-body"><div class="link-card-title">Typography</div><div class="link-card-desc">Pretendard 서체와 타입 스케일</div></div>
+          </a>
+          <a class="link-card" href="spacing.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-row"><i style="width:4px;height:4px"></i><i style="width:8px;height:8px"></i><i style="width:12px;height:12px"></i><i style="width:16px;height:16px"></i><i style="width:24px;height:24px"></i><i style="width:32px;height:32px"></i><i style="width:40px;height:40px"></i></div></div>
+            <div class="link-card-body"><div class="link-card-title">Spacing</div><div class="link-card-desc">8point Grid 기반 간격 단위</div></div>
+          </a>
+          <a class="link-card" href="radius.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-row"><i style="width:28px;height:22px;border-radius:4px"></i><i style="width:40px;height:44px;border-radius:8px"></i><i style="width:64px;height:60px;border-radius:16px"></i><i style="width:84px;height:80px;border-radius:24px"></i></div></div>
+            <div class="link-card-body"><div class="link-card-title">Radius · Elevation</div><div class="link-card-desc">모서리 둥글기 7단계와 그림자</div></div>
+          </a>
+          <a class="link-card" href="layout.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-layout"><i style="width:18%;background:var(--sky-100)"></i><i style="flex:1"></i><i style="width:26%;background:var(--green-100)"></i></div></div>
+            <div class="link-card-body"><div class="link-card-title">Layout</div><div class="link-card-desc">컨테이너 폭, 컬럼, 사이드 요소 배치</div></div>
+          </a>
+          <a class="link-card" href="iconography.html">
+            <div class="link-card-thumb" aria-hidden="true"><div class="fd-thumb-icons"><img src="../assets/img/foundations/icons/laptop.svg" alt="" width="24" height="24"><img src="../assets/img/foundations/icons/phone.svg" alt="" width="24" height="24"><img src="../assets/img/foundations/icons/download.svg" alt="" width="24" height="24"><img src="../assets/img/foundations/icons/check-circle.svg" alt="" width="24" height="24"><img src="../assets/img/foundations/icons/arrow02.svg" alt="" width="24" height="24"><img src="../assets/img/foundations/icons/plus.svg" alt="" width="24" height="24"></div></div>
+            <div class="link-card-body"><div class="link-card-title">Iconography</div><div class="link-card-desc">아이콘 12종과 크기 규격</div></div>
+          </a>
+          <a class="link-card" href="pattern-graphic.html">
+            <div class="link-card-thumb" aria-hidden="true"><img src="../assets/img/foundations/pattern-card-yellow.svg" alt="" width="168" height="120"></div>
+            <div class="link-card-body"><div class="link-card-title">Pattern Graphic</div><div class="link-card-desc">상품 카드 배경 그래픽 규칙</div></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>토큰 이름 규칙</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>종류</th><th>CSS variable</th><th>예</th></tr></thead>
+            <tbody>
+              <tr><td>팔레트</td><td><code>--{색}-{단계}</code></td><td><code>--yellow-400</code> <code>--gray-900</code></td></tr>
+              <tr><td>시맨틱 컬러</td><td><code>--{역할}-{이름}</code></td><td><code>--bg-surface</code> <code>--text-primary</code> <code>--border-default</code></td></tr>
+              <tr><td>글자 크기</td><td><code>--fs-{스타일}</code></td><td><code>--fs-heading-2</code> <code>--fs-body-1</code></td></tr>
+              <tr><td>간격</td><td><code>--space-{px}</code></td><td><code>--space-16</code></td></tr>
+              <tr><td>둥글기</td><td><code>--radius-{px}</code></td><td><code>--radius-8</code></td></tr>
+              <tr><td>아이콘 크기</td><td><code>--icon-{크기}</code></td><td><code>--icon-m</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

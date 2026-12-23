@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/radius.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radius ∙ Elevation · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Radius ∙ Elevation</span>
+      </nav>
+      <h1>Radius ∙ Elevation</h1>
+      <p class="doc-desc">모서리의 둥글기와 요소의 높낮이(그림자)를 정하는 값입니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Radius</h2>
+        <p>모서리 둥글기는 일곱 단계입니다. 요소가 클수록 큰 값을 씁니다.</p>
+        <div class="stage stage--left">
+          <div class="fd-scale fd-scale--radius" role="img" aria-label="2, 4, 6, 8, 12, 16, 24px 모서리 둥글기를 크기가 다른 사각형으로 비교한 그림"><div class="fd-scale-item"><i class="fd-block" style="width:19px;height:19px;border-radius:var(--radius-2)"></i><span>2px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:40px;height:30px;border-radius:var(--radius-4)"></i><span>4px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:40px;height:43px;border-radius:var(--radius-6)"></i><span>6px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:60px;height:69px;border-radius:var(--radius-8)"></i><span>8px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:84px;height:92px;border-radius:var(--radius-12)"></i><span>12px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:136px;height:116px;border-radius:var(--radius-16)"></i><span>16px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:230px;height:181px;border-radius:var(--radius-24)"></i><span>24px</span></div></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>CSS variable</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead>
+            <tbody>
+              <tr><td>radius-2</td><td><code>--radius-2</code></td><td>-</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-4</td><td><code>--radius-4</code></td><td>4px</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-6</td><td><code>--radius-6</code></td><td>6px</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-8</td><td><code>--radius-8</code></td><td>8px</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-12</td><td><code>--radius-12</code></td><td>12px</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-16</td><td><code>--radius-16</code></td><td>16px</td><td>-</td><td>-</td></tr>
+              <tr><td>radius-24</td><td><code>--radius-24</code></td><td>24px</td><td>-</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fd-note">radius-2 의 Desktop 값은 Figma 표에 "-" 로 비어 있습니다. 위 그림의 견본과 <code>--radius-2</code> 변수는 2px 입니다. 알약·원형 모서리에는 문서 사이트용 보조 변수 <code>--radius-full</code>(999px)을 씁니다. 이 값은 Figma 표에 없습니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Elevation</h2>
+        <p>Figma 의 "Radius ∙ Elevation" 구역에는 둥글기 견본과 표만 있고, 그림자 단계는 정의되어 있지 않습니다. 카드와 입력창은 그림자 대신 <code>--border-default</code> 테두리로 구분합니다.</p>
+        <div class="stage">
+          <div class="stage-item"><div class="fd-shadow-demo">Dropdown 패널</div><span class="stage-label">--shadow-dropdown</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>CSS variable</th><th>Value</th><th>적용</th></tr></thead>
+            <tbody>
+              <tr><td>shadow-dropdown</td><td><code>--shadow-dropdown</code></td><td>0 6px 7px rgba(0, 0, 0, 0.04)</td><td>Dropdown 패널. 디자인 파일에서 쓰이는 유일한 그림자</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout"><strong>정의 필요</strong> — 모달, 바텀시트처럼 떠 있는 요소의 그림자 단계는 아직 없습니다. 값이 정해지면 이 표에 추가합니다.</div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

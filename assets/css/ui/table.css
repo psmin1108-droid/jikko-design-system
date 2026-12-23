@@ -1,0 +1,102 @@
+/* Table — Figma "Component / Table" 915:18926 (table-img, table-txt-L, table-spread open/close) */
+
+.jk-table {
+  /* 토큰에 없는 값: eyebrow #F77D01 (Figma 주석상 v3.4에서 폐기된 text-accent) */
+  --jk-table-eyebrow: #f77d01;
+  width: 100%; border-collapse: collapse; border-spacing: 0; table-layout: auto;
+  font-family: var(--font-sans); color: var(--text-primary); text-align: left;
+}
+.jk-table th, .jk-table td { padding: 0; font-weight: inherit; text-align: left; vertical-align: middle; }
+
+/* 열 머리글은 화면에서 숨기고 보조기기에만 노출 */
+.jk-table__head--hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+.jk-table__link { color: inherit; text-decoration: none; }
+.jk-table__link:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 2px; border-radius: var(--radius-4); }
+
+/* 메타(구분선 1px × 13px) */
+.jk-table__meta {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 500; line-height: 19.5px; letter-spacing: -0.26px; color: var(--text-secondary); white-space: nowrap;
+}
+.jk-table__meta > * + *::before {
+  content: ""; display: inline-block; width: 1px; height: 13px; margin-right: 6px;
+  background: var(--border-default); vertical-align: -2px;
+}
+
+/* ---------- table-img (실제 1140 × 248) ---------- */
+.jk-table--img tbody tr { border-bottom: 1px solid var(--border-default); }
+.jk-table--img .jk-table__thumb-cell { width: 414px; padding: var(--space-24) 0 var(--space-24) var(--space-24); }
+.jk-table__thumb {
+  display: block; width: 390px; height: 200px;
+  background: var(--bg-surface-subtle); border-radius: var(--radius-16); overflow: hidden;
+}
+.jk-table__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.jk-table--img .jk-table__body-cell { padding: var(--space-24) 80px var(--space-24) var(--space-24); }
+.jk-table__body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-16); min-width: 0; }
+.jk-table__eyebrow {
+  font-size: 13px; font-weight: 700; line-height: 18.2px; letter-spacing: -0.26px; color: var(--jk-table-eyebrow); white-space: nowrap;
+}
+.jk-table__title {
+  width: 100%;
+  font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: -0.32px; color: var(--text-primary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+
+/* ---------- table-txt-L (실제 1140 × 122) ---------- */
+.jk-table--txt-l tbody tr { position: relative; height: 122px; border-bottom: 1px solid var(--border-default); }
+.jk-table--txt-l th, .jk-table--txt-l td { padding-top: var(--space-24); padding-bottom: var(--space-24); }
+.jk-table--txt-l .jk-table__link { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-8); }
+/* <a> 가 행 전체를 덮는다 */
+.jk-table--txt-l .jk-table__link::after { content: ""; position: absolute; inset: 0; }
+.jk-table__label { font-size: 15px; font-weight: 500; line-height: 22.5px; letter-spacing: -0.3px; color: var(--text-secondary); }
+.jk-table__title-l { font-size: 28px; font-weight: 600; line-height: 42px; letter-spacing: -0.56px; color: var(--text-primary); }
+.jk-table--txt-l td {
+  width: 1%; white-space: nowrap;
+  font-size: 15px; font-weight: 500; line-height: 22.5px; letter-spacing: -0.3px; color: var(--text-secondary);
+}
+.jk-table--txt-l td + td { padding-left: var(--space-24); }
+.jk-table--txt-l td + td::before {
+  content: ""; display: inline-block; width: 1px; height: 13px; margin-right: var(--space-24);
+  background: var(--border-default); vertical-align: -1px;
+}
+.jk-table--txt-l th + td { padding-left: var(--space-24); }
+
+/* ---------- table-spread (아코디언, 실제 788) ---------- */
+.jk-table--spread { width: 788px; max-width: 100%; }
+.jk-table__spread-btn {
+  display: flex; align-items: center; justify-content: space-between; width: 100%;
+  margin: 0; padding: var(--space-24) 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.jk-table__spread-btn:focus-visible { outline: 2px solid var(--primary-action); outline-offset: -2px; border-radius: var(--radius-8); }
+.jk-table__spread-left { display: flex; align-items: flex-start; gap: var(--space-8); flex: 1 0 0; min-width: 0; }
+.jk-table__q {
+  flex: none; width: 50px; text-align: center; white-space: nowrap;
+  font-size: 33px; font-weight: 600; line-height: 49.5px; letter-spacing: -0.66px; color: var(--text-primary);
+}
+.jk-table__question {
+  flex: 1 0 0; min-width: 0;
+  font-size: 16px; font-weight: 600; line-height: 24px; letter-spacing: -0.32px; color: var(--text-primary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.jk-table__chevron { flex: none; display: block; width: 24px; height: 24px; }
+/* open: chevron 세로 반전(위 방향) */
+.jk-table__spread.is-open .jk-table__chevron { transform: scaleY(-1); }
+
+.jk-table__spread:not(.is-open) + .jk-table__spread-body { display: none; }
+.jk-table__answer {
+  display: flex; align-items: center; min-height: 200px; padding: var(--space-40);
+  background: var(--bg-surface-subtle); border-radius: var(--radius-16);
+  font-size: 16px; font-weight: 600; line-height: 24px; letter-spacing: -0.32px; color: var(--text-secondary);
+}
+.jk-table__answer p { margin: 0; max-width: none; font: inherit; color: inherit; line-height: inherit; }
+
+/* ---------- 문서 데모용 ---------- */
+.jk-demo-table { flex: none; width: 100%; }
+.jk-demo-table--img { min-width: 760px; }
+.jk-demo-table--txt-l { min-width: 620px; }
+.jk-demo-table--spread { width: 788px; }

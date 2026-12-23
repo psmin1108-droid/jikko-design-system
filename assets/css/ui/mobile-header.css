@@ -1,0 +1,75 @@
+/* Mobile Header — Figma MELoxkthabAaJd4VfmDCgU · Header / Mobile 4696:1289 (doc 4696:992) */
+
+.jk-mheader {
+  --jk-mheader-bg-dark: #1b1b19; /* Dark 배경 — 토큰 없음 */
+  box-sizing: border-box;
+  display: flex; align-items: center;
+  width: 375px; max-width: 100%; height: 56px;
+  padding: 0 var(--space-16);
+  overflow: hidden;
+  background: var(--bg-base);
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+}
+.jk-mheader * { box-sizing: border-box; }
+
+/* Type */
+.jk-mheader--default { justify-content: space-between; border-bottom: 1px solid var(--gray-200); }
+.jk-mheader--page { justify-content: space-between; }
+.jk-mheader--player,
+.jk-mheader--close { gap: var(--space-4); }
+/* Theme */
+.jk-mheader--dark { background: var(--jk-mheader-bg-dark); color: var(--bg-surface); }
+
+/* 아이콘 박스 24 × 24 */
+.jk-mheader__btn {
+  position: relative; flex: none;
+  display: block; width: 24px; height: 24px; padding: 0;
+  border: 0; background: none; color: inherit; cursor: pointer; text-decoration: none;
+}
+.jk-mheader__btn > img { display: block; width: 24px; height: 24px; max-width: none; }
+/* 뒤로가기(Light): 14 × 8 chevron 을 90° 회전해 24 박스의 (8, 6) 6 × 12 영역 중앙에 배치 */
+.jk-mheader__btn > img.jk-mheader__chevron {
+  position: absolute; left: 4px; top: 8px; width: 14px; height: 8px;
+  transform: rotate(90deg);
+}
+.jk-mheader__spacer { flex: none; width: 24px; height: 24px; }
+
+.jk-mheader__logo { flex: none; display: block; width: 80.833px; height: 20px; }
+.jk-mheader__logo img { display: block; width: 80.833px; height: 20px; max-width: none; }
+
+.jk-mheader__title {
+  margin: 0;
+  font-size: 18px; font-weight: 700; line-height: 1.35; letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.jk-mheader--player .jk-mheader__title,
+.jk-mheader--close .jk-mheader__title { flex: 1 0 0; min-width: 1px; white-space: normal; }
+.jk-mheader--close .jk-mheader__title { text-align: center; }
+
+.jk-mheader__lead { flex: none; display: flex; align-items: center; gap: var(--space-4); width: 184.5px; }
+.jk-mheader__actions { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: var(--space-20); }
+
+/* 장바구니 배지 */
+.jk-mheader__badge {
+  position: absolute; left: 12px; top: -6px;
+  display: flex; align-items: center;
+  height: 16px; padding: 0 5px;
+  border-radius: var(--radius-8);
+  background: var(--red-500);
+  font-size: 10px; font-weight: 700; line-height: 1.45; letter-spacing: -0.02em;
+  color: var(--text-invert); white-space: nowrap;
+}
+.jk-mheader--page .jk-mheader__badge {
+  left: 14px; top: -4px;
+  justify-content: center; min-width: 16px; padding: 0 var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: 11px; line-height: 16px; letter-spacing: 0;
+  color: var(--bg-base);
+}
+/* 배지가 헤더 위로 6px 까지 나오므로 버튼 쪽에서는 잘리지 않게 둔다 */
+.jk-mheader__btn--cart { overflow: visible; }
+
+/* ---------- 문서 데모 전용 ---------- */
+.jk-demo-mheader-list { display: flex; flex-direction: column; gap: var(--space-24); max-width: 100%; }
+.jk-demo-mheader-list .device { border-radius: 0; }

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/layout.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Layout</span>
+      </nav>
+      <h1>Layout</h1>
+      <p class="doc-desc">페이지의 골격을 정하는 규칙입니다. 색과 타이포그래피는 다루지 않고 너비, 여백, 배치만 다룹니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>원칙</h2>
+        <p>배경은 화면 끝까지, 콘텐츠는 컨테이너 안에 둡니다. GNB 하단 선, Footer 배경, 섹션 배경은 화면 폭 전체(full-bleed)를 쓰고, 그 안의 콘텐츠만 컨테이너 폭으로 제한합니다. 모든 페이지는 <code>.block &gt; .container</code> 두 단 구조 위에 올립니다.</p>
+        <div class="stage fd-stage--block">
+          <div class="fd-bleed" role="img" aria-label="배경은 화면 폭 전체, 콘텐츠는 가운데 컨테이너 안에 놓인 구조"><div>.container — 콘텐츠</div></div>
+          <p class="fd-layout-caption">.block — 배경 · 상하 여백 (화면 100%)</p>
+        </div>
+        <ul>
+          <li>컨테이너는 항상 좌우 가운데 정렬입니다.</li>
+          <li><code>.block</code> 은 배경색과 상하 여백을, <code>.container</code> 는 너비와 좌우 여백을 맡습니다.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>Container</h2>
+        <p>컨테이너 폭은 두 가지뿐입니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>상황</th><th>최대 너비</th><th>CSS variable</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>사이드 요소 없음 (기본)</td><td>1200px</td><td><code>--container-base</code></td><td>1920 화면에서 좌우 여백 각 360px</td></tr>
+              <tr><td>사이드 요소 있음</td><td>1140px</td><td><code>--container-side</code></td><td>LNB · 우측 배너가 붙는 페이지. 컬럼 사이 간격 32px, 1920 화면에서 좌우 여백 각 390px</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fd-note">디자인 시스템 문서 프레임 자체는 폭 1140px(<code>--container</code>)에 본문 980px(<code>--content</code>)로 그려져 있습니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>케이스</h2>
+        <h3>기본 — 사이드 요소 없음</h3>
+        <div class="stage stage--left stage--white fd-stage--block">
+          <div class="fd-layout" role="img" aria-label="1920 화면 기준 — 좌우 여백 360 / 컨테이너 1200">
+            <div class="fd-layout-screen"><div class="fd-m" style="width:18.750%">360</div><div class="fd-col" style="width:62.500%">콘텐츠<br>1200</div><div class="fd-m" style="width:18.750%">360</div></div>
+            <p class="fd-layout-caption">1920 화면 기준 — 좌우 여백 360 / 컨테이너 1200</p>
+          </div>
+        </div>
+
+        <h3>① LNB 만 있음</h3>
+        <p>본문이 1140 컨테이너를 혼자 채웁니다. LNB 는 컨테이너 왼쪽 바깥에 놓입니다.</p>
+        <div class="stage stage--left stage--white fd-stage--block">
+          <div class="fd-layout" role="img" aria-label="LNB 230 + 간격 32 + 컨테이너 1140 = 전체 1402">
+            <div class="fd-layout-screen"><div class="fd-m" style="width:6.667%">128</div><div class="fd-col fd-col--lnb" style="width:11.979%">LNB<br>230</div><div class="fd-gap" style="width:1.667%">32</div><div class="fd-col" style="width:59.375%">본문<br>1140</div><div class="fd-m" style="width:20.312%">390</div></div>
+            <p class="fd-layout-caption">LNB 230 + 간격 32 + 컨테이너 1140 = 전체 1402</p>
+          </div>
+        </div>
+
+        <h3>② 우측 플로팅 배너만 있음</h3>
+        <div class="stage stage--left stage--white fd-stage--block">
+          <div class="fd-layout" role="img" aria-label="본문 788 + 간격 32 + 배너 320 = 컨테이너 1140">
+            <div class="fd-layout-screen"><div class="fd-m" style="width:20.312%">390</div><div class="fd-col" style="width:41.042%">본문<br>788</div><div class="fd-gap" style="width:1.667%">32</div><div class="fd-col fd-col--banner" style="width:16.667%">배너<br>320</div><div class="fd-m" style="width:20.312%">390</div></div>
+            <p class="fd-layout-caption">본문 788 + 간격 32 + 배너 320 = 컨테이너 1140</p>
+          </div>
+        </div>
+
+        <h3>③ LNB + 우측 배너</h3>
+        <div class="stage stage--left stage--white fd-stage--block">
+          <div class="fd-layout" role="img" aria-label="LNB 230 + 32 + 본문 788 + 32 + 배너 320 = 전체 1402">
+            <div class="fd-layout-screen"><div class="fd-m" style="width:6.667%">128</div><div class="fd-col fd-col--lnb" style="width:11.979%">LNB<br>230</div><div class="fd-gap" style="width:1.667%">32</div><div class="fd-col" style="width:41.042%">본문<br>788</div><div class="fd-gap" style="width:1.667%">32</div><div class="fd-col fd-col--banner" style="width:16.667%">배너<br>320</div><div class="fd-m" style="width:20.312%">390</div></div>
+            <p class="fd-layout-caption">LNB 230 + 32 + 본문 788 + 32 + 배너 320 = 전체 1402</p>
+          </div>
+        </div>
+
+        <div class="callout"><strong>LNB 는 1140 컨테이너에 포함되지 않습니다.</strong> 1140 컨테이너 안에는 본문과 우측 배너만 들어갑니다. LNB(230px)는 컨테이너 왼쪽 바깥에 32px 간격으로 놓이므로, LNB 가 있는 페이지는 좌우 여백이 다릅니다(왼쪽 128 / 오른쪽 390). 컨테이너는 계속 가운데 정렬을 유지합니다.</div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Column</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>컬럼</th><th>폭</th><th>CSS variable</th><th>케이스</th></tr></thead>
+            <tbody>
+              <tr><td>LNB</td><td>230px (고정)</td><td><code>--lnb-width</code></td><td>①, ③</td></tr>
+              <tr><td>본문 (main)</td><td>788px</td><td><code>--col-main</code></td><td>②, ③</td></tr>
+              <tr><td>본문 (main)</td><td>1140px</td><td><code>--container-side</code></td><td>①</td></tr>
+              <tr><td>본문 (main)</td><td>1200px</td><td><code>--container-base</code></td><td>기본</td></tr>
+              <tr><td>우측 배너</td><td>320px (고정)</td><td><code>--col-banner</code></td><td>②, ③</td></tr>
+              <tr><td>컬럼 간격</td><td>32px</td><td><code>--layout-gap</code></td><td>①, ②, ③ 공통</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>본문 안의 텍스트는 좌우로 16px 씩 들여 씁니다. 788px 컬럼에서 실제 텍스트 폭은 756px 입니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>GNB 와 콘텐츠 상단 여백</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>항목</th><th>값</th></tr></thead>
+            <tbody>
+              <tr><td>GNB 높이</td><td>98px (<code>--gnb-height</code>) — 배경과 하단 선은 화면 폭 전체</td></tr>
+              <tr><td>GNB 하단 → 본문 · 배너 컬럼 프레임</td><td>0px</td></tr>
+              <tr><td>GNB 하단 → 본문 첫 텍스트</td><td>80px (컬럼 안쪽 위 여백)</td></tr>
+              <tr><td>GNB 하단 → 배너 카드 상단</td><td>80px</td></tr>
+              <tr><td>GNB 하단 → LNB 타이틀 상단</td><td>60px</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>컬럼 프레임은 GNB 바로 아래에 붙이고, 위 여백 80px 은 각 컬럼의 <code>padding-top</code> 으로 줍니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>반응형</h2>
+        <div class="callout"><strong>정의되지 않음</strong> — 레이아웃 스펙은 1920 데스크톱 화면 한 가지만 다룹니다. 브레이크포인트, 태블릿 · 모바일에서의 컬럼 배치, LNB 접힘, 배너 이동 규칙은 아직 정해지지 않았습니다.</div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>항목</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead>
+            <tbody>
+              <tr><td>Breakpoint</td><td>-</td><td>-</td><td>-</td></tr>
+              <tr><td>Container</td><td>1200px / 1140px</td><td>-</td><td>-</td></tr>
+              <tr><td>컬럼 간격</td><td>32px</td><td>-</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>사용 예시</h2>
+        <pre class="code"><code>&lt;!-- 기본 --&gt;
+&lt;section class="block"&gt;
+  &lt;div class="container"&gt;…&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- ③ LNB + 우측 배너 --&gt;
+&lt;section class="block block--with-lnb"&gt;
+  &lt;aside class="lnb"&gt;…&lt;/aside&gt;               &lt;!-- 230, 컨테이너 바깥 --&gt;
+  &lt;div class="container container--side"&gt;     &lt;!-- 1140 --&gt;
+    &lt;main class="col-main"&gt;…&lt;/main&gt;           &lt;!-- 788 --&gt;
+    &lt;aside class="col-banner"&gt;…&lt;/aside&gt;       &lt;!-- 320 --&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+        <pre class="code"><code>.container       { max-width: var(--container-base); margin: 0 auto; }
+.container--side { max-width: var(--container-side); display: flex; gap: var(--layout-gap); }
+.col-main        { flex: 0 0 var(--col-main); }   /* ① 에서는 flex: 1 1 100% */
+.col-banner      { flex: 0 0 var(--col-banner); }
+
+/* LNB 는 컨테이너 바깥 왼쪽. 컨테이너 가운데 정렬을 깨지 않게 절대 배치 */
+.block--with-lnb { position: relative; }
+.lnb             { position: absolute; left: 128px; width: var(--lnb-width); }</code></pre>
+        <p>본문 컬럼이 문서 순서에서 먼저 오도록 하고, LNB 는 <code>&lt;nav&gt;</code>, 우측 배너는 <code>&lt;aside&gt;</code> 로 마크업합니다.</p>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

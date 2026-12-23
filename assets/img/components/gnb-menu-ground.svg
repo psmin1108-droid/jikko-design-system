@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1707482584">
+<g clip-path="url(#clip0_0_6)">
+<rect width="30" height="30" rx="8" fill="#FFE36A"/>
+<path id="Yellow / Primary" d="M5.36765 14.6558C4.14724 14.6558 3.54899 13.1688 4.42938 12.3236L13.724 3.40074C14.2483 2.89744 15.0763 2.89744 15.6005 3.40074L24.8952 12.3236C25.7756 13.1688 25.1773 14.6558 23.9569 14.6558H5.36765Z" fill="white"/>
+<path id="Yellow / Accent" d="M20.7632 14.5H8.23684C7.00147 14.5 6 15.3025 6 16.2925V31.7075C6 32.6975 7.00147 33.5 8.23684 33.5H20.7632C21.9985 33.5 23 32.6975 23 31.7075V16.2925C23 15.3025 21.9985 14.5 20.7632 14.5Z" fill="#FFB512"/>
+<path id="Neutral / White" d="M14.5 26.5C16.433 26.5 18 24.933 18 23C18 21.067 16.433 19.5 14.5 19.5C12.567 19.5 11 21.067 11 23C11 24.933 12.567 26.5 14.5 26.5Z" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_6">
+<rect width="30" height="30" rx="8" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,134 @@
+/* Page scroll — Figma 915:18703 "Component / Page scroll" (page scroll 915:18716) */
+.jk-page-scroll {
+  --jk-page-scroll-row-radius: 5px;    /* Figma radius 5 — 오프스케일, 토큰 없음 */
+  --jk-page-scroll-thumb-radius: 20px; /* Figma radius 20 — 오프스케일, pill 로 렌더 */
+
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  box-sizing: border-box;
+  width: 386px;
+  height: 310px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-16);
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+/* 헤더: 384 × 60, padding 상30 좌우30 하0 */
+.jk-page-scroll__header {
+  flex: none;
+  padding: 30px 30px 0;
+}
+
+.jk-page-scroll .jk-page-scroll__title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-heading-6);
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: -0.4px;
+  white-space: nowrap;
+}
+
+/* 콘텐츠: 세로 스크롤 영역. 스크롤바는 우측 12px 안쪽, thumb 8px */
+.jk-page-scroll__content {
+  flex: 1 1 0;
+  min-height: 0;
+  box-sizing: border-box;
+  margin-right: var(--space-12);
+  padding: var(--space-16) 10px 30px 30px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+}
+
+.jk-page-scroll__content:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: -2px;
+  border-radius: var(--radius-8);
+}
+
+/* 스크롤바: 트랙 배경 없음, thumb 만 표시 */
+.jk-page-scroll__content::-webkit-scrollbar {
+  width: 8px;
+}
+.jk-page-scroll__content::-webkit-scrollbar-track {
+  margin: var(--space-16) 0;
+  background: transparent;
+}
+.jk-page-scroll__content::-webkit-scrollbar-thumb {
+  border-radius: var(--jk-page-scroll-thumb-radius);
+  background: var(--bg-disabled);
+}
+@supports not selector(::-webkit-scrollbar) {
+  .jk-page-scroll__content {
+    scrollbar-width: thin;
+    scrollbar-color: var(--bg-disabled) transparent;
+  }
+}
+
+/* 리스트: width 324, gap 8 */
+.jk-page-scroll .jk-page-scroll__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  width: 324px;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-body-2);
+  line-height: 21px;
+  letter-spacing: -0.28px;
+}
+
+/* 리스트 행: 324 × 45 */
+.jk-page-scroll__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  box-sizing: border-box;
+  width: 324px;
+  padding: var(--space-12) var(--space-16);
+  border-radius: var(--jk-page-scroll-row-radius);
+  background: var(--bg-surface-subtle);
+}
+
+.jk-page-scroll__left {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  gap: var(--space-8);
+  min-width: 1px;
+  overflow: hidden;
+}
+
+.jk-page-scroll__label {
+  flex: none;
+  width: 42px;
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.jk-page-scroll__divider {
+  flex: none;
+  width: 1px;
+  height: 13px;
+  background: var(--border-default);
+}
+
+.jk-page-scroll__name {
+  flex: none;
+  color: var(--text-primary);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.jk-page-scroll__time {
+  flex: none;
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+}

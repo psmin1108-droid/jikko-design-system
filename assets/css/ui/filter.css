@@ -1,0 +1,38 @@
+/* JIKKO UI — Filter
+   출처: Figma component "filter" (485:10159) */
+.jk-filter {
+  display: inline-flex; align-items: center; justify-content: center; gap: 2px;
+  height: 35px; padding: 5px 6px 6px 12px;
+  border: 0; border-radius: 30px;
+  box-shadow: inset 0 0 0 1px var(--border-default);   /* Figma 의 안쪽 선 */
+  background: transparent; color: var(--text-secondary);
+  font-family: var(--font-sans); font-size: 14px; font-weight: 500; line-height: 24px; letter-spacing: -0.02em;
+  white-space: nowrap; cursor: pointer;
+  transition: background-color .15s ease, box-shadow .15s ease, color .15s ease;
+}
+.jk-filter:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 2px; }
+.jk-filter__icon {
+  flex: none; width: 16px; height: 16px;
+  background: url("../../img/components/filter-chevron-default.svg") center / 16px 16px no-repeat;
+}
+
+/* default-hover : 2px 노란 선, 위쪽 화살표 */
+.jk-filter:hover, .jk-filter.is-hover, .jk-filter[aria-expanded="true"] {
+  box-shadow: inset 0 0 0 2px var(--border-active); color: var(--text-primary);
+}
+.jk-filter:hover .jk-filter__icon, .jk-filter.is-hover .jk-filter__icon, .jk-filter[aria-expanded="true"] .jk-filter__icon {
+  background-image: url("../../img/components/filter-chevron-hover.svg");
+}
+
+/* selected */
+.jk-filter.is-selected {
+  box-shadow: inset 0 0 0 1px var(--button-secondary-border-default);
+  background: var(--bg-surface-subtle); color: var(--text-primary);
+}
+.jk-filter.is-selected .jk-filter__icon { background-image: url("../../img/components/filter-chevron-selected.svg"); }
+.jk-filter.is-selected:hover, .jk-filter.is-selected.is-hover, .jk-filter.is-selected[aria-expanded="true"] {
+  box-shadow: inset 0 0 0 2px var(--border-active);
+}
+.jk-filter.is-selected:hover .jk-filter__icon, .jk-filter.is-selected.is-hover .jk-filter__icon, .jk-filter.is-selected[aria-expanded="true"] .jk-filter__icon {
+  background-image: url("../../img/components/filter-chevron-hover.svg");
+}

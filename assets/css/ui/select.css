@@ -1,0 +1,37 @@
+/* JIKKO UI — Select
+   출처: Figma component "select" (586:9789). 옵션 목록은 dropdown.css 의 .jk-dropdown 을 쓴다. */
+.jk-select { position: relative; width: 728px; max-width: 100%; }
+.jk-select__trigger {
+  display: flex; align-items: center; gap: 6px;
+  width: 100%; height: 48px; padding: 11px 15px;
+  border: 1px solid var(--border-default); border-radius: var(--radius-8);
+  background: var(--bg-base); color: var(--text-tertiary);
+  font-family: var(--font-sans); font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: -0.02em;
+  text-align: left; cursor: pointer;
+  transition: border-color .15s ease;
+}
+.jk-select__value { flex: 1 0 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jk-select__icon {
+  flex: none; width: 24px; height: 24px;
+  background: url("../../img/components/select-chevron.svg") center / 24px 24px no-repeat;
+}
+
+/* focused */
+.jk-select__trigger:focus-visible, .jk-select__trigger[aria-expanded="true"], .jk-select.is-focused .jk-select__trigger {
+  border-color: var(--border-active); outline: 0;
+}
+.jk-select__trigger:focus-visible { box-shadow: 0 0 0 2px var(--yellow-200); }
+
+/* selected */
+.jk-select.is-selected .jk-select__trigger { color: var(--text-primary); }
+
+/* disabled */
+.jk-select__trigger:disabled, .jk-select.is-disabled .jk-select__trigger {
+  background: var(--bg-disabled); border-color: var(--border-default); color: var(--text-disabled); cursor: not-allowed;
+}
+.jk-select__trigger:disabled .jk-select__icon, .jk-select.is-disabled .jk-select__icon {
+  background-image: url("../../img/components/select-chevron-disabled.svg");
+}
+
+/* 열린 목록 */
+.jk-select > .jk-dropdown { position: absolute; z-index: 20; left: 0; top: calc(100% + 4px); width: 100%; max-height: 340px; overflow-y: auto; }

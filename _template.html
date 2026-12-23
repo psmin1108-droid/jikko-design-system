@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- 페이지 골격. 복사해서 쓴다.
+     data-root : 이 파일에서 사이트 루트까지의 상대경로 (하위 폴더의 페이지는 "../")
+     data-page : assets/js/site.js 의 NAV 에 적힌 path 와 정확히 같게 -->
+<html lang="ko" data-root="../" data-page="components/button.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Button · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <!-- 이 페이지가 보여 주는 실제 UI 컴포넌트 스타일 -->
+  <link rel="stylesheet" href="../assets/css/ui/button.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Button</span>
+      </nav>
+      <h1>Button</h1>
+      <p class="doc-desc">한두 문장의 설명.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Type</h2>
+        <p>설명 문단.</p>
+        <!-- 실제 HTML/CSS 로 만든 컴포넌트를 스테이지에 올린다 (.stage--left / --column / --white / --dark / --flush) -->
+        <div class="stage">
+          <div class="stage-item"><button class="jk-btn jk-btn--primary">버튼</button><span class="stage-label">Primary</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead>
+            <tbody><tr><td>Height</td><td>57px</td><td>-</td><td>-</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Do / Don't</h2>
+        <div class="dodont">
+          <figure class="do"><div class="dodont-stage">예시</div><figcaption><strong>Do</strong>설명</figcaption></figure>
+          <figure class="dont"><div class="dodont-stage">예시</div><figcaption><strong>Don't</strong>설명</figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/filter.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filter · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/filter.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set1.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Filter</span>
+      </nav>
+      <h1>Filter</h1>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>States</h2>
+        <div class="stage stage--white">
+          <div class="stage-item"><button type="button" class="jk-filter" aria-haspopup="true" aria-expanded="false" data-jk-filter>Text<span class="jk-filter__icon" aria-hidden="true"></span></button><span class="stage-label">Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-filter is-hover" aria-haspopup="true" aria-expanded="false" data-jk-filter>Text<span class="jk-filter__icon" aria-hidden="true"></span></button><span class="stage-label">Default-hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-filter is-selected" aria-haspopup="true" aria-expanded="false" data-jk-filter>Text<span class="jk-filter__icon" aria-hidden="true"></span></button><span class="stage-label">Selected</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Height</td><td>35px</td></tr>
+            <tr><td>Padding</td><td>5px 6px 6px 12px</td></tr>
+            <tr><td>Radius</td><td>30px</td></tr>
+            <tr><td>Gap</td><td>2px</td></tr>
+            <tr><td>Icon</td><td>16 × 16px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Medium 14px / 24px, -2%</td></tr>
+            <tr><td>Default</td><td>1px <code>border/default</code> #E2E2DE · <code>text/secondary</code> #777772</td></tr>
+            <tr><td>Default-hover</td><td>2px <code>border/active</code> #FFE36A · <code>text/primary</code> #2D2D2D</td></tr>
+            <tr><td>Selected</td><td><code>bg/surface-subtle</code> #F7F7F5 + 1px <code>button/secondary/border/default</code> #E2E2DE · <code>text/primary</code> #2D2D2D</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;button type=&quot;button&quot; class=&quot;jk-filter&quot; aria-haspopup=&quot;true&quot; aria-expanded=&quot;false&quot; data-jk-filter&gt;
+  Text&lt;span class=&quot;jk-filter__icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;
+
+&lt;!-- 값이 선택된 상태 --&gt;
+&lt;button type=&quot;button&quot; class=&quot;jk-filter is-selected&quot; aria-haspopup=&quot;true&quot; aria-expanded=&quot;false&quot; data-jk-filter&gt;
+  Text&lt;span class=&quot;jk-filter__icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+&lt;/button&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

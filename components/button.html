@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/button.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Button · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/button.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Button</span>
+      </nav>
+      <h1>Button</h1>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Primary</h2>
+        <div class="stage">
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--l" style="width:240px">Text</button><span class="stage-label">L · Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--l is-hover" style="width:240px">Text</button><span class="stage-label">L · Hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--l" style="width:240px" disabled>Text</button><span class="stage-label">L · Disabled</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--m" style="width:200px">Text</button><span class="stage-label">M · Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--m is-hover" style="width:200px">Text</button><span class="stage-label">M · Hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--primary jk-btn--m" style="width:200px" disabled>Text</button><span class="stage-label">M · Disabled</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Secondary</h2>
+        <div class="stage">
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--l" style="width:240px">Text</button><span class="stage-label">L · Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--l is-hover" style="width:240px">Text</button><span class="stage-label">L · Hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--l" style="width:240px" disabled>Text</button><span class="stage-label">L · Disabled</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--m" style="width:200px">Text</button><span class="stage-label">M · Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--m is-hover" style="width:200px">Text</button><span class="stage-label">M · Hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--m" style="width:200px" disabled>Text</button><span class="stage-label">M · Disabled</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Icon</h2>
+        <p>행동의 의미를 보완하기 위해 선택적으로 사용합니다. 주요 액션보다 시각적으로 과도하게 강조되지 않도록, 아이콘 사용은 맥락에 따라 신중하게 결정합니다.</p>
+        <div class="stage">
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--l" style="width:240px"><img class="jk-btn__icon" src="../assets/img/components/button-icon-laptop.svg" alt="">Text</button><span class="stage-label">L · Icon-left</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--l" style="width:240px">Text<img class="jk-btn__icon" src="../assets/img/components/button-icon-download.svg" alt=""></button><span class="stage-label">L · Icon-right</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--m" style="width:200px"><img class="jk-btn__icon" src="../assets/img/components/button-icon-laptop.svg" alt="">Text</button><span class="stage-label">M · Icon-left</span></div>
+          <div class="stage-item"><button type="button" class="jk-btn jk-btn--secondary jk-btn--m" style="width:200px">Text<img class="jk-btn__icon" src="../assets/img/components/button-icon-download.svg" alt=""></button><span class="stage-label">M · Icon-right</span></div>
+        </div>
+        <div class="stage">
+          <div class="stage-item"><span class="jk-icon-text"><img class="jk-icon-text__icon" src="../assets/img/components/button-check-circle-active.svg" alt=""><span class="jk-icon-text__label">홈페이지 사용이 불편해요</span></span><span class="stage-label">Text</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Size</th><th>Gap</th></tr></thead>
+            <tbody>
+            <tr><td>L</td><td>4px</td></tr>
+            <tr><td>M</td><td>4px</td></tr>
+            <tr><td>Text</td><td>8px</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Size</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Desktop</th><th>Tablet</th><th>Mobile</th></tr></thead>
+            <tbody>
+            <tr><td>L - H</td><td>56px</td><td>-</td><td>-</td></tr>
+            <tr><td>M - H</td><td>48px</td><td>-</td><td>-</td></tr>
+            <tr><td>S - H</td><td>-</td><td>-</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Padding</td><td>16px</td></tr>
+            <tr><td>Radius</td><td>30px</td></tr>
+            <tr><td>Gap</td><td>4px</td></tr>
+            <tr><td>Icon</td><td>20 × 20px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Medium 16px / 24px, -2%</td></tr>
+            <tr><td>Primary</td><td>Default <code>button/primary/bg/default</code> #FFE36A · Hover <code>button/primary/bg/hover</code> #FDB913</td></tr>
+            <tr><td>Secondary</td><td>Default <code>button/secondary/bg/default</code> #FFFFFF + 1px <code>border/default</code> #E2E2DE · Hover <code>bg/surface-subtle</code> #F7F7F5 + 1px <code>button/secondary/border/default</code> #E2E2DE</td></tr>
+            <tr><td>Disabled</td><td><code>button/primary/bg/disabled</code> #EEEEEB · <code>button/text/disabled</code> #CACAC5</td></tr>
+            <tr><td>Text</td><td><code>text/primary</code> #2D2D2D</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;button type=&quot;button&quot; class=&quot;jk-btn jk-btn--primary jk-btn--l&quot;&gt;Text&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;jk-btn jk-btn--secondary jk-btn--m&quot;&gt;Text&lt;/button&gt;
+&lt;button type=&quot;button&quot; class=&quot;jk-btn jk-btn--primary jk-btn--l&quot; disabled&gt;Text&lt;/button&gt;
+
+&lt;!-- 아이콘 (20px, Gap 4px) --&gt;
+&lt;button type=&quot;button&quot; class=&quot;jk-btn jk-btn--secondary jk-btn--l&quot;&gt;
+  &lt;img class=&quot;jk-btn__icon&quot; src=&quot;assets/img/components/button-icon-laptop.svg&quot; alt=&quot;&quot;&gt;Text
+&lt;/button&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

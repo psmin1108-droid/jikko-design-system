@@ -1,0 +1,165 @@
+/* Bottom Sheet — Figma "[직코] 웹사이트 리뉴얼" node 4941:4433 (BottomSheet / 수업 일자 선택 3358:21462 · 25421 · 22519 · 26533 · 30977) */
+:root {
+  --jk-sheet-scrim: rgba(45, 45, 45, 0.5);                 /* dim: #2d2d2d · opacity 50% */
+  --jk-sheet-shadow: 0 -8px 24px rgba(0, 0, 0, 0.12);      /* drop shadow x0 y-8 blur24 #000 12% */
+  --jk-sheet-radius: 20px;                                 /* 상단 좌·우 radius (토큰 없음) */
+  --jk-sheet-discount: #f77d01;                            /* 할인율 텍스트 (토큰 없음) */
+  --jk-sheet-icon-ink: #21272a;                            /* 다운로드 아이콘 CoolGray/90 */
+}
+
+/* ---------- Scrim ---------- */
+.jk-sheet-scrim {
+  position: absolute; inset: 0; z-index: 10;
+  background: var(--jk-sheet-scrim);
+  opacity: 0; visibility: hidden;
+  transition: opacity .28s ease, visibility 0s linear .28s;
+}
+.jk-sheet-scrim.is-open { opacity: 1; visibility: visible; transition: opacity .28s ease, visibility 0s; }
+
+/* ---------- Sheet ---------- */
+.jk-sheet {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 11;
+  display: flex; flex-direction: column;
+  height: 480px; max-height: 100%;
+  background: var(--bg-base);
+  border-radius: var(--jk-sheet-radius) var(--jk-sheet-radius) 0 0;
+  box-shadow: var(--jk-sheet-shadow);
+  font-family: var(--font-sans); color: var(--text-primary);
+  transform: translateY(100%); visibility: hidden;
+  transition: transform .32s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .32s;
+}
+.jk-sheet.is-open { transform: none; visibility: visible; transition: transform .32s cubic-bezier(.2, .8, .2, 1), visibility 0s; }
+.jk-sheet--l { height: 670px; }
+.jk-sheet:focus { outline: none; }
+.jk-sheet *, .jk-sheet *::before, .jk-sheet *::after { box-sizing: border-box; }
+.jk-sheet p { margin: 0; max-width: none; }
+.jk-sheet button { font-family: inherit; color: inherit; cursor: pointer; }
+.jk-sheet :focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jk-sheet, .jk-sheet.is-open, .jk-sheet-scrim, .jk-sheet-scrim.is-open { transition: none; }
+}
+
+/* Handle: 375×20, bar 40×4 */
+.jk-sheet__handle { flex: none; display: flex; justify-content: center; padding: 10px 0 6px; }
+.jk-sheet__handle::before { content: ""; width: 40px; height: 4px; border-radius: var(--radius-2); background: var(--border-default); }
+
+/* Title row: 375×54 */
+.jk-sheet__header { flex: none; display: flex; align-items: center; padding: 8px 16px 19px; }
+.jk-sheet .jk-sheet__title { flex: 1 1 0; min-width: 0; margin: 0; font-size: 18px; line-height: 27px; font-weight: 700; color: var(--text-primary); }
+.jk-sheet__close { flex: none; width: 24px; height: 24px; padding: 0; border: 0; background: none; border-radius: var(--radius-4); }
+.jk-sheet__close img { display: block; width: 24px; height: 24px; }
+
+/* Body (Options): 남는 높이를 채우고 넘치면 세로 스크롤, 스크롤바는 노출하지 않는다 */
+.jk-sheet__body {
+  flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; gap: 10px;
+  padding: 0 16px 16px; overflow-y: auto; scrollbar-width: none;
+}
+.jk-sheet__body::-webkit-scrollbar { display: none; }
+.jk-sheet__body > * { flex: none; }
+
+/* CTA: 375×92, button h52 */
+.jk-sheet__cta { flex: none; padding: 16px 20px 24px; background: var(--bg-base); }
+.jk-sheet-btn {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 52px; padding: 0;
+  border: 0; border-radius: var(--radius-full); background: var(--button-primary-bg-default);
+  font-size: 16px; line-height: 24px; font-weight: 700; color: var(--button-text-default);
+}
+.jk-sheet-btn:hover, .jk-sheet-btn.is-hover { background: var(--button-primary-bg-hover); }
+
+/* Home indicator: 375×13, bar 134×5 */
+.jk-sheet__home { flex: none; display: flex; justify-content: center; padding-bottom: 8px; }
+.jk-sheet__home::before { content: ""; width: 134px; height: 5px; border-radius: 3px; background: var(--gray-900); }
+
+/* ---------- Content: dropdown ---------- */
+.jk-sheet-select { border: 1px solid var(--border-default); border-radius: var(--radius-8); background: var(--bg-base); }
+.jk-sheet-select.is-open { border-color: var(--border-active); overflow: hidden; }
+.jk-sheet .jk-sheet-select__list { margin: 0; padding: 0; list-style: none; max-width: none; font-size: inherit; line-height: inherit; }
+.jk-sheet-select__row {
+  display: flex; align-items: center; gap: 8px; width: 100%; height: 48px; padding: 12px;
+  border: 0; background: none; text-align: left;
+  font-size: 14px; line-height: 21px; font-weight: 400; color: var(--text-primary);
+}
+.jk-sheet-select__trigger { border-radius: var(--radius-6); }
+.jk-sheet-select__row > span:first-child { flex: 1 1 0; min-width: 0; }
+.jk-sheet-select__chevron { flex: none; display: block; width: 20px; height: 21px; transform: scaleY(-1); }
+.jk-sheet-select.is-open .jk-sheet-select__chevron { transform: none; }
+.jk-sheet-select__row.is-disabled { background: var(--bg-surface-subtle); color: var(--text-disabled); }
+.jk-sheet-badge {
+  flex: none; padding: 8px 12px; border: 1px solid var(--border-default); border-radius: var(--radius-full);
+  background: var(--bg-base); font-size: 12px; line-height: 17px; font-weight: 600; color: var(--text-primary); white-space: nowrap;
+}
+
+/* ---------- Content: selected item ---------- */
+.jk-sheet-selected { display: flex; flex-direction: column; gap: 10px; padding: 12px; border-radius: var(--radius-8); background: var(--bg-surface-subtle); }
+.jk-sheet-selected__row { display: flex; align-items: center; justify-content: space-between; }
+.jk-sheet-selected__name { font-size: 14px; line-height: 21px; white-space: nowrap; }
+.jk-sheet-selected__remove { flex: none; width: 12px; height: 12px; padding: 0; border: 0; background: none; }
+.jk-sheet-selected__remove img { display: block; width: 12px; height: 12px; }
+.jk-sheet-selected__price { font-size: 13px; line-height: 1.4; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+.jk-sheet-stepper {
+  display: flex; align-items: center; justify-content: space-between; width: 84px; height: 32px; padding: 0 8px;
+  border: 1px solid var(--border-default); border-radius: var(--radius-8); background: var(--bg-base);
+  line-height: 1.4; letter-spacing: -0.02em;
+}
+.jk-sheet-stepper button { padding: 0; border: 0; background: none; font-size: 13px; line-height: 1.4; letter-spacing: inherit; color: var(--text-primary); }
+.jk-sheet-stepper button:first-child { color: var(--text-secondary); }
+.jk-sheet-stepper output { font-size: 12px; font-weight: 500; color: var(--text-primary); }
+
+/* ---------- Content: total / coupon row ---------- */
+.jk-sheet__summary {
+  flex: none; display: flex; align-items: center; gap: 6px; padding: 16px 16px 8px;
+  border-top: 1px solid var(--gray-200); background: var(--bg-base); white-space: nowrap;
+}
+.jk-sheet__summary-label { flex: 1 1 0; min-width: 0; font-size: 14px; line-height: 21px; font-weight: 600; }
+.jk-sheet__summary-origin { font-size: 13px; line-height: 20px; color: var(--text-tertiary); text-decoration: line-through; }
+.jk-sheet__summary-rate { font-size: 13px; line-height: 20px; font-weight: 700; color: var(--jk-sheet-discount); }
+.jk-sheet__summary-price { font-size: 20px; line-height: 24px; font-weight: 700; }
+
+.jk-sheet__coupon { flex: none; padding: 8px 16px; background: var(--bg-base); }
+.jk-sheet-couponlink {
+  display: flex; align-items: center; gap: 6px; width: 100%; padding: 12px;
+  border: 1px solid var(--border-default); border-radius: var(--radius-8); background: none; text-align: left;
+  font-size: 13px; line-height: 1.45; font-weight: 500; letter-spacing: -0.02em; color: var(--text-secondary);
+}
+.jk-sheet-couponlink > span { flex: 1 1 0; min-width: 0; }
+.jk-sheet-couponlink strong { font-weight: 500; color: var(--text-error); }
+.jk-sheet-couponlink img { flex: none; display: block; width: 20px; height: 20px; transform: rotate(-90deg) scaleY(-1); }
+
+/* ---------- Content: coupon cards ---------- */
+.jk-sheet .jk-sheet-coupons { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; max-width: none; }
+.jk-sheet-coupon {
+  display: flex; align-items: stretch; overflow: hidden;
+  border: 1px solid var(--border-default); border-radius: var(--radius-12); background: var(--bg-base);
+  line-height: 1.4; letter-spacing: -0.02em;
+}
+.jk-sheet-coupon__body { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 8px 16px 16px; }
+.jk-sheet-coupon__amount { font-size: 18px; font-weight: 700; color: var(--yellow-700); }
+.jk-sheet-coupon__info { display: flex; flex-direction: column; gap: 2px; font-weight: 500; }
+.jk-sheet-coupon__name { font-size: 14px; color: var(--text-primary); }
+.jk-sheet-coupon__cond { font-size: 12px; color: var(--text-tertiary); }
+.jk-sheet-coupon__date { padding: 3px 8px; border-radius: var(--radius-16); background: var(--bg-surface-subtle); font-size: 12px; font-weight: 400; color: var(--text-tertiary); }
+.jk-sheet-coupon__action { flex: none; display: flex; align-items: center; justify-content: center; padding-right: 16px; }
+.jk-sheet-coupon__btn { position: relative; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 100px; background: var(--primary-brand); overflow: hidden; }
+.jk-sheet-coupon__btn:hover, .jk-sheet-coupon__btn.is-hover { background: var(--button-primary-bg-hover); }
+.jk-sheet-coupon.is-disabled .jk-sheet-coupon__body,
+.jk-sheet-coupon.is-disabled .jk-sheet-coupon__action { background: var(--bg-surface-subtle); }
+.jk-sheet-coupon.is-disabled .jk-sheet-coupon__amount { color: var(--text-disabled); }
+.jk-sheet-coupon.is-disabled .jk-sheet-coupon__name { color: var(--text-secondary); }
+.jk-sheet-coupon.is-disabled .jk-sheet-coupon__btn { background: var(--bg-disabled); cursor: default; }
+.jk-sheet-coupon__check { position: absolute; left: 11px; top: 11px; width: 18px; height: 18px; }
+/* download icon: Figma 벡터 3개를 20×20 상자 안 원래 좌표에 놓는다 */
+.jk-sheet-icon-download { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; transform: translate(-50%, -50%); }
+.jk-sheet-icon-download img { position: absolute; display: block; }
+.jk-sheet-icon-download img:nth-child(1) { left: 2.914px; top: 11.254px; }
+.jk-sheet-icon-download img:nth-child(2) { left: 5.694px; top: 7.774px; }
+.jk-sheet-icon-download img:nth-child(3) { left: 9.164px; top: 2.914px; }
+
+/* ---------- Docs demo helpers ---------- */
+.jk-demo-sheet-viewport { position: relative; height: 815px; overflow: hidden; background: var(--bg-surface-subtle); }
+.jk-demo-sheet-viewport--crop { height: 600px; }
+.jk-demo-sheet-trigger { position: absolute; left: 20px; right: 20px; bottom: 37px; }
+.jk-demo-sheet-trigger .jk-sheet-btn { font-family: var(--font-sans); cursor: pointer; }
+.jk-demo-sheet-trigger .jk-sheet-btn:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
+.jk-demo-sheet-grid { width: 100%; display: flex; flex-wrap: wrap; gap: 32px 24px; align-items: flex-start; }
+.jk-demo-sheet-grid .stage-item { max-width: 100%; }

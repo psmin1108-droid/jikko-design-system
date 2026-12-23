@@ -1,0 +1,46 @@
+/* JIKKO UI — Pagination
+   출처: Figma component "Pagination" (580:9150) */
+.jk-pagination { max-width: 100%; }
+.jk-pagination__list { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; margin: 0; padding: 0; list-style: none; }
+.jk-pagination__item { display: flex; align-items: center; }
+.jk-page {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 40px; padding: 8px 16px; border: 0; border-radius: var(--radius-8);
+  background: transparent; color: var(--text-secondary);
+  font-family: var(--font-sans); font-size: 15px; font-weight: 500; line-height: 1; letter-spacing: -0.02em;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+.jk-page:focus-visible { outline: 2px solid var(--primary-action); outline-offset: -2px; }
+
+/* 현재 페이지 : 32×32 */
+.jk-page[aria-current="page"], .jk-page.is-current {
+  width: 32px; height: 32px; padding: 8px 0;
+  background: var(--button-primary-bg-default); color: var(--text-primary);
+}
+
+/* 생략 표시 */
+.jk-page--ellipsis { cursor: default; }
+
+/* 이전 / 다음 : 24px 아이콘 + 텍스트(좌우 8px) */
+.jk-page--prev, .jk-page--next { padding: 8px; }
+.jk-page__label { padding: 0 8px; }
+.jk-page__icon { flex: none; display: block; width: 24px; height: 24px; }
+
+.jk-page:disabled, .jk-page[aria-disabled="true"], .jk-page.is-disabled { color: var(--text-disabled); cursor: not-allowed; }
+.jk-page:disabled .jk-page__icon, .jk-page[aria-disabled="true"] .jk-page__icon, .jk-page.is-disabled .jk-page__icon { opacity: .4; }
+
+/* ---------- 문서용: Anatomy 번호 표시 (Figma 682:19015 의 좌표) ---------- */
+.pg-anatomy { position: relative; flex: none; width: 451px; margin: 40px 0 46px; }
+.pg-anatomy .jk-pagination__list { flex-wrap: nowrap; }
+.pg-mark {
+  position: absolute; display: flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; border-radius: 48px;
+  background: var(--text-primary); color: var(--text-invert);
+  font-size: 15px; font-weight: 700; line-height: 1; letter-spacing: -0.02em;
+}
+.pg-line { position: absolute; width: 1px; height: 17px; background: var(--text-primary); }
+.pg-line::after {
+  content: ""; position: absolute; left: -2px; width: 5px; height: 5px; border-radius: 50%; background: var(--text-primary);
+}
+.pg-mark + .pg-line::after { bottom: -2px; }
+.pg-line.is-up::after { top: -2px; bottom: auto; }

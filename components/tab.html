@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/tab.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tab · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/tab.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set1.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Tab</span>
+      </nav>
+      <h1>Tab</h1>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>States</h2>
+        <div class="stage stage--white">
+          <div class="stage-item"><button type="button" class="jk-tab">Text</button><span class="stage-label">Default</span></div>
+          <div class="stage-item"><button type="button" class="jk-tab is-hover">Text</button><span class="stage-label">Default-hover</span></div>
+          <div class="stage-item"><button type="button" class="jk-tab is-active">Text</button><span class="stage-label">Active</span></div>
+          <div class="stage-item"><button type="button" class="jk-tab is-active is-hover">Text</button><span class="stage-label">Active-hover</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Example</h2>
+        <div class="stage stage--white stage--column">
+          <div class="jk-tabs" role="tablist" aria-label="탭 예시" data-jk-tabs>
+            <button type="button" class="jk-tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Text</button>
+            <button type="button" class="jk-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Text</button>
+            <button type="button" class="jk-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Text</button>
+          </div>
+          <div class="jk-tabpanel stage-label" role="tabpanel" id="panel-1" aria-labelledby="tab-1">Panel 1</div>
+          <div class="jk-tabpanel stage-label" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>Panel 2</div>
+          <div class="jk-tabpanel stage-label" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>Panel 3</div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Height</td><td>40px</td></tr>
+            <tr><td>Padding</td><td>8px 16px</td></tr>
+            <tr><td>Radius</td><td>30px</td></tr>
+            <tr><td>Gap</td><td>4px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Medium / 24px</td></tr>
+            <tr><td>Default</td><td>1px <code>border/default</code> #E2E2DE</td></tr>
+            <tr><td>Default-hover</td><td><code>bg/surface-subtle</code> #F7F7F5 + 1px <code>button/secondary/border/default</code> #E2E2DE</td></tr>
+            <tr><td>Active</td><td><code>button/primary/bg/default</code> #FFE36A</td></tr>
+            <tr><td>Active-hover</td><td><code>button/primary/bg/hover</code> #FDB913</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;div class=&quot;jk-tabs&quot; role=&quot;tablist&quot; aria-label=&quot;탭&quot; data-jk-tabs&gt;
+  &lt;button type=&quot;button&quot; class=&quot;jk-tab&quot; role=&quot;tab&quot; id=&quot;tab-1&quot; aria-controls=&quot;panel-1&quot; aria-selected=&quot;true&quot;&gt;Text&lt;/button&gt;
+  &lt;button type=&quot;button&quot; class=&quot;jk-tab&quot; role=&quot;tab&quot; id=&quot;tab-2&quot; aria-controls=&quot;panel-2&quot; aria-selected=&quot;false&quot; tabindex=&quot;-1&quot;&gt;Text&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;jk-tabpanel&quot; role=&quot;tabpanel&quot; id=&quot;panel-1&quot; aria-labelledby=&quot;tab-1&quot;&gt;…&lt;/div&gt;
+&lt;div class=&quot;jk-tabpanel&quot; role=&quot;tabpanel&quot; id=&quot;panel-2&quot; aria-labelledby=&quot;tab-2&quot; hidden&gt;…&lt;/div&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

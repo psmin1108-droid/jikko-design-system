@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/mobile-header.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Header · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/mobile-header.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set2.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Mobile Header</span>
+      </nav>
+      <h1>Mobile Header</h1>
+      <p class="doc-desc">모바일(375) 화면 최상단에 놓이는 헤더. ‘나의 강의실’ 7개, ‘마이페이지’ 43개, ‘장바구니 + 구매하기’ 14개 화면의 헤더를 구성과 테마 기준으로 6개 유형으로 분류했다. Status: Draft — Figma 실측 기반이며 원본 화면의 헤더는 아직 인스턴스로 교체하지 않았다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>유형 분류</h2>
+        <div class="stage">
+          <div class="jk-demo-mheader-list">
+
+            <div class="stage-item">
+              <div class="device">
+                <header class="jk-mheader jk-mheader--default">
+                  <button class="jk-mheader__btn" type="button" aria-label="메뉴"><img src="../assets/img/components/mobile-header-icon-menu.svg" alt="" width="24" height="24"></button>
+                  <a class="jk-mheader__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/mobile-header-logo.svg" alt="" width="81" height="20"></a>
+                  <a class="jk-mheader__btn jk-mheader__btn--cart" href="#" aria-label="장바구니 3개"><img src="../assets/img/components/mobile-header-icon-cart.svg" alt="" width="24" height="24"><span class="jk-mheader__badge" aria-hidden="true">3</span></a>
+                </header>
+              </div>
+              <span class="stage-label">Type=Default, Theme=Light</span>
+            </div>
+
+            <div class="stage-item">
+              <div class="device">
+                <header class="jk-mheader jk-mheader--page">
+                  <div class="jk-mheader__lead">
+                    <button class="jk-mheader__btn" type="button" aria-label="뒤로가기"><img class="jk-mheader__chevron" src="../assets/img/components/mobile-header-icon-chevron.svg" alt="" width="14" height="8"></button>
+                    <strong class="jk-mheader__title">마이페이지</strong>
+                  </div>
+                  <div class="jk-mheader__actions">
+                    <a class="jk-mheader__btn jk-mheader__btn--cart" href="#" aria-label="장바구니 3개"><img src="../assets/img/components/mobile-header-icon-cart.svg" alt="" width="24" height="24"><span class="jk-mheader__badge" aria-hidden="true">3</span></a>
+                    <button class="jk-mheader__btn" type="button" aria-label="메뉴"><img src="../assets/img/components/mobile-header-icon-menu.svg" alt="" width="24" height="24"></button>
+                  </div>
+                </header>
+              </div>
+              <span class="stage-label">Type=Page, Theme=Light</span>
+            </div>
+
+            <div class="stage-item">
+              <div class="device">
+                <header class="jk-mheader jk-mheader--player">
+                  <button class="jk-mheader__btn" type="button" aria-label="뒤로가기"><img class="jk-mheader__chevron" src="../assets/img/components/mobile-header-icon-chevron.svg" alt="" width="14" height="8"></button>
+                  <strong class="jk-mheader__title">직코 베이직 블록코딩 마스터</strong>
+                </header>
+              </div>
+              <span class="stage-label">Type=Player, Theme=Light</span>
+            </div>
+
+            <div class="stage-item">
+              <div class="device">
+                <header class="jk-mheader jk-mheader--player jk-mheader--dark">
+                  <button class="jk-mheader__btn" type="button" aria-label="뒤로가기"><img src="../assets/img/components/mobile-header-icon-back-dark.svg" alt="" width="24" height="24"></button>
+                  <strong class="jk-mheader__title">직코 베이직 블록코딩 마스터</strong>
+                </header>
+              </div>
+              <span class="stage-label">Type=Player, Theme=Dark</span>
+            </div>
+
+            <div class="stage-item">
+              <div class="device">
+                <header class="jk-mheader jk-mheader--close">
+                  <button class="jk-mheader__btn" type="button" aria-label="닫기"><img src="../assets/img/components/mobile-header-icon-close.svg" alt="" width="24" height="24"></button>
+                  <strong class="jk-mheader__title">마이페이지</strong>
+                  <span class="jk-mheader__spacer" aria-hidden="true"></span>
+                </header>
+              </div>
+              <span class="stage-label">Type=Close, Theme=Light</span>
+            </div>
+
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>유형</th><th>구성</th><th>사용 화면</th></tr></thead>
+            <tbody>
+              <tr><td>Default / Light</td><td>햄버거 · 로고(중앙) · 장바구니(개수 배지)</td><td>3개 — 대시보드, 빈 상태, 수강 만료</td></tr>
+              <tr><td>Page / Light</td><td>뒤로가기 · 페이지명 · 장바구니(개수 배지) · 햄버거</td><td>1개 — 마이페이지 대시보드</td></tr>
+              <tr><td>Sub / Light</td><td>뒤로가기 · 페이지명</td><td>45개 — 마이페이지 하위, 장바구니·구매</td></tr>
+              <tr><td>Sub / Dark</td><td>뒤로가기 · 강의명</td><td>3개 — 강의목차, 강의자료, 학습도구</td></tr>
+              <tr><td>Close / Light</td><td>닫기(X) · 제목(중앙)</td><td>11개 — 주문 취소, 반품, 교환 신청</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Player와 Close 원본 헤더는 배경이 투명하고 화면 배경 위에 놓여 있다. 컴포넌트에는 배경색을 채워 단독으로도 보이게 했습니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>전체 규격</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>속성</th><th>값</th><th>토큰</th></tr></thead>
+            <tbody>
+              <tr><td>크기</td><td>375 × 56</td><td>—</td></tr>
+              <tr><td>좌우 여백</td><td>Page 20 px / 그 외 16 px</td><td>—</td></tr>
+              <tr><td>아이콘 박스</td><td>24 × 24</td><td>—</td></tr>
+              <tr><td>배경</td><td>Dark #1B1B19 / 그 외 #FFFFFF</td><td>— / bg/base</td></tr>
+              <tr><td>하단 보더</td><td>Default 1 px #EEEEEB / 그 외 없음</td><td>Gray/200</td></tr>
+              <tr><td>로고</td><td>81 × 20, 중앙 배치 (Default)</td><td>—</td></tr>
+              <tr><td>아이콘–제목 간격</td><td>Page · Sub · Close 4 px</td><td>—</td></tr>
+              <tr><td>제목</td><td>Pretendard Bold — Player Light 16 / 그 외 18</td><td>text/primary (Dark: bg/surface)</td></tr>
+              <tr><td>우측 아이콘 간격</td><td>20 px (Page)</td><td>—</td></tr>
+              <tr><td>장바구니 배지</td><td>높이 16, Bold — Default 10 · Page 11, 배경 #F26822</td><td>Red/500</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;!-- Type=Default, Theme=Light --&gt;
+&lt;header class="jk-mheader jk-mheader--default"&gt;
+  &lt;button class="jk-mheader__btn" type="button" aria-label="메뉴"&gt;&lt;img src="mobile-header-icon-menu.svg" alt=""&gt;&lt;/button&gt;
+  &lt;a class="jk-mheader__logo" href="/" aria-label="직코 홈"&gt;&lt;img src="mobile-header-logo.svg" alt=""&gt;&lt;/a&gt;
+  &lt;a class="jk-mheader__btn jk-mheader__btn--cart" href="#" aria-label="장바구니 3개"&gt;
+    &lt;img src="mobile-header-icon-cart.svg" alt=""&gt;
+    &lt;span class="jk-mheader__badge" aria-hidden="true"&gt;3&lt;/span&gt;
+  &lt;/a&gt;
+&lt;/header&gt;
+
+&lt;!-- Type=Page, Theme=Light --&gt;
+&lt;header class="jk-mheader jk-mheader--page"&gt;
+  &lt;div class="jk-mheader__lead"&gt;
+    &lt;button class="jk-mheader__btn" type="button" aria-label="뒤로가기"&gt;&lt;img class="jk-mheader__chevron" src="mobile-header-icon-chevron.svg" alt=""&gt;&lt;/button&gt;
+    &lt;strong class="jk-mheader__title"&gt;마이페이지&lt;/strong&gt;
+  &lt;/div&gt;
+  &lt;div class="jk-mheader__actions"&gt; … &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;!-- Type=Player, Theme=Dark --&gt;
+&lt;header class="jk-mheader jk-mheader--player jk-mheader--dark"&gt;
+  &lt;button class="jk-mheader__btn" type="button" aria-label="뒤로가기"&gt;&lt;img src="mobile-header-icon-back-dark.svg" alt=""&gt;&lt;/button&gt;
+  &lt;strong class="jk-mheader__title"&gt;직코 베이직 블록코딩 마스터&lt;/strong&gt;
+&lt;/header&gt;
+
+&lt;!-- Type=Close, Theme=Light --&gt;
+&lt;header class="jk-mheader jk-mheader--close"&gt;
+  &lt;button class="jk-mheader__btn" type="button" aria-label="닫기"&gt;&lt;img src="mobile-header-icon-close.svg" alt=""&gt;&lt;/button&gt;
+  &lt;strong class="jk-mheader__title"&gt;마이페이지&lt;/strong&gt;
+  &lt;span class="jk-mheader__spacer" aria-hidden="true"&gt;&lt;/span&gt;
+&lt;/header&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

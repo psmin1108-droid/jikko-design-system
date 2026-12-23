@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/spacing.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spacing · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Spacing</span>
+      </nav>
+      <h1>Spacing</h1>
+      <p class="doc-desc">화면 요소 사이의 여백과 간격을 정하는 단위입니다. 8point Grid 를 기준으로 한 아홉 가지 값을 사용합니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>8point Grid</h2>
+        <div class="stage stage--left fd-stage--block">
+          <p class="fd-stage-title">8point Grid</p>
+          <div class="fd-scale fd-scale--space" role="img" aria-label="2, 4, 8, 12, 16, 20, 24, 32, 40px 간격 단위를 정사각형 크기로 비교한 그림"><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-2);height:var(--space-2)"></i><span>2px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-4);height:var(--space-4)"></i><span>4px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-8);height:var(--space-8)"></i><span>8px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-12);height:var(--space-12)"></i><span>12px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-16);height:var(--space-16)"></i><span>16px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-20);height:var(--space-20)"></i><span>20px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-24);height:var(--space-24)"></i><span>24px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-32);height:var(--space-32)"></i><span>32px</span></div><div class="fd-scale-item"><i class="fd-block" style="width:var(--space-40);height:var(--space-40)"></i><span>40px</span></div></div>
+        </div>
+        <p>스페이싱의 기본 단위는 4와 8의 배수에 기반한 8가지로 규정하여 사용합니다. 8의 배수는 가장 큰 기본 배수이며 8이 포함하고 있는 2와 4의 배수도 사용 가능합니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Token</h2>
+        <p>여백(padding), 간격(gap), 바깥 여백(margin)에는 아래 변수만 씁니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>CSS variable</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>space-2</td><td><code>--space-2</code></td><td class="num">2px</td></tr>
+              <tr><td>space-4</td><td><code>--space-4</code></td><td class="num">4px</td></tr>
+              <tr><td>space-8</td><td><code>--space-8</code></td><td class="num">8px</td></tr>
+              <tr><td>space-12</td><td><code>--space-12</code></td><td class="num">12px</td></tr>
+              <tr><td>space-16</td><td><code>--space-16</code></td><td class="num">16px</td></tr>
+              <tr><td>space-20</td><td><code>--space-20</code></td><td class="num">20px</td></tr>
+              <tr><td>space-24</td><td><code>--space-24</code></td><td class="num">24px</td></tr>
+              <tr><td>space-32</td><td><code>--space-32</code></td><td class="num">32px</td></tr>
+              <tr><td>space-40</td><td><code>--space-40</code></td><td class="num">40px</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code"><code>.card { padding: var(--space-24); gap: var(--space-16); }</code></pre>
+      </section>
+
+      <section class="doc-section">
+        <h2>Do / Don't</h2>
+        <div class="dodont">
+          <figure class="do"><div class="dodont-stage"><div class="fd-usage"><div class="fd-usage-box" style="padding:var(--space-16);gap:var(--space-8)"><i></i><i></i></div></div></div><figcaption><strong>Do</strong>스케일에 있는 값(16px · 8px)으로 여백과 간격을 잡습니다.</figcaption></figure>
+          <figure class="dont"><div class="dodont-stage"><div class="fd-usage"><div class="fd-usage-box" style="padding:15px;gap:5px"><i></i><i></i></div></div></div><figcaption><strong>Don't</strong>15px · 5px 처럼 스케일에 없는 값을 쓰지 않습니다.</figcaption></figure>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/pagination.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagination · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/pagination.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set1.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Pagination</span>
+      </nav>
+      <h1>Pagination</h1>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Anatomy</h2>
+        <div class="stage">
+          <div class="pg-anatomy">
+            <nav class="jk-pagination" aria-label="페이지 이동" data-jk-pagination>
+              <ul class="jk-pagination__list">
+                <li class="jk-pagination__item"><button type="button" class="jk-page jk-page--prev" data-prev><img class="jk-page__icon" src="../assets/img/components/pagination-chevron-left.svg" alt=""><span class="jk-page__label">이전</span></button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page>1</button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page aria-current="page">2</button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page>3</button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page>4</button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page>5</button></li>
+                <li class="jk-pagination__item"><span class="jk-page jk-page--ellipsis" aria-hidden="true">...</span></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page" data-page>11</button></li>
+                <li class="jk-pagination__item"><button type="button" class="jk-page jk-page--next" data-next><span class="jk-page__label">다음</span><img class="jk-page__icon" src="../assets/img/components/pagination-chevron-right.svg" alt=""></button></li>
+              </ul>
+            </nav>
+            <div aria-hidden="true"><span class="pg-mark" style="left:40px;top:-40px">1</span><span class="pg-line" style="left:52px;top:-14px"></span><span class="pg-mark" style="left:123px;top:46px">2</span><span class="pg-line is-up" style="left:135px;top:37px"></span><span class="pg-mark" style="left:383px;top:46px">4</span><span class="pg-line is-up" style="left:395px;top:37px"></span><span class="pg-mark" style="left:416px;top:46px">3</span><span class="pg-line is-up" style="left:428px;top:37px"></span></div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Description</th></tr></thead>
+            <tbody>
+            <tr><td>1. 첫 페이지 버튼</td><td>첫 페이지로 이동하는 버튼입니다. 현재 페이지가 첫 페이지인 경우 비활성 상태로 표시됩니다.</td></tr>
+            <tr><td>2. 페이지 버튼</td><td>각 페이지 번호를 나타내는 버튼입니다. 페이지 번호는 연속적으로 표시되며, 현재 위치는 시각적으로 구분됩니다.</td></tr>
+            <tr><td>3. 페이지 이동 버튼</td><td>현재 페이지를 기준으로 한 단계 이전 또는 다음 페이지로 이동하는 버튼입니다. 첫 페이지에서는 다음 버튼만 노출되며, 2페이지 이상부터 이전 버튼이 함께 표시됩니다.</td></tr>
+            <tr><td>4. 마지막 페이지 버튼</td><td>마지막 페이지로 이동하는 버튼입니다. 현재 페이지가 마지막 페이지인 경우 비활성 상태로 표시됩니다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Size</td><td>451 × 40px</td></tr>
+            <tr><td>Item</td><td>Height 40px · Padding 8px · Text 좌우 8px</td></tr>
+            <tr><td>Current</td><td>32 × 32px · Radius 8px · <code>button/primary/bg/default</code> #FFE36A · <code>text/primary</code> #2D2D2D</td></tr>
+            <tr><td>Icon</td><td>24 × 24px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Medium 15px / 100%, -2% · <code>text/secondary</code> #777772</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;nav class=&quot;jk-pagination&quot; aria-label=&quot;페이지 이동&quot; data-jk-pagination&gt;
+  &lt;ul class=&quot;jk-pagination__list&quot;&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;
+      &lt;button type=&quot;button&quot; class=&quot;jk-page jk-page--prev&quot; data-prev&gt;
+        &lt;img class=&quot;jk-page__icon&quot; src=&quot;assets/img/components/pagination-chevron-left.svg&quot; alt=&quot;&quot;&gt;
+        &lt;span class=&quot;jk-page__label&quot;&gt;이전&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/li&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;jk-page&quot; data-page&gt;1&lt;/button&gt;&lt;/li&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;jk-page&quot; data-page aria-current=&quot;page&quot;&gt;2&lt;/button&gt;&lt;/li&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;&lt;span class=&quot;jk-page jk-page--ellipsis&quot; aria-hidden=&quot;true&quot;&gt;...&lt;/span&gt;&lt;/li&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;jk-page&quot; data-page&gt;11&lt;/button&gt;&lt;/li&gt;
+    &lt;li class=&quot;jk-pagination__item&quot;&gt;
+      &lt;button type=&quot;button&quot; class=&quot;jk-page jk-page--next&quot; data-next&gt;
+        &lt;span class=&quot;jk-page__label&quot;&gt;다음&lt;/span&gt;
+        &lt;img class=&quot;jk-page__icon&quot; src=&quot;assets/img/components/pagination-chevron-right.svg&quot; alt=&quot;&quot;&gt;
+      &lt;/button&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/gnb.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GNB · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/gnb.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set2.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>GNB</span>
+      </nav>
+      <h1>GNB</h1>
+      <p class="doc-desc">모든 페이지 최상단에 놓이는 전역 내비게이션. 배경·하단 보더는 화면 끝까지(1920), 콘텐츠는 내부 컨테이너 폭으로 제한된다. Status: Draft — Figma 실측 기반이며 hover/active 상태는 파일에 미정의. Source: node 450:19898 내 header 인스턴스 560:7590 ← 컴포넌트 560:6216.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>전체 규격</h2>
+        <div class="stage stage--flush">
+          <div class="jk-demo-gnb-scroll" role="region" aria-label="GNB 1920 × 98 — 가로로 스크롤" tabindex="0" data-jk-scroll-x="300">
+      <header class="jk-gnb">
+        <div class="jk-gnb__inner">
+          <div class="jk-gnb__row jk-gnb__row--util">
+            <a class="jk-gnb__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/gnb-logo.svg" alt="" width="73" height="18"></a>
+            <nav class="jk-gnb__util" aria-label="유틸리티">
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-ground.svg" alt="" width="16" height="16"><span>직코그라운드</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-classroom.svg" alt="" width="16" height="16"><span>나의강의실</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><span class="jk-gnb__util-icon jk-gnb__util-icon--cart" aria-hidden="true"><img src="../assets/img/components/gnb-icon-cart-glyph.svg" alt="" width="12" height="10"></span><span>장바구니</span></a>
+            </nav>
+          </div>
+          <div class="jk-gnb__row jk-gnb__row--main">
+            <nav class="jk-gnb__nav" aria-label="주요 메뉴">
+              <ul class="jk-gnb__list">
+              <li><a class="jk-gnb__link" href="#">사업 영역</a></li>
+              <li><a class="jk-gnb__link" href="#">솔루션</a></li>
+              <li><a class="jk-gnb__link" href="#">기업 소개</a></li>
+              <li><a class="jk-gnb__link" href="#">커뮤니티</a></li>
+              <li><a class="jk-gnb__link" href="#">스토어</a></li>
+              <li><a class="jk-gnb__link jk-gnb__link--accent" href="#">학교/선생님이시라면?</a></li>
+              </ul>
+            </nav>
+            <div class="jk-gnb__actions">
+              <form class="jk-gnb__search" role="search" action="#">
+                <img src="../assets/img/components/gnb-icon-search.svg" alt="" width="20" height="20">
+                <input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색">
+              </form>
+              <a class="jk-gnb__cta" href="#">10초 간편 문의</a>
+              <a class="jk-gnb__account" href="#">로그인</a>
+            </div>
+          </div>
+        </div>
+      </header>
+          </div>
+        </div>
+        <p class="stage-caption">header · 1920 × 98 — 좁은 화면에서는 예시 안에서 가로로 스크롤된다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>속성</th><th>값</th><th>토큰</th></tr></thead>
+            <tbody>
+              <tr><td>크기</td><td>1920 × 98 — 배경 full-width, 콘텐츠는 컨테이너 폭</td><td>—</td></tr>
+              <tr><td>높이</td><td>98 px (데스크톱)</td><td>DESIGN.md §3.5 "Landing header 98px" 일치 ✅</td></tr>
+              <tr><td>배경</td><td>#FFFFFF</td><td>bg-base</td></tr>
+              <tr><td>하단 보더</td><td>1 px solid #E2E2DE</td><td>border-default (Gray/300)</td></tr>
+              <tr><td>그림자 / elevation</td><td>없음</td><td>—</td></tr>
+              <tr><td>내부 콘텐츠 스팬</td><td>1210 px (x 320 → 1530)</td><td>⚠️ 콘텐츠 컨테이너 1140과 불일치</td></tr>
+              <tr><td>sticky 여부</td><td>미정의 (Figma는 위치 정보를 담지 않음)</td><td>기존 구현은 position: relative</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">⚠️ GNB 내부 스팬 1210(x 320–1530)은 콘텐츠 컨테이너 1140(x 390–1530)과 우단만 일치하고 좌측이 70px 더 왼쪽이다. GNB가 1140 그리드에 정렬되어 있지 않다 — 의도된 디자인인지 정렬 실수인지 미확인이며, 구현 전 디자이너 확인이 필요한 최우선 항목이다.</div>
+        <p class="muted">⚠️ Figma 상으로는 auto-layout 행 프레임이 존재하지 않는다. 하나의 98px 프레임 안에 5개 클러스터가 절대좌표로 배치되어 있고 "2행"은 시각적 결과다. 구현에서는 Row 1(유틸/로고) · Row 2(내비/검색/CTA) 2행 구조로 재구성하는 것을 권장한다.</p>
+        <div class="stage stage--white stage--left">
+          <div class="jk-demo-gnb-ov" role="img" aria-label="GNB 클러스터 배치 개요: 로고, 유틸 링크, 메인 내비, 검색, CTA+로그인">
+            <span class="jk-demo-gnb-ov__note">화면 1920 · scale 0.5 (960 × 49로 축소)</span>
+            <span class="jk-demo-gnb-ov__bar">
+              <span class="jk-demo-gnb-ov__block" style="left:160px;top:5px;width:44px;height:15px"></span><span class="jk-demo-gnb-ov__label" style="left:174px;top:7px">로고</span>
+              <span class="jk-demo-gnb-ov__block" style="left:670.5px;top:5px;width:94.5px;height:14px"></span><span class="jk-demo-gnb-ov__label" style="left:700px;top:6px">유틸 링크</span>
+              <span class="jk-demo-gnb-ov__block" style="left:160px;top:19px;width:338px;height:30px"></span><span class="jk-demo-gnb-ov__label" style="left:312px;top:28px">메인 내비</span>
+              <span class="jk-demo-gnb-ov__block" style="left:540.5px;top:25px;width:124.5px;height:18px"></span><span class="jk-demo-gnb-ov__label" style="left:594px;top:28px">검색</span>
+              <span class="jk-demo-gnb-ov__block" style="left:673px;top:19px;width:92px;height:30px"></span><span class="jk-demo-gnb-ov__label" style="left:696px;top:28px">CTA+로그인</span>
+            </span>
+            <span class="jk-demo-gnb-ov__edge"></span>
+            <span class="jk-demo-gnb-ov__edge-label">▲ 컨테이너 좌단 x=390 — GNB 좌단 320과 70px 차</span>
+            <span class="jk-demo-gnb-ov__span"></span>
+            <span class="jk-demo-gnb-ov__tick" style="left:160px"></span>
+            <span class="jk-demo-gnb-ov__tick" style="left:764px"></span>
+            <span class="jk-demo-gnb-ov__span-label">내부 콘텐츠 스팬 1210 (x 320 → 1530)</span>
+          </div>
+        </div>
+        <p class="muted">클러스터 배치 개요 — 블록은 실제 클러스터 좌표를 0.5배로 축소한 것이다. 좌표 원값은 아래 표 참조.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Variants</h2>
+        <h3>header</h3>
+        <div class="stage stage--flush">
+          <div class="jk-demo-gnb-scroll" role="region" aria-label="header (로그인 전) — 가로로 스크롤" tabindex="0" data-jk-scroll-x="300">
+      <header class="jk-gnb">
+        <div class="jk-gnb__inner">
+          <div class="jk-gnb__row jk-gnb__row--util">
+            <a class="jk-gnb__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/gnb-logo.svg" alt="" width="73" height="18"></a>
+            <nav class="jk-gnb__util" aria-label="유틸리티">
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-ground.svg" alt="" width="16" height="16"><span>직코그라운드</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-classroom.svg" alt="" width="16" height="16"><span>나의강의실</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><span class="jk-gnb__util-icon jk-gnb__util-icon--cart" aria-hidden="true"><img src="../assets/img/components/gnb-icon-cart-glyph.svg" alt="" width="12" height="10"></span><span>장바구니</span></a>
+            </nav>
+          </div>
+          <div class="jk-gnb__row jk-gnb__row--main">
+            <nav class="jk-gnb__nav" aria-label="주요 메뉴">
+              <ul class="jk-gnb__list">
+              <li><a class="jk-gnb__link" href="#">사업 영역</a></li>
+              <li><a class="jk-gnb__link" href="#">솔루션</a></li>
+              <li><a class="jk-gnb__link" href="#">기업 소개</a></li>
+              <li><a class="jk-gnb__link" href="#">커뮤니티</a></li>
+              <li><a class="jk-gnb__link" href="#">스토어</a></li>
+              <li><a class="jk-gnb__link jk-gnb__link--accent" href="#">학교/선생님이시라면?</a></li>
+              </ul>
+            </nav>
+            <div class="jk-gnb__actions">
+              <form class="jk-gnb__search" role="search" action="#">
+                <img src="../assets/img/components/gnb-icon-search.svg" alt="" width="20" height="20">
+                <input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색">
+              </form>
+              <a class="jk-gnb__cta" href="#">10초 간편 문의</a>
+              <a class="jk-gnb__account" href="#">로그인</a>
+            </div>
+          </div>
+        </div>
+      </header>
+          </div>
+        </div>
+        <h3>header · showAlert</h3>
+        <div class="stage stage--flush">
+          <div class="jk-demo-gnb-scroll" role="region" aria-label="header showAlert — 가로로 스크롤" tabindex="0" data-jk-scroll-x="300">
+      <header class="jk-gnb">
+        <div class="jk-gnb__inner">
+          <div class="jk-gnb__row jk-gnb__row--util">
+            <a class="jk-gnb__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/gnb-logo.svg" alt="" width="73" height="18"></a>
+            <nav class="jk-gnb__util" aria-label="유틸리티">
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-ground.svg" alt="" width="16" height="16"><span>직코그라운드</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-classroom.svg" alt="" width="16" height="16"><span>나의강의실</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><span class="jk-gnb__util-icon jk-gnb__util-icon--cart" aria-hidden="true"><img src="../assets/img/components/gnb-icon-cart-glyph.svg" alt="" width="12" height="10"></span><span>장바구니</span></a>
+            </nav>
+          </div>
+          <div class="jk-gnb__row jk-gnb__row--main">
+            <nav class="jk-gnb__nav" aria-label="주요 메뉴">
+              <ul class="jk-gnb__list">
+              <li><a class="jk-gnb__link" href="#">사업 영역</a></li>
+              <li><a class="jk-gnb__link" href="#">솔루션</a></li>
+              <li><a class="jk-gnb__link" href="#">기업 소개</a></li>
+              <li><a class="jk-gnb__link" href="#">커뮤니티</a></li>
+              <li><a class="jk-gnb__link" href="#">스토어</a></li>
+              <li><a class="jk-gnb__link jk-gnb__link--accent" href="#">학교/선생님이시라면?</a></li>
+              </ul>
+            </nav>
+            <div class="jk-gnb__actions">
+              <form class="jk-gnb__search" role="search" action="#">
+                <img src="../assets/img/components/gnb-icon-search.svg" alt="" width="20" height="20">
+                <input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색">
+              </form>
+              <a class="jk-gnb__cta" href="#">10초 간편 문의</a>
+              <a class="jk-gnb__account" href="#">로그인<span class="jk-gnb__alert" aria-hidden="true"></span></a>
+            </div>
+          </div>
+        </div>
+      </header>
+          </div>
+        </div>
+        <h3>header-로그인 후</h3>
+        <div class="stage stage--flush">
+          <div class="jk-demo-gnb-scroll" role="region" aria-label="header-로그인 후 — 가로로 스크롤" tabindex="0" data-jk-scroll-x="300">
+      <header class="jk-gnb">
+        <div class="jk-gnb__inner">
+          <div class="jk-gnb__row jk-gnb__row--util">
+            <a class="jk-gnb__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/gnb-logo.svg" alt="" width="73" height="18"></a>
+            <nav class="jk-gnb__util" aria-label="유틸리티">
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-ground.svg" alt="" width="16" height="16"><span>직코그라운드</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-classroom.svg" alt="" width="16" height="16"><span>나의강의실</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><span class="jk-gnb__util-icon jk-gnb__util-icon--cart" aria-hidden="true"><img src="../assets/img/components/gnb-icon-cart-glyph.svg" alt="" width="12" height="10"></span><span>장바구니</span></a>
+            </nav>
+          </div>
+          <div class="jk-gnb__row jk-gnb__row--main">
+            <nav class="jk-gnb__nav" aria-label="주요 메뉴">
+              <ul class="jk-gnb__list">
+              <li><a class="jk-gnb__link" href="#">사업 영역</a></li>
+              <li><a class="jk-gnb__link" href="#">솔루션</a></li>
+              <li><a class="jk-gnb__link" href="#">기업 소개</a></li>
+              <li><a class="jk-gnb__link" href="#">커뮤니티</a></li>
+              <li><a class="jk-gnb__link" href="#">스토어</a></li>
+              <li><a class="jk-gnb__link jk-gnb__link--accent" href="#">학교/선생님이시라면?</a></li>
+              </ul>
+            </nav>
+            <div class="jk-gnb__actions">
+              <form class="jk-gnb__search" role="search" action="#">
+                <img src="../assets/img/components/gnb-icon-search.svg" alt="" width="20" height="20">
+                <input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색">
+              </form>
+              <a class="jk-gnb__cta" href="#">10초 간편 문의</a>
+              <a class="jk-gnb__account" href="#">MY</a>
+            </div>
+          </div>
+        </div>
+      </header>
+          </div>
+        </div>
+        <h3>my-btn-alert</h3>
+        <div class="stage">
+          <div class="stage-item"><a class="jk-gnb__account" href="#">MY</a><span class="stage-label">MY</span></div>
+          <div class="stage-item"><a class="jk-gnb__account" href="#">MY<span class="jk-gnb__alert jk-gnb__alert--s" aria-hidden="true"></span></a><span class="stage-label">my-btn-alert</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>카테고리</h2>
+        <div class="stage stage--column stage--left stage--top">
+          <div class="jk-gnb-menu is-open">
+            <span class="jk-gnb-menu__title">직코 사업 영역</span>
+            <div class="jk-gnb-menu__col">
+              <a class="jk-gnb-menu__item is-hover" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-edu.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">SW·AI 교육 운영</span><span class="jk-gnb-menu__desc">맞춤 실습 중심 교육</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <span class="jk-gnb-menu__icon jk-gnb-menu__icon--space" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">교육 공간 구축·운영</span><span class="jk-gnb-menu__desc">창의적 배움이 실현되는 교육 환경</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-contents.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">맞춤형 교육 콘텐츠 개발</span><span class="jk-gnb-menu__desc">대상과 목적에 맞춘 콘텐츠 설계</span></span>
+                </a>
+            </div>
+            <div class="jk-gnb-menu__col">
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-event.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">SW·AI 대회·행사 운영</span><span class="jk-gnb-menu__desc">도전과 경험으로 넓히는 참여의 장</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-training.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">교원 연수·전문 인력 양성</span><span class="jk-gnb-menu__desc">현장에 바로 적용하는 교육 전문성 강화</span></span>
+                </a>
+            </div>
+          </div>
+          <div class="jk-gnb-menu is-open">
+            <span class="jk-gnb-menu__title">직코 교육 제품</span>
+            <div class="jk-gnb-menu__col">
+              <a class="jk-gnb-menu__item is-hover" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-hw.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">HW 교구재</span><span class="jk-gnb-menu__desc">하드웨어 코딩 교구재</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-lab.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">직코랩</span><span class="jk-gnb-menu__desc">직코 자체 코딩 프로그램</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-ground.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">직코 그라운드<img src="../assets/img/components/gnb-badge-new.svg" alt="신규" width="14" height="14"></span><span class="jk-gnb-menu__desc">직코의 새로운 교육 솔루션</span></span>
+                </a>
+            </div>
+          </div>
+          <div class="jk-gnb-menu is-open">
+            <span class="jk-gnb-menu__title">기업 소개</span>
+            <div class="jk-gnb-menu__col">
+              <a class="jk-gnb-menu__item is-hover" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-company.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">메이킷올</span><span class="jk-gnb-menu__desc">메이킷올이 지향하는 방향성</span></span>
+                </a>
+              <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-history.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">연혁</span><span class="jk-gnb-menu__desc">메이킷올이 걸어온 길</span></span>
+                </a>
+            </div>
+          </div>
+        </div>
+        <h3>Live</h3>
+        <div class="stage stage--flush">
+          <div class="jk-demo-gnb-scroll jk-demo-gnb-scroll--live" role="region" aria-label="드롭다운이 열리는 GNB — 가로로 스크롤" tabindex="0" data-jk-scroll-x="300">
+      <header class="jk-gnb" data-jk-gnb>
+        <div class="jk-gnb__inner">
+          <div class="jk-gnb__row jk-gnb__row--util">
+            <a class="jk-gnb__logo" href="#" aria-label="직코 홈"><img src="../assets/img/components/gnb-logo.svg" alt="" width="73" height="18"></a>
+            <nav class="jk-gnb__util" aria-label="유틸리티">
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-ground.svg" alt="" width="16" height="16"><span>직코그라운드</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><img class="jk-gnb__util-icon" src="../assets/img/components/gnb-icon-classroom.svg" alt="" width="16" height="16"><span>나의강의실</span></a>
+              <span class="jk-gnb__util-divider" aria-hidden="true"></span>
+              <a class="jk-gnb__util-link" href="#"><span class="jk-gnb__util-icon jk-gnb__util-icon--cart" aria-hidden="true"><img src="../assets/img/components/gnb-icon-cart-glyph.svg" alt="" width="12" height="10"></span><span>장바구니</span></a>
+            </nav>
+          </div>
+          <div class="jk-gnb__row jk-gnb__row--main">
+            <nav class="jk-gnb__nav" aria-label="주요 메뉴">
+              <ul class="jk-gnb__list">
+              <li>
+                <button class="jk-gnb__link" type="button" data-jk-gnb-menu aria-expanded="false" aria-controls="jk-gnb-menu-live-1">사업 영역</button>
+                <div class="jk-gnb-menu" id="jk-gnb-menu-live-1">
+                  <span class="jk-gnb-menu__title">직코 사업 영역</span>
+                  <div class="jk-gnb-menu__col">
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-edu.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">SW·AI 교육 운영</span><span class="jk-gnb-menu__desc">맞춤 실습 중심 교육</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <span class="jk-gnb-menu__icon jk-gnb-menu__icon--space" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">교육 공간 구축·운영</span><span class="jk-gnb-menu__desc">창의적 배움이 실현되는 교육 환경</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-contents.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">맞춤형 교육 콘텐츠 개발</span><span class="jk-gnb-menu__desc">대상과 목적에 맞춘 콘텐츠 설계</span></span>
+                </a>
+                  </div>
+                  <div class="jk-gnb-menu__col">
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-event.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">SW·AI 대회·행사 운영</span><span class="jk-gnb-menu__desc">도전과 경험으로 넓히는 참여의 장</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-training.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">교원 연수·전문 인력 양성</span><span class="jk-gnb-menu__desc">현장에 바로 적용하는 교육 전문성 강화</span></span>
+                </a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <button class="jk-gnb__link" type="button" data-jk-gnb-menu aria-expanded="false" aria-controls="jk-gnb-menu-live-2">솔루션</button>
+                <div class="jk-gnb-menu" id="jk-gnb-menu-live-2">
+                  <span class="jk-gnb-menu__title">직코 교육 제품</span>
+                  <div class="jk-gnb-menu__col">
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-hw.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">HW 교구재</span><span class="jk-gnb-menu__desc">하드웨어 코딩 교구재</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-lab.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">직코랩</span><span class="jk-gnb-menu__desc">직코 자체 코딩 프로그램</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-ground.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">직코 그라운드<img src="../assets/img/components/gnb-badge-new.svg" alt="신규" width="14" height="14"></span><span class="jk-gnb-menu__desc">직코의 새로운 교육 솔루션</span></span>
+                </a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <button class="jk-gnb__link" type="button" data-jk-gnb-menu aria-expanded="false" aria-controls="jk-gnb-menu-live-3">기업 소개</button>
+                <div class="jk-gnb-menu" id="jk-gnb-menu-live-3">
+                  <span class="jk-gnb-menu__title">기업 소개</span>
+                  <div class="jk-gnb-menu__col">
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-company.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">메이킷올</span><span class="jk-gnb-menu__desc">메이킷올이 지향하는 방향성</span></span>
+                </a>
+                    <a class="jk-gnb-menu__item" href="#">
+                  <img class="jk-gnb-menu__icon" src="../assets/img/components/gnb-menu-history.svg" alt="" width="30" height="30">
+                  <span class="jk-gnb-menu__text"><span class="jk-gnb-menu__name">연혁</span><span class="jk-gnb-menu__desc">메이킷올이 걸어온 길</span></span>
+                </a>
+                  </div>
+                </div>
+              </li>
+              <li><a class="jk-gnb__link" href="#">커뮤니티</a></li>
+              <li><a class="jk-gnb__link" href="#">스토어</a></li>
+              <li><a class="jk-gnb__link jk-gnb__link--accent" href="#">학교/선생님이시라면?</a></li>
+              </ul>
+            </nav>
+            <div class="jk-gnb__actions">
+              <form class="jk-gnb__search" role="search" action="#">
+                <img src="../assets/img/components/gnb-icon-search.svg" alt="" width="20" height="20">
+                <input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색">
+              </form>
+              <a class="jk-gnb__cta" href="#">10초 간편 문의</a>
+              <a class="jk-gnb__account" href="#">MY</a>
+            </div>
+          </div>
+        </div>
+      </header>
+          </div>
+        </div>
+        <p class="stage-caption">사업 영역 · 솔루션 · 기업 소개를 누르면 카테고리가 열린다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Accessibility</h2>
+        <ul>
+          <li>최상위는 <code>&lt;header&gt;</code> 랜드마크.</li>
+          <li>내비게이션은 2개이므로 각각 <code>aria-label</code> 로 구분한다: <code>aria-label="유틸리티"</code> / <code>aria-label="주요 메뉴"</code>.</li>
+          <li>검색은 <code>&lt;form role="search"&gt;</code>.</li>
+          <li>로고 링크는 <code>aria-label="직코 홈"</code>.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;header class="jk-gnb" data-jk-gnb&gt;
+  &lt;div class="jk-gnb__inner"&gt;
+    &lt;div class="jk-gnb__row jk-gnb__row--util"&gt;
+      &lt;a class="jk-gnb__logo" href="/" aria-label="직코 홈"&gt;&lt;img src="gnb-logo.svg" alt=""&gt;&lt;/a&gt;
+      &lt;nav class="jk-gnb__util" aria-label="유틸리티"&gt;
+        &lt;a class="jk-gnb__util-link" href="#"&gt;&lt;img class="jk-gnb__util-icon" src="gnb-icon-ground.svg" alt=""&gt;&lt;span&gt;직코그라운드&lt;/span&gt;&lt;/a&gt;
+        &lt;span class="jk-gnb__util-divider" aria-hidden="true"&gt;&lt;/span&gt;
+        …
+      &lt;/nav&gt;
+    &lt;/div&gt;
+    &lt;div class="jk-gnb__row jk-gnb__row--main"&gt;
+      &lt;nav class="jk-gnb__nav" aria-label="주요 메뉴"&gt;
+        &lt;ul class="jk-gnb__list"&gt;
+          &lt;li&gt;
+            &lt;button class="jk-gnb__link" type="button" data-jk-gnb-menu
+                    aria-expanded="false" aria-controls="gnb-menu-1"&gt;사업 영역&lt;/button&gt;
+            &lt;div class="jk-gnb-menu" id="gnb-menu-1"&gt;
+              &lt;span class="jk-gnb-menu__title"&gt;직코 사업 영역&lt;/span&gt;
+              &lt;div class="jk-gnb-menu__col"&gt;
+                &lt;a class="jk-gnb-menu__item" href="#"&gt;
+                  &lt;img class="jk-gnb-menu__icon" src="gnb-menu-edu.svg" alt=""&gt;
+                  &lt;span class="jk-gnb-menu__text"&gt;
+                    &lt;span class="jk-gnb-menu__name"&gt;SW·AI 교육 운영&lt;/span&gt;
+                    &lt;span class="jk-gnb-menu__desc"&gt;맞춤 실습 중심 교육&lt;/span&gt;
+                  &lt;/span&gt;
+                &lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/li&gt;
+          &lt;li&gt;&lt;a class="jk-gnb__link" href="#"&gt;커뮤니티&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a class="jk-gnb__link jk-gnb__link--accent" href="#"&gt;학교/선생님이시라면?&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+      &lt;div class="jk-gnb__actions"&gt;
+        &lt;form class="jk-gnb__search" role="search"&gt;
+          &lt;img src="gnb-icon-search.svg" alt=""&gt;
+          &lt;input type="search" placeholder="검색어를 입력해주세요" aria-label="사이트 검색"&gt;
+        &lt;/form&gt;
+        &lt;a class="jk-gnb__cta" href="#"&gt;10초 간편 문의&lt;/a&gt;
+        &lt;a class="jk-gnb__account" href="#"&gt;MY&lt;span class="jk-gnb__alert jk-gnb__alert--s" aria-hidden="true"&gt;&lt;/span&gt;&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;script defer src="assets/js/ui-set2.js?v=1797996722"&gt;&lt;/script&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

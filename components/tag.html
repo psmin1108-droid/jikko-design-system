@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/tag.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tag · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/tag.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Tag</span>
+      </nav>
+      <h1>Tag</h1>
+      <p class="doc-desc">Label(태그) 칩은 Figma에서 컴포넌트/베리언트가 아니라 개별 프레임으로 그려져 있습니다. size s 8종 · size M 7종이며 radius 4px, border 없음, 전경색은 전 칩 공통 text-secondary #777772입니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Size</h2>
+        <div class="stage stage--left stage--column stage--top">
+          <ul class="jk-tag-group jk-tag-group--s" aria-label="size s">
+            <li class="jk-tag jk-tag--s jk-tag--yellow">블록코딩</li>
+            <li class="jk-tag jk-tag--s jk-tag--blue">티처블머신</li>
+            <li class="jk-tag jk-tag--s jk-tag--green">바이브 코딩</li>
+            <li class="jk-tag jk-tag--s jk-tag--purple">피지컬 AI</li>
+            <li class="jk-tag jk-tag--s jk-tag--red">파이썬</li>
+            <li class="jk-tag jk-tag--s jk-tag--sky">C언어</li>
+            <li class="jk-tag jk-tag--s jk-tag--pink">논코딩</li>
+            <li class="jk-tag jk-tag--s jk-tag--gray">+2개</li>
+          </ul>
+          <span class="stage-label">size s · h20px · gap 6px</span>
+          <ul class="jk-tag-group" aria-label="size M">
+            <li class="jk-tag jk-tag--m jk-tag--yellow">블록코딩</li>
+            <li class="jk-tag jk-tag--m jk-tag--blue">티처블머신</li>
+            <li class="jk-tag jk-tag--m jk-tag--green">바이브 코딩</li>
+            <li class="jk-tag jk-tag--m jk-tag--purple">피지컬 AI</li>
+            <li class="jk-tag jk-tag--m jk-tag--red">파이썬</li>
+            <li class="jk-tag jk-tag--m jk-tag--sky">C언어</li>
+            <li class="jk-tag jk-tag--m jk-tag--pink">논코딩</li>
+          </ul>
+          <span class="stage-label">size M · h26px · gap 8px</span>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Size</th><th>Height</th><th>Padding</th><th>Typography</th></tr></thead>
+            <tbody>
+              <tr><td>s</td><td>20px (2 + 17 + 1)</td><td>좌우 6px · 상 2px · 하 1px</td><td>11px Bold / line-height 1.5 / tracking -0.22px</td></tr>
+              <tr><td>M</td><td>26px (3 + 21 + 2)</td><td>좌우 6px · 상 3px · 하 2px</td><td>14px Bold / line-height 1.5 / tracking -0.28px</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Hue</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Label</th><th>Background</th><th>Token</th><th>Text</th></tr></thead>
+            <tbody>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--yellow">블록코딩</span></td><td>#FFF3C8</td><td>미매핑 (Yellow/200은 #FFEFC5)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--blue">티처블머신</span></td><td>#D4DBF7</td><td>Blue/100 (s만 변수 바인딩)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--green">바이브 코딩</span></td><td>#D3EFD9</td><td>Green/100 (raw)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--purple">피지컬 AI</span></td><td>#E0D4F7</td><td>미매핑 (퍼플 스케일 없음)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--red">파이썬</span></td><td>#FCDECE</td><td>Red/100 (raw)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--sky">C언어</span></td><td>#CEF2FD</td><td>Sky/100 (raw)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--m jk-tag--pink">논코딩</span></td><td>#FDCEFB</td><td>미매핑 (핑크 스케일 없음)</td><td>text-secondary #777772</td></tr>
+              <tr><td><span class="jk-tag jk-tag--s jk-tag--gray">+2개</span></td><td>#F7F7F5</td><td>Gray/100 = bg-surface-subtle</td><td>text-secondary #777772</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">radius 4px (radius-4) · border 없음 · 폭은 전부 hug (텍스트 + 좌우 6px) · 행 gap s 6px / M 8px · "+2개" 오버플로 카운터 칩은 size s 행에만 존재합니다.</p>
+        <div class="callout">Figma에 hover / focus / active / disabled 상태가 정의되어 있지 않습니다 (칩이 컴포넌트가 아니라 개별 프레임이라 variant 자체가 없음). ⚠ #FFF3C8은 Appendix B.0에서 stale로 확정된 값으로 Yellow/200 #FFEFC5로 정정이 필요하며, 전경색 #777772는 §1.9.6의 접근성 결정(#2D2D2D, #777772는 7개 파스텔 전부에서 WCAG AA 미달)과 충돌합니다 — 디자이너 확인 필요.</div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+<pre class="code"><code>&lt;ul class="jk-tag-group jk-tag-group--s"&gt;
+  &lt;li class="jk-tag jk-tag--s jk-tag--yellow"&gt;블록코딩&lt;/li&gt;
+  &lt;li class="jk-tag jk-tag--s jk-tag--blue"&gt;티처블머신&lt;/li&gt;
+  &lt;li class="jk-tag jk-tag--s jk-tag--gray"&gt;+2개&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;span class="jk-tag jk-tag--m jk-tag--green"&gt;바이브 코딩&lt;/span&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

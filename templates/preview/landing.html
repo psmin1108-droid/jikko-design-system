@@ -1,0 +1,626 @@
+<!doctype html>
+<!-- JIKKO Landing template (워크숍 상세)
+     문서 사이트 없이 단독으로 열리는 전체 페이지. tokens.css + landing.css 만 쓴다.
+     섹션 블록(.jt-*)을 순서대로 조립한 것이다.
+     .jt-root 너비 1024px 이상 = PC 시안, 미만 = MO 시안. -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>집에서 듣는 코딩 원데이 클래스 · JIKKO</title>
+  <link rel="icon" href="../../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../../assets/css/templates/landing.css?v=1797996722">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+  <script defer src="../../assets/js/templates-landing.js?v=1797996722"></script>
+</head>
+<body>
+<div class="jt-root">
+
+<header class="jt-gnb">
+  <div class="jt-gnb__inner">
+    <a class="jt-gnb__logo" href="#"><img src="../../assets/img/logo/logo-en.svg" alt="JIKKO"></a>
+    <div class="jt-gnb__util">
+      <a href="#" style="--jt-dot: var(--primary-action)">직코그라운드</a>
+      <a href="#" style="--jt-dot: var(--red-500)">나의강의실</a>
+      <a href="#">장바구니</a>
+    </div>
+    <nav class="jt-gnb__nav" aria-label="주 메뉴">
+      <a href="#">사업 영역</a>
+      <a href="#">솔루션</a>
+      <a href="#">기업 소개</a>
+      <a href="#">커뮤니티</a>
+      <a href="#">스토어</a>
+      <a class="is-accent" href="#">코딩 원데이 클래스 OPEN!</a>
+    </nav>
+    <div class="jt-gnb__tools">
+      <label class="jt-gnb__search"><span class="jt-sr">검색</span><input type="search" placeholder="검색어를 입력해주세요"></label>
+      <div class="jt-gnb__actions">
+        <a class="jt-gnb__cta" href="#">10초 간편 문의</a>
+        <a class="jt-gnb__my" href="#">MY</a>
+      </div>
+    </div>
+    <button class="jt-gnb__menu-btn" type="button" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+
+<section class="jt-hero">
+  <div class="jt-hero__bg"><img src="../../assets/img/templates/landing/hero-bg.jpg" alt=""></div>
+  <div class="jt-hero__inner">
+    <div class="jt-hero__content">
+      <div class="jt-hero__copy">
+        <span class="jt-hero__pill">워크숍 · 초등 코딩</span>
+        <h1 class="jt-hero__title">집에서 듣는<br>코딩 원데이 클래스</h1>
+        <p class="jt-hero__sub">코딩으로 깨어나는 작은 친구</p>
+      </div>
+      <dl class="jt-hero__meta">
+        <div><dt><img src="../../assets/img/templates/landing/icon-target.svg" alt="">대상</dt><dd>초등학교 <br>3학년~6학년</dd></div>
+        <div><dt><img src="../../assets/img/templates/landing/icon-method.svg" alt="">방식</dt><dd>온라인 <br>라이브</dd></div>
+        <div><dt><img src="../../assets/img/templates/landing/icon-calendar.svg" alt="">일정</dt><dd>11. 14(토) · 11. 28(토) <br>오전 10:00 ~ 12:00</dd></div>
+      </dl>
+    </div>
+    <div class="jt-hero__thumb"><img src="../../assets/img/templates/landing/hero-thumb.jpg" alt="코딩 원데이 클래스 대표 이미지"></div>
+  </div>
+</section>
+
+<div class="jt-body">
+  <aside class="jt-purchase" aria-label="신청 정보">
+    <div class="jt-purchase__head">
+      <div class="jt-purchase__title-row">
+        <h2 class="jt-purchase__title">원데이 라이브 클래스 + 코딩키링</h2>
+        <button class="jt-purchase__share" type="button" aria-label="공유하기"></button>
+      </div>
+      <div>
+        <del class="jt-purchase__origin">60,000원</del>
+        <p class="jt-purchase__sale"><em>15%</em>51,000원</p>
+      </div>
+      <button class="jt-purchase__coupon" type="button"><span>신규 가입 10% 쿠폰 적용 시 <b>45,900원</b></span><img src="../../assets/img/templates/landing/icon-coupon.svg" alt=""></button>
+    </div>
+    <div class="jt-purchase__actions">
+      <select class="jt-purchase__select" aria-label="일정 선택">
+        <option>11월 14일 (토)</option>
+        <option>11월 28일 (토)</option>
+      </select>
+      <a class="jt-btn jt-purchase__submit" href="#">신청하기</a>
+      <div class="jt-purchase__links"><button type="button">공유하기</button><button type="button">12월 오픈 알림</button></div>
+    </div>
+    <hr class="jt-purchase__rule">
+    <div class="jt-purchase__detail">
+      <dl class="jt-purchase__meta">
+        <div><dt>일정</dt><dd><span class="jt-pc-page">11월 14일 (토) · 선택됨</span><span class="jt-mo-page">11월 14일 (토) or 11월 28일 (토)</span></dd></div>
+        <div><dt>시간</dt><dd>오전 10:00 ~ 12:00 2시간</dd></div>
+        <div><dt>방식</dt><dd>온라인 라이브 원데이 클래스</dd></div>
+        <div><dt>대상</dt><dd>초등 3~6학년 · 부모님과 함께</dd></div>
+        <div><dt>준비물</dt><dd>윈도우 맥 PC · 노트북 · 인터넷 · USB 케이블</dd></div>
+        <div><dt>포함</dt><dd>코딩키링 1개 + USB C타입 케이블</dd></div>
+      </dl>
+      <p class="jt-purchase__note">신청 마감 뒤에 결제하시면 키링이 수업 전에 도착하지 않을 수 있습니다.</p>
+    </div>
+    <button class="jt-purchase__toggle" type="button" aria-expanded="true">접기</button>
+  </aside>
+
+  <nav class="jt-tabs" aria-label="섹션 이동">
+    <div class="jt-tabs__list">
+      <a class="jt-tabs__link" href="#program" aria-current="true">프로그램 정보</a>
+      <a class="jt-tabs__link" href="#curriculum">커리큘럼</a>
+      <a class="jt-tabs__link" href="#schedule">일정 정보</a>
+      <a class="jt-tabs__link" href="#faq">자주 묻는 질문</a>
+      <a class="jt-tabs__link" href="#terms">유의사항</a>
+    </div>
+  </nav>
+
+  <main class="jt-main jt-col">
+    <section class="jt-section" id="program">
+      <header class="jt-section-title">
+        <p class="jt-section-title__eyebrow jt-only-mo">PROGRAM</p>
+        <h2 class="jt-section-title__title">프로그램 정보</h2>
+      </header>
+      <div class="jt-stack">
+        <div class="jt-stack jt-stack--40">
+          <p class="jt-noticebar"><strong>수강 전 참고해 주세요!</strong><span>라이브 링크는 기재해 준 연락처와 이메일로 별도 발송됩니다.</span></p>
+          <figure class="jt-kv">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="../../assets/img/templates/landing/kv-intro-pc.jpg">
+              <img src="../../assets/img/templates/landing/kv-intro-mo.jpg" alt="코딩으로 깨어나는 작은 친구, 직코 코딩 키링">
+            </picture>
+          </figure>
+        </div>
+        <div class="jt-benefit">
+          <picture class="jt-benefit__art">
+            <source media="(min-width: 1024px)" srcset="../../assets/img/templates/landing/event-art-pc.jpg">
+            <img src="../../assets/img/templates/landing/event-art-mo.jpg" alt="신규 런칭 기념 EVENT">
+          </picture>
+          <ul class="jt-benefit__list">
+            <li class="jt-benefit__item">
+              <div><span class="jt-benefit__badge">신규 가입 혜택</span><p class="jt-benefit__text">신규 런칭 기념 <b>15%</b> 할인<span class="jt-benefit__sep"> + </span>신규 가입 시 <b>10%</b> 추가 할인</p></div>
+              <img class="jt-benefit__icon" src="../../assets/img/templates/landing/event-icon-coupon.png" alt="">
+            </li>
+            <li class="jt-benefit__item">
+              <div><span class="jt-benefit__badge jt-benefit__badge--red">일괄 적용</span><p class="jt-benefit__text">2개 이상 구매시 <b>무료배송</b></p></div>
+              <img class="jt-benefit__icon" src="../../assets/img/templates/landing/event-icon-truck.png" alt="">
+            </li>
+          </ul>
+        </div>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">코딩, 집에서는 어떻게 시작하죠?</h3>
+          </header>
+          <div class="jt-pain">
+            <ul class="jt-pain__list">
+              <li class="jt-pain__item">
+                <img class="jt-pain__avatar" src="../../assets/img/templates/landing/pain-avatar-1.png" alt="">
+                <div><p class="jt-pain__title">화면 속에서 코딩만 하면 금방 지루해해요</p><p class="jt-pain__desc">결과물이 없으면 재미를 붙이기 어렵죠.</p></div>
+              </li>
+              <li class="jt-pain__item">
+                <img class="jt-pain__avatar" src="../../assets/img/templates/landing/pain-avatar-2.png" alt="">
+                <div><p class="jt-pain__title">코딩을 시켜야 한다는데 시작할지 막막해요</p><p class="jt-pain__desc">많은 부모님이 같은 고민을 하세요.</p></div>
+              </li>
+              <li class="jt-pain__item">
+                <img class="jt-pain__avatar" src="../../assets/img/templates/landing/pain-avatar-3.png" alt="">
+                <div><p class="jt-pain__title">코딩 교구를 구매하고 싶은데 일회성은 부담스러워요</p><p class="jt-pain__desc">실력에 맞게 난이도도 UP, 하나의 교구로 꾸준하게 학습해요.</p></div>
+              </li>
+              <li class="jt-pain__item">
+                <img class="jt-pain__avatar" src="../../assets/img/templates/landing/pain-avatar-4.png" alt="">
+                <div><p class="jt-pain__title">학원은 부담스럽고 아이가 좋아할지 먼저 보고 싶어요</p><p class="jt-pain__desc">한 번 해 보고 정하고 싶은 마음, 충분히 그럴 수 있어요.</p></div>
+              </li>
+            </ul>
+            <div class="jt-highlight">
+              <p class="jt-highlight__text">그래서 직코가<br>토요일 오전 2시간 클래스를 준비했어요</p>
+              <img class="jt-highlight__img" src="../../assets/img/templates/landing/highlight-character.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="jt-module jt-only-pc">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">수업에서 만들 결과물, 먼저 보여드릴게요</h3>
+          </header>
+          <div class="jt-gallery">
+            <div class="jt-gallery__item"></div>
+            <div class="jt-gallery__item"></div>
+            <div class="jt-gallery__item jt-gallery__item--wide"></div>
+          </div>
+        </section>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">직코 원데이 클래스는 이렇게 달라요</h3>
+            <p class="jt-module-heading__desc">2시간 동안 직접 만들고, 끝나면 손에 남아요.</p>
+          </header>
+          <ol class="jt-points">
+            <li class="jt-points__item">
+              <div class="jt-points__head"><span class="jt-points__badge">point 01</span><h4 class="jt-points__title">손으로 만지는 코딩</h4></div>
+              <div class="jt-points__body">
+                <img class="jt-points__img" src="../../assets/img/templates/landing/feature-1.jpg" alt="">
+                <div class="jt-points__text"><strong>아이가 넣은 명령에 애니멀 키링의 표정이 변하고 소리를 내요.</strong><p>화면 밖에서 결과가 보이니 더 신기해하죠.</p></div>
+              </div>
+            </li>
+            <li class="jt-points__item">
+              <div class="jt-points__head"><span class="jt-points__badge">point 02</span><h4 class="jt-points__title">부모님은 옆에서 함께</h4></div>
+              <div class="jt-points__body">
+                <img class="jt-points__img" src="../../assets/img/templates/landing/feature-2.jpg" alt="">
+                <div class="jt-points__text"><strong>부모님이 가르치지 않아도 돼요.</strong><p>직코 선생님이 실시간으로 이끌어요.</p></div>
+              </div>
+            </li>
+            <li class="jt-points__item">
+              <div class="jt-points__head"><span class="jt-points__badge">point 03</span><h4 class="jt-points__title">말로 만드는 나만의 키링</h4></div>
+              <div class="jt-points__body">
+                <img class="jt-points__img" src="../../assets/img/templates/landing/feature-3.jpg" alt="">
+                <div class="jt-points__text"><strong>&quot;어두워지면 잠들어 줘&quot;처럼 말로 부탁하면 <br class="jt-only-pc">AI 도우미가 명령을 만들어 줘요.</strong><p>직코 선생님이 실시간으로 이끌어요.</p></div>
+              </div>
+            </li>
+          </ol>
+        </section>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">수업이 끝나도 이렇게 남아요</h3>
+          </header>
+          <ul class="jt-keep">
+            <li class="jt-keep__card">
+              <div class="jt-keep__media"><img src="../../assets/img/templates/landing/keep-keyring.jpg" alt=""></div>
+              <div class="jt-keep__body"><h4 class="jt-keep__title">완성한 직코 코딩 키링</h4><p class="jt-keep__desc">가방에 달고 다니며 친구에게 보여 줄 수 있어요.</p></div>
+            </li>
+            <li class="jt-keep__card">
+              <div class="jt-keep__media"><img src="../../assets/img/templates/landing/keep-project.jpg" alt=""></div>
+              <div class="jt-keep__body"><h4 class="jt-keep__title">나만의 코딩 프로젝트</h4><p class="jt-keep__desc">다음 날에도 집에서 이어서 만들 수 있어요.</p></div>
+            </li>
+            <li class="jt-keep__card">
+              <div class="jt-keep__media"><img src="../../assets/img/templates/landing/keep-vod-folder.svg" alt="" width="70" height="57"><span>녹화본 30일 제공</span></div>
+              <div class="jt-keep__body"><h4 class="jt-keep__title">다시보기 VOD (1개월)</h4><p class="jt-keep__desc">놓친 부분은 녹화본으로 한 달간 다시 봐요.</p></div>
+            </li>
+          </ul>
+        </section>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">손바닥보다 작은 코딩 친구, 코딩키링</h3>
+            <p class="jt-module-heading__desc">조립하지 않아도 돼요. USB 케이블만 꽂으면 바로 시작해요.</p>
+          </header>
+          <div class="jt-product">
+            <img class="jt-product__hero" src="../../assets/img/templates/landing/product-hero.jpg" alt="직코 코딩키링">
+            <div class="jt-parts">
+              <div class="jt-parts__head">
+                <h4 class="jt-parts__title">보고, 듣고, 느끼는 부품이<br>8가지 들어 있어요</h4>
+                <p class="jt-parts__desc">센서는 빛, 소리, 움직임을 알아채는 부품이에요.</p>
+              </div>
+              <img class="jt-parts__diagram" src="../../assets/img/templates/landing/parts-diagram.png" alt="코딩키링 분해도. 번호는 아래 부품 목록과 같다.">
+              <ol class="jt-parts__list">
+                <li><span class="jt-parts__num">1</span><img src="../../assets/img/templates/landing/part-icon-1.svg" alt="">컬러 화면</li>
+                <li><span class="jt-parts__num">2</span><img src="../../assets/img/templates/landing/part-icon-2.svg" alt="">LED 4개</li>
+                <li><span class="jt-parts__num">3</span><img src="../../assets/img/templates/landing/part-icon-3.svg" alt="">부저</li>
+                <li><span class="jt-parts__num">4</span><img src="../../assets/img/templates/landing/part-icon-4.svg" alt="">버튼 2개</li>
+                <li><span class="jt-parts__num">5</span><img src="../../assets/img/templates/landing/part-icon-5.svg" alt="">터치 센서</li>
+                <li><span class="jt-parts__num">6</span><img src="../../assets/img/templates/landing/part-icon-6.svg" alt="">조도 센서</li>
+                <li><span class="jt-parts__num">7</span><img src="../../assets/img/templates/landing/part-icon-7.svg" alt="">소리 센서</li>
+                <li><span class="jt-parts__num">8</span><img src="../../assets/img/templates/landing/part-icon-8.svg" alt="">3축 가속도 센서</li>
+              </ol>
+            </div>
+            <div class="jt-collection">
+              <div>
+                <p class="jt-collection__eyebrow">COLLECTION</p>
+                <h4 class="jt-collection__title">어떤 친구를 만날 수 있을지<br>기대되지 않나요?</h4>
+              </div>
+              <div class="jt-collection__group">
+                <p class="jt-collection__say">동물 케이스 5종 중 1종이 랜덤으로 발송돼요.</p>
+                <ul class="jt-collection__cases">
+                  <li><img src="../../assets/img/templates/landing/case-bear.png" alt="">곰돌이</li>
+                  <li><img src="../../assets/img/templates/landing/case-cat.png" alt="">고양이</li>
+                  <li><img src="../../assets/img/templates/landing/case-chick.png" alt="">병아리</li>
+                  <li><img src="../../assets/img/templates/landing/case-rabbit.png" alt="">토끼</li>
+                  <li><img src="../../assets/img/templates/landing/case-shiba.png" alt="">강아지</li>
+                </ul>
+              </div>
+              <div class="jt-spec">
+                <img class="jt-spec__img" src="../../assets/img/templates/landing/spec-package.jpg" alt="코딩키링 패키지">
+                <div class="jt-spec__body">
+                  <h5 class="jt-spec__title">구성 및 사양</h5>
+                  <dl class="jt-spec__rows">
+                    <div><dt>구성</dt><dd>코딩키링 1개(동물 케이스 랜덤), USB C타입 케이블</dd></div>
+                    <div><dt>전원</dt><dd>배터리 없이 USB 연결로 작동합니다</dd></div>
+                    <div><dt>조립</dt><dd>필요하지 않습니다</dd></div>
+                    <div><dt>권장 연령</dt><dd>초등 3~6학년</dd></div>
+                  </dl>
+                </div>
+                <a class="jt-btn jt-btn--outline" href="#">키링 자세히 보기 →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="jt-live">
+          <div class="jt-live__text">
+            <p class="jt-live__eyebrow">LIVE SUPPORT</p>
+            <h4 class="jt-live__title">막히면 수업 중에 바로 물어보세요</h4>
+            <p class="jt-live__desc">주 강사와 보조 강사가 실시간으로 답변해드립니다. <br class="jt-only-pc">연결이 안 되거나 따라오기 어려우면 채팅으로 바로 도와드려요.</p>
+            <ul class="jt-live__chips">
+              <li><img src="../../assets/img/templates/landing/icon-users.svg" alt="">주 강사 + 보조강사</li>
+              <li><img src="../../assets/img/templates/landing/icon-message.svg" alt="">실시간 채팅</li>
+            </ul>
+          </div>
+          <img class="jt-live__img" src="../../assets/img/templates/landing/live-support.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="jt-section jt-section--rule" id="curriculum">
+      <header class="jt-section-title">
+        <p class="jt-section-title__eyebrow"><span class="jt-pc">Curriculum</span><span class="jt-mo">CURRICULUM</span></p>
+        <h2 class="jt-section-title__title">커리큘럼</h2>
+        <p class="jt-section-title__desc">2시간 동안 차근차근 선생님과 함께 완성해요. <br class="jt-only-pc">블록 코딩으로 시작해서, AI 도우미로 나만의 키링을 완성해요.</p>
+      </header>
+      <div class="jt-stack jt-stack--80">
+        <div class="jt-stack jt-stack--40">
+          <ul class="jt-classinfo">
+            <li><img src="../../assets/img/templates/landing/info-school.png" alt="">초등 3~6학년</li>
+            <li><img src="../../assets/img/templates/landing/info-clock.png" alt="">온라인 라이브 2시간</li>
+            <li><img src="../../assets/img/templates/landing/info-block.png" alt="">블록 코딩 + AI 도우미</li>
+            <li><img src="../../assets/img/templates/landing/info-parent.png" alt="">부모님과 함께</li>
+          </ul>
+          <div class="jt-curri">
+            <article class="jt-curri__part">
+              <div class="jt-curri__media"><img src="../../assets/img/templates/landing/part-1.jpg" alt=""></div>
+              <div class="jt-curri__body">
+                <div class="jt-curri__head"><span class="jt-curri__pill">PART 1</span><h4 class="jt-curri__title">만나기</h4></div>
+                <ol class="jt-curri__steps">
+                  <li><span class="jt-curri__num">1</span><div><strong>코딩키링 만나기</strong><p>구성품과 랜덤 케이스를 알아봐요</p></div></li>
+                  <li><span class="jt-curri__num">2</span><div><strong>첫 연결</strong><p>USB로 연결하고 JIKKO GROUND를 열어요</p></div></li>
+                </ol>
+              </div>
+            </article>
+            <article class="jt-curri__part">
+              <div class="jt-curri__media"><img src="../../assets/img/templates/landing/part-2.jpg" alt=""></div>
+              <div class="jt-curri__body">
+                <div class="jt-curri__head"><span class="jt-curri__pill">PART 2</span><h4 class="jt-curri__title">블록 코딩</h4></div>
+                <ol class="jt-curri__steps">
+                  <li><span class="jt-curri__num">3</span><div><strong>표정 만들기</strong><p>키링 화면에 눈 표정을 띄워요</p></div></li>
+                  <li><span class="jt-curri__num">4</span><div><strong>버튼으로 반응 바꾸기</strong><p>누를 때마다 다른 표정과 소리가 나요</p></div></li>
+                  <li><span class="jt-curri__num">5</span><div><strong>쓰다듬어 위로하기</strong><p>3초 쓰다듬으면 웃고 볼에 불이 켜져요</p></div></li>
+                </ol>
+              </div>
+            </article>
+            <article class="jt-curri__part">
+              <div class="jt-curri__media jt-curri__media--zoom">
+                <img src="../../assets/img/templates/landing/part-3.jpg" alt="">
+                <p class="jt-curri__chat jt-curri__chat--user">큰 소리에 놀라는 기능을 추가해줘</p>
+                <p class="jt-curri__chat jt-curri__chat--bot"><img src="../../assets/img/templates/landing/mascot-face.svg" alt="">큰 소리에 놀라는 기능이 추가되었어요</p>
+              </div>
+              <div class="jt-curri__body">
+                <div class="jt-curri__head"><span class="jt-curri__pill">PART 3</span><h4 class="jt-curri__title">AI로 완성하기</h4></div>
+                <ol class="jt-curri__steps">
+                  <li><span class="jt-curri__num">6</span><div><strong>AI 도우미로 기능 더하기</strong><p>어두우면 잠들고, 큰 소리에 놀라요</p></div></li>
+                  <li><span class="jt-curri__num">7</span><div><strong>나만의 키링 완성</strong><p>원하는 반응을 말로 부탁해 완성해요</p></div></li>
+                </ol>
+              </div>
+            </article>
+          </div>
+          <div class="jt-tip">
+            <img class="jt-tip__icon" src="../../assets/img/templates/landing/tip-icon.svg" alt="" width="44" height="44">
+            <div class="jt-tip__text">
+              <p class="jt-tip__title">블록 코딩은 레고처럼 블록을 끼워 <br class="jt-only-pc">명령을 만드는 방식이에요.</p>
+              <p class="jt-tip__desc">글자로 된 코드를 몰라도 아이가 따라올 수 있어요.</p>
+            </div>
+            <img class="jt-tip__deco jt-tip__deco--1" src="../../assets/img/templates/landing/tip-deco-1.svg" alt="">
+            <img class="jt-tip__deco jt-tip__deco--2" src="../../assets/img/templates/landing/tip-deco-2.svg" alt="">
+            <img class="jt-tip__deco jt-tip__deco--3" src="../../assets/img/templates/landing/tip-deco-3.svg" alt="">
+            <img class="jt-tip__char" src="../../assets/img/templates/landing/tip-character.png" alt="">
+          </div>
+        </div>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <h3 class="jt-module-heading__title">수업이 끝나도 집에서 혼자 할 수 있어요</h3>
+            <p class="jt-module-heading__desc">JIKKO GROUND는 키링에 넣을 명령을 만드는 인터넷 코딩 공간이에요. 설치 없이 인터넷 창에서 바로 열려요.</p>
+          </header>
+          <div class="jt-stack jt-stack--40">
+            <ol class="jt-platform">
+              <li class="jt-platform__item">
+                <div class="jt-platform__media"><img src="../../assets/img/templates/landing/ground-1.jpg" alt="JIKKO GROUND 화면 속 키링"></div>
+                <div class="jt-platform__body">
+                  <span class="jt-platform__num">1</span>
+                  <h4 class="jt-platform__title">화면 속 키링으로 먼저 해 봐요</h4>
+                  <p class="jt-platform__desc">만든 명령을 화면 속 키링으로 먼저 실행해요. <br class="jt-only-pc">키링이 도착하기 전에도 연습할 수 있어요.</p>
+                </div>
+              </li>
+              <li class="jt-platform__item">
+                <div class="jt-platform__media jt-platform__media--yellow">
+                  <div class="jt-mock-draw"><img src="../../assets/img/templates/landing/ground-2-pad.svg" alt=""><span aria-hidden="true">→</span><img src="../../assets/img/templates/landing/ground-2-face.svg" alt=""></div>
+                  <span class="jt-mock-caption">예시 화면</span>
+                </div>
+                <div class="jt-platform__body">
+                  <span class="jt-platform__num">2</span>
+                  <h4 class="jt-platform__title">그림을 그려 키링 화면에 띄워요</h4>
+                  <p class="jt-platform__desc">그림판처럼 그림과 글자를 그려요. <br class="jt-only-pc">아이가 그린 표정이 키링 화면에 나타나요.</p>
+                </div>
+              </li>
+              <li class="jt-platform__item">
+                <div class="jt-platform__media jt-platform__media--peach">
+                  <div class="jt-mock-chat">
+                    <p class="jt-mock-chat__user">왜 불이 안 켜져?</p>
+                    <p class="jt-mock-chat__bot"><img src="../../assets/img/templates/landing/mascot-face.svg" alt=""><span>불빛 블록이 &quot;시작할 때&quot; 블록 아래에 붙어 있는지 먼저 확인해 볼까요?</span></p>
+                  </div>
+                </div>
+                <div class="jt-platform__body">
+                  <span class="jt-platform__num">3</span>
+                  <h4 class="jt-platform__title">막히면 AI 도우미에게 물어봐요</h4>
+                  <p class="jt-platform__desc">&quot;왜 불이 안 켜져?&quot; 하고 물으면 AI 도우미가 힌트를 줘요. 부모님이 답을 몰라도 괜찮아요.</p>
+                </div>
+              </li>
+              <li class="jt-platform__item">
+                <div class="jt-platform__media jt-platform__media--cream">
+                  <div class="jt-mock-save">
+                    <p class="jt-mock-save__head"><img src="../../assets/img/templates/landing/icon-save.svg" alt="">내 프로젝트</p>
+                    <p class="jt-mock-save__row">쓰다듬으면 웃는 곰 키링<time>11월 14일</time></p>
+                    <p class="jt-mock-save__row">어두우면 잠드는 키링<time>11월 15일</time></p>
+                  </div>
+                </div>
+                <div class="jt-platform__body">
+                  <span class="jt-platform__num">4</span>
+                  <h4 class="jt-platform__title">만든 건 그대로 저장돼요</h4>
+                  <p class="jt-platform__desc">오늘 만든 명령이 자동으로 남아요. <br class="jt-only-pc">다음 주말에 이어서 만들면 돼요.</p>
+                </div>
+              </li>
+            </ol>
+            <ul class="jt-access">
+              <li><img src="../../assets/img/templates/landing/icon-globe.svg" alt=""><strong>접속</strong><span>Window PC와 Mac에서 사용할 수 있어요</span></li>
+              <li><img src="../../assets/img/templates/landing/icon-userplus.svg" alt=""><strong>가입</strong><span>직코 스토어에 가입하면 JIKKO GROUND 계정이 함께 만들어져요</span></li>
+              <li><img src="../../assets/img/templates/landing/icon-trend.svg" alt=""><span>블록 코딩 다음에는 파이썬 블록, 파이썬까지. 아이의 진도에 따라 심화 학습도 할 수 있어요.</span></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="jt-section" id="schedule">
+      <header class="jt-section-title">
+        <p class="jt-section-title__eyebrow">APPLY</p>
+        <h2 class="jt-section-title__title">일정 정보</h2>
+        <p class="jt-section-title__desc">원하는 토요일을 골라 신청해 주세요</p>
+      </header>
+      <div class="jt-stack">
+        <div class="jt-schedule">
+          <h3 class="jt-schedule__title">수업 일정 안내</h3>
+          <ul class="jt-schedule__options">
+            <li class="jt-schedule__option">
+              <strong class="jt-schedule__date">11월 14일 <span>(토)</span></strong>
+              <p class="jt-schedule__when"><span>오전 10:00 ~ 12:00</span><i> · </i><span>신청 마감 11월 10일 자정</span></p>
+            </li>
+            <li class="jt-schedule__option">
+              <strong class="jt-schedule__date">11월 28일 <span>(토)</span></strong>
+              <p class="jt-schedule__when"><span>오전 10:00 ~ 12:00</span><i> · </i><span>신청 마감 11월 24일 자정</span></p>
+            </li>
+          </ul>
+          <div class="jt-schedule__info">
+            <dl class="jt-schedule__rows">
+              <div><dt>방식 · 장소</dt><dd>온라인 라이브 2시간</dd></div>
+              <div><dt>시간</dt><dd>오전 10:00 ~ 12:00</dd></div>
+              <div><dt>대상</dt><dd>초등 3~6학년 · 부모님과 함께</dd></div>
+              <div><dt>수업 도구</dt><dd>블록 코딩 + AI 도우미</dd></div>
+              <div><dt>준비물</dt><dd><span class="jt-pc">Window PC와 Mac에서 · 노트북 · 인터넷 · USB 케이블</span><span class="jt-mo">윈도우 맥PC · 노트북 · 인터넷 · USB 케이블</span></dd></div>
+            </dl>
+            <div class="jt-schedule__includes">
+              <strong>수강료에 포함됩니다</strong>
+              <ul>
+                <li>온라인 라이브 클래스 1회 (2시간)</li>
+                <li>코딩키링 1개 + USB C타입 케이블</li>
+                <li>다시보기 녹화본 1개월</li>
+                <li>JIKKO GROUND 이용</li>
+              </ul>
+            </div>
+          </div>
+          <div class="jt-schedule__next">
+            <div><strong>12월 일정</strong><p>곧 열려요. 알림을 먼저 보내 드려요.</p></div>
+            <button class="jt-btn jt-btn--outline" type="button">오픈 알림 받기</button>
+          </div>
+          <p class="jt-schedule__note">신청 마감 뒤에 결제하시면 키링이 수업 전에 도착하지 않을 수 있습니다.</p>
+        </div>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <p class="jt-module-heading__eyebrow">신청 후 진행 과정</p>
+            <h3 class="jt-module-heading__title">신청부터 수업까지<br>이렇게 진행돼요</h3>
+          </header>
+          <ol class="jt-process">
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-card.png" alt=""><div class="jt-process__text"><strong>일정 선택 · 결제</strong><p>원하는 토요일을 골라 결제해요</p></div></div></li>
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-person.png" alt=""><div class="jt-process__text"><strong>회원가입</strong><p>JIKKO GROUND 계정도 함께 생겨요</p></div></div></li>
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-message.png" alt=""><div class="jt-process__text"><strong>안내 문자</strong><p>접속 링크와 사용법을 보내 드려요</p></div></div></li>
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-truck.png" alt=""><div class="jt-process__text"><strong>코딩 키링 발송</strong><p>수업 전까지 집으로 도착해요</p></div></div></li>
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-live.png" alt=""><div class="jt-process__text"><strong>토요일 라이브 수업</strong><p>오전 10시, 부모님과 함께해요</p></div></div></li>
+            <li><div class="jt-process__card"><img src="../../assets/img/templates/landing/step-player.png" alt=""><div class="jt-process__text"><strong>다시보기 1개월</strong><p>녹화본으로 언제든 복습해요</p></div></div></li>
+          </ol>
+        </section>
+        <section class="jt-module">
+          <header class="jt-module-heading">
+            <p class="jt-module-heading__eyebrow">준비물</p>
+            <h3 class="jt-module-heading__title">수업 전에<br>이것만 준비해 주세요</h3>
+          </header>
+          <ul class="jt-prep">
+            <li class="jt-prep__card">
+              <div class="jt-prep__top"><img src="../../assets/img/templates/landing/prep-pc.svg" alt=""><span class="jt-prep__pill jt-prep__pill--recommend">권장</span></div>
+              <div><h4 class="jt-prep__title"><span class="jt-pc">PC (Window/Mac)</span><span class="jt-mo">윈도우 PC · 노트북</span></h4><p class="jt-prep__desc"><span class="jt-pc">화면이 큰 PC를 권장합니다</span><span class="jt-mo">Chrome이나 Edge로 접속해요</span></p></div>
+            </li>
+            <li class="jt-prep__card">
+              <div class="jt-prep__top"><img src="../../assets/img/templates/landing/prep-tablet.svg" alt=""><span class="jt-prep__pill jt-prep__pill--ok">가능</span></div>
+              <div><h4 class="jt-prep__title">안드로이드 태블릿</h4><p class="jt-prep__desc"><span class="jt-pc">직코 그라운드는 태블릿도 접속할 수 있어요</span><span class="jt-mo">화면이 넉넉해 따라오기 좋아요</span></p></div>
+            </li>
+            <li class="jt-prep__card">
+              <div class="jt-prep__top"><img src="../../assets/img/templates/landing/prep-usb.svg" alt=""><span class="jt-prep__pill jt-prep__pill--must">필수</span></div>
+              <div><h4 class="jt-prep__title">인터넷 · USB 케이블</h4><p class="jt-prep__desc">케이블은 키트에 들어 있어요</p></div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="jt-section jt-section--tint" id="faq">
+      <header class="jt-section-title">
+        <p class="jt-section-title__eyebrow">FAQ</p>
+        <h2 class="jt-section-title__title">자주 묻는 질문</h2>
+      </header>
+      <div class="jt-faq">
+        <details class="jt-faq__item" open>
+          <summary class="jt-faq__q"><span><span class="jt-pc">코딩을 처음 하는 아이도 따라갈 수 있나요?</span><span class="jt-mo">코딩을 처음 하는 아이도 할 수 있나요?</span></span></summary>
+          <p class="jt-faq__a">네, 처음 해 보는 초등 3~6학년 아이를 기준으로 만들었어요. 블록을 끼워 맞추는 것부터 시작해요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>저는 코딩을 전혀 몰라요. 괜찮을까요?</span></summary>
+          <p class="jt-faq__a">괜찮아요. 부모님이 가르치지 않아도 돼요. 아이 옆에서 화면을 함께 봐 주시면 돼요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>수업 날 참여하지 못하면요?</span></summary>
+          <p class="jt-faq__a">녹화본을 한 달 동안 다시 볼 수 있어요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>어떤 기기로 들을 수 있나요?</span></summary>
+          <p class="jt-faq__a">윈도우 PC와 안드로이드 태블릿에서 들을 수 있어요. 스마트폰은 화면이 작아 권하지 않아요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>프로그램을 따로 설치해야 하나요?</span></summary>
+          <p class="jt-faq__a">설치하지 않아도 돼요. 인터넷 창에서 JIKKO GROUND에 접속하면 돼요. 방법은 수업 전에 문자로 보내 드려요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>수업이 끝나면 키링은 어떻게 써요?</span></summary>
+          <p class="jt-faq__a">만든 명령이 JIKKO GROUND에 저장돼 있어요. 집에서 이어서 바꿔 보면 돼요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>키링은 언제 도착하나요?</span></summary>
+          <p class="jt-faq__a">신청 마감 후 한꺼번에 보내 드려요. 수업 전까지 받아 보실 수 있어요.</p>
+        </details>
+        <details class="jt-faq__item">
+          <summary class="jt-faq__q"><span>환불은 어떻게 되나요?</span></summary>
+          <p class="jt-faq__a">아래 유의사항의 환불 규정을 확인해 주세요.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="jt-section jt-cta-wrap">
+      <div class="jt-cta">
+        <div class="jt-cta__chars" aria-hidden="true">
+          <img src="../../assets/img/templates/landing/case-bear.png" alt=""><img src="../../assets/img/templates/landing/case-cat.png" alt=""><img src="../../assets/img/templates/landing/case-chick.png" alt=""><img src="../../assets/img/templates/landing/case-rabbit.png" alt=""><img src="../../assets/img/templates/landing/case-shiba.png" alt="">
+        </div>
+        <h2 class="jt-cta__title">첫 코딩, 이번 주말에<br>아이와 함께 시작해 보세요</h2>
+        <p class="jt-cta__date">11월 14일 · 11월 28일&nbsp;&nbsp;오전 10:00 ~ 12:00</p>
+        <div class="jt-cta__buttons">
+          <a class="jt-btn jt-btn--dark" href="#schedule">일정 보고 신청하기</a>
+          <a class="jt-btn jt-btn--white" href="#">카카오톡으로 물어보기</a>
+        </div>
+        <p class="jt-cta__caption">궁금한 점은 카카오톡으로 편하게 물어봐 주세요.</p>
+      </div>
+    </div>
+
+    <section class="jt-section" id="terms">
+      <header class="jt-section-title">
+        <p class="jt-section-title__eyebrow">유의사항</p>
+        <h2 class="jt-section-title__title">유의사항 및 환불 규정</h2>
+      </header>
+      <div class="jt-terms">
+        <div class="jt-notice">
+          <h3 class="jt-notice__title">꼭 확인해 주세요</h3>
+          <ul class="jt-notice__list">
+            <li>권장 연령은 초등 3~6학년이며, 보호자와 함께 참여하시길 권합니다.</li>
+            <li>동물 케이스는 5종 중 1종이 랜덤으로 발송되며 선택할 수 없습니다.</li>
+            <li>본 제품은 과학실습용 조립품으로, 완성품 전자파 적합성 평가 대상이 아닙니다.</li>
+            <li>문의: 직코 카카오톡 채널 pf.kakao.com/_MyvvT · 02-6958-9118</li>
+          </ul>
+        </div>
+        <div class="jt-refund">
+          <h3 class="jt-refund__title">환불 규정</h3>
+          <table>
+            <thead><tr><th scope="col">취소 시점</th><th scope="col">환불 기준</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">키트 발송 전</th><td>전액 환불</td></tr>
+              <tr><th scope="row">키트 발송 후 ~ 수업 48시간 전</th><td>키트 미개봉 반품 시 전액 환불, 개봉 또는 미반품 시 키트 금액 차감</td></tr>
+              <tr><th scope="row">수업 48시간 전 ~ 수업 시작 전</th><td>구간별 차등 환불</td></tr>
+              <tr><th scope="row">수업 시작 후</th><td>환불 불가 (다시보기 녹화본으로 대체)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="jt-footer">
+  <div class="jt-footer__brand">
+    <img class="jt-footer__logo" src="../../assets/img/templates/landing/logo-footer.svg" alt="JIKKO" width="97" height="24">
+    <div class="jt-footer__company">
+      <p>주식회사 메이킷올<i>l</i>대표 이종민</p>
+      <p>연구소 : 경기도 고양시 덕양구 화랑로 59 202호<br>본사 : 경기도 고양시 덕양구 화랑로 59 201호</p>
+      <p>사업자등록번호 : 598-86-01077<i>l</i>통신판매업신고 : 2019-충남천안-1324</p>
+      <p>이메일 : jikko@makeitall.co.kr</p>
+    </div>
+  </div>
+  <nav class="jt-footer__nav" aria-label="푸터 메뉴">
+    <div class="jt-footer__group"><strong>사업영역</strong><ul><li><a href="#">교육커리큘럼</a></li><li><a href="#">직코LAB</a></li><li><a href="#">직코아카데미</a></li><li><a href="#">직코클래스룸</a></li><li><a href="#">직코커스텀</a></li><li><a href="#">교사연수</a></li></ul></div>
+    <div class="jt-footer__group"><strong>솔루션</strong><ul><li><a href="#">교육 및 캠프</a></li><li><a href="#">강의 세미나 특강</a></li><li><a href="#">교원 및 직무연수</a></li><li><a href="#">대회 운영</a></li></ul></div>
+    <div class="jt-footer__group"><strong>기업소개</strong><ul><li><a href="#">공지사항</a></li><li><a href="#">자료실</a></li><li><a href="#">FAQ</a></li><li><a href="#">문의하기</a></li><li><a href="#">직코 채용</a></li></ul></div>
+    <div class="jt-footer__group"><strong>커뮤니티</strong><ul><li><a href="#">메이킷올 소개</a></li><li><a href="#">연혁</a></li><li><a href="#">캐릭터 (BI)</a></li><li><a href="#">채용</a></li></ul></div>
+    <div class="jt-footer__group"><strong>커뮤니티</strong><ul><li><a href="#">메이킷올 소개</a></li><li><a href="#">연혁</a></li><li><a href="#">캐릭터 (BI)</a></li></ul></div>
+  </nav>
+  <div class="jt-footer__info">
+    <p class="jt-footer__contact"><strong>02-0000-0000</strong><span>10:00~19:00 (점심시간 12:30~13:30)</span></p>
+    <p class="jt-footer__policy"><a href="#">이용약관</a><a href="#">개인정보처리방침</a></p>
+    <p class="jt-footer__copy">Copyright 주식회사 메이킷올 All rights reserved</p>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/search.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/search.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Search</span>
+      </nav>
+      <h1>Search</h1>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>States</h2>
+        <div class="stage">
+          <div class="stage-item"><label class="jk-search"><span class="jk-search__icon" aria-hidden="true"></span><input type="search" class="jk-search__input" placeholder="검색어를 입력해주세요" aria-label="검색"></label><span class="stage-label">default</span></div>
+          <div class="stage-item"><label class="jk-search is-focused"><span class="jk-search__icon" aria-hidden="true"></span><input type="search" class="jk-search__input" placeholder="검색어를 입력해주세요" aria-label="검색" value="검색어를 입력해주세요"></label><span class="stage-label">focused</span></div>
+          <div class="stage-item"><label class="jk-search"><span class="jk-search__icon" aria-hidden="true"></span><input type="search" class="jk-search__input" placeholder="검색어를 입력해주세요" aria-label="검색" value="검색어를 입력해주세요"></label><span class="stage-label">filled</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>State</th><th>Gap</th></tr></thead>
+            <tbody>
+            <tr><td>default</td><td>4px</td></tr>
+            <tr><td>focused</td><td>4px</td></tr>
+            <tr><td>filled</td><td>4px</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Size</td><td>249 × 36px</td></tr>
+            <tr><td>Padding</td><td>8px 20px</td></tr>
+            <tr><td>Radius</td><td>100px</td></tr>
+            <tr><td>Gap</td><td>4px</td></tr>
+            <tr><td>Icon</td><td>20 × 20px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Regular 13px / 1.5, -2.5%</td></tr>
+            <tr><td>default</td><td><code>bg/base</code> #FFFFFF · 1px <code>border/default</code> #E2E2DE · <code>text/tertiary</code> #9D9D97</td></tr>
+            <tr><td>focused</td><td>1px <code>border/active</code> #FFE36A · <code>text/primary</code> #2D2D2D</td></tr>
+            <tr><td>filled</td><td>1px <code>border/default</code> #E2E2DE · <code>text/primary</code> #2D2D2D</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;form role=&quot;search&quot;&gt;
+  &lt;label class=&quot;jk-search&quot;&gt;
+    &lt;span class=&quot;jk-search__icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+    &lt;input type=&quot;search&quot; class=&quot;jk-search__input&quot; placeholder=&quot;검색어를 입력해주세요&quot; aria-label=&quot;검색&quot;&gt;
+  &lt;/label&gt;
+&lt;/form&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="templates/index.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Templates · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <span>Templates</span>
+      </nav>
+      <h1>Templates</h1>
+      <p class="doc-desc">컴포넌트를 조립해 만든 화면 단위 템플릿입니다. 랜딩 페이지와 배너를 다룹니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>개요</h2>
+        <p>템플릿은 컴포넌트보다 큰 단위입니다. 자주 만드는 화면을 미리 조립해 두어, 문구와 이미지만 바꿔 바로 쓸 수 있게 했습니다.</p>
+        <div class="card-grid">
+          <a class="link-card" href="landing-pc.html">
+            <div class="link-card-thumb thumb-slot" data-thumb="templates-landing-pc"></div>
+            <div class="link-card-body"><div class="link-card-title">Landing Page · PC</div><div class="link-card-desc">본문 788 + 구매 카드 320 의 2단 상세 랜딩.</div></div>
+          </a>
+          <a class="link-card" href="landing-mobile.html">
+            <div class="link-card-thumb thumb-slot" data-thumb="templates-landing-mobile"></div>
+            <div class="link-card-body"><div class="link-card-title">Landing Page · Mobile</div><div class="link-card-desc">같은 페이지의 375px 배치와 PC 와의 차이.</div></div>
+          </a>
+          <a class="link-card" href="banner.html">
+            <div class="link-card-thumb thumb-slot" data-thumb="templates-banner"></div>
+            <div class="link-card-body"><div class="link-card-title">Banner</div><div class="link-card-desc">플랫폼 안에 들어가는 배너 템플릿.</div></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>랜딩 템플릿 파일</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>파일</th><th>역할</th></tr></thead>
+            <tbody>
+            <tr><td><code>templates/preview/landing.html</code></td><td>복사해서 쓰는 전체 페이지 (PC · 모바일 겸용)</td></tr>
+            <tr><td><code>assets/css/templates/landing.css</code></td><td>섹션 블록 스타일 (<code>.jt-*</code>)</td></tr>
+            <tr><td><code>assets/js/templates-landing.js</code></td><td>StickyTabs 활성 탭 · PurchaseCard 접기</td></tr>
+            <tr><td><code>assets/img/templates/landing/</code></td><td>시안에서 내보낸 이미지</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

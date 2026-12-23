@@ -1,0 +1,33 @@
+/* Bubble — Figma 915:18524 "Component / Bubble" (bubble 915:18537) */
+.jk-bubble {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  font-family: var(--font-sans);
+  vertical-align: middle;
+}
+
+/* 꼬리: 6 × 8, 본체와 2px 겹침 */
+.jk-bubble__tail {
+  display: block;
+  flex: none;
+  width: 6px;
+  height: 8px;
+  margin-right: -2px;
+}
+
+/* 본체: 폭 hug, border / shadow 없음 */
+.jk-bubble__body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4) 10px;
+  border-radius: var(--radius-4);
+  background: var(--sky-100);
+  color: var(--sky-700);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: -0.24px;
+  white-space: nowrap;
+}

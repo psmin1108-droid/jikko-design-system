@@ -1,0 +1,69 @@
+/* Search depth2 (기본인풋박스) — Figma 915:18589 "Component / Search depth2" (915:18602, 원본 675:14443) */
+.jk-search-d2 {
+  --jk-search-d2-radius: 48px; /* Figma radius 48 — 토큰에 없는 값 (h48 이므로 pill) */
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 272px;
+  max-width: 100%;
+  padding: var(--space-12) var(--space-20);
+  border-radius: var(--jk-search-d2-radius);
+  background: var(--bg-surface-subtle);
+  font-family: var(--font-sans);
+}
+
+.jk-search-d2__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.jk-search-d2__icon {
+  display: block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.jk-search-d2__input {
+  flex: 1 0 0;
+  min-width: 1px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: var(--fs-body-2);
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -0.35px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.jk-search-d2__input::placeholder {
+  color: var(--text-tertiary);
+  opacity: 1;
+}
+
+.jk-search-d2__input::-webkit-search-cancel-button,
+.jk-search-d2__input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/* 키보드 포커스 표시 (접근성용 최소 표시 — Figma 상태 정의 아님) */
+.jk-search-d2:has(.jk-search-d2__input:focus-visible) {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}

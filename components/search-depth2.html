@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/search-depth2.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search depth2 · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/search-depth2.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Search depth2</span>
+      </nav>
+      <h1>Search depth2</h1>
+      <p class="doc-desc">search-depth2(기본인풋박스)는 §6.5 Search와 별개 값의 2뎁스 검색 인풋입니다. 배경이 bg-surface-subtle이고 border가 없으며 radius 48(pill), 높이 48로 Search(249 × 36 / 흰 배경 / 1px border)와 전면적으로 다릅니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Component</h2>
+        <div class="stage stage--left stage--white">
+          <div class="stage-item" style="align-items:flex-start">
+            <form class="jk-search-d2" role="search" onsubmit="return false">
+              <div class="jk-search-d2__row">
+                <img class="jk-search-d2__icon" src="../assets/img/components/search-depth2-icon-search.svg" alt="" width="20" height="20">
+                <input class="jk-search-d2__input" type="search" placeholder="궁금한 내용을 입력해주세요." aria-label="검색">
+              </div>
+            </form>
+            <span class="stage-label">default · 272 × 48</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>State</th><th>Background</th><th>Border</th><th>Text</th></tr></thead>
+            <tbody>
+              <tr><td>default</td><td>bg-surface-subtle #F7F7F5</td><td>없음</td><td>text-tertiary #9D9D97</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">272 × 48 · column align-items flex-start / justify-content center · padding 좌우 20px / 상하 12px · radius 48px (h48이므로 완전 pill) · border · shadow 없음 · 내부 행 gap 2px · 돋보기 아이콘 20 × 20 · 14px Regular / line-height 24px 고정 / tracking -0.35px · 1줄 ellipsis · 플레이스홀더 "궁금한 내용을 입력해주세요."</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Search(§6.5) 대비</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Item</th><th>Search (659:23220)</th><th>search-depth2 (675:14443)</th></tr></thead>
+            <tbody>
+              <tr><td>크기</td><td>249 × 36</td><td>272 × 48</td></tr>
+              <tr><td>패딩</td><td>좌우 20 / 상하 8</td><td>좌우 20 / 상하 12</td></tr>
+              <tr><td>Radius</td><td>100 (pill)</td><td>48 (pill)</td></tr>
+              <tr><td>배경</td><td>bg-base #FFFFFF</td><td>bg-surface-subtle #F7F7F5</td></tr>
+              <tr><td>Border</td><td>1px border-default #E2E2DE</td><td>없음</td></tr>
+              <tr><td>Gap</td><td>4px ((Gap:4px) 주석)</td><td>2px</td></tr>
+              <tr><td>타이포</td><td>13px Regular / lh 1.5 / -0.325px</td><td>14px Regular / lh 24px 고정 / -0.35px</td></tr>
+              <tr><td>플레이스홀더</td><td>"검색어를 입력해주세요"</td><td>"궁금한 내용을 입력해주세요."</td></tr>
+              <tr><td>상태</td><td>default / focused / filled</td><td>default 1종만</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">Figma에 hover / focused / filled / disabled 상태가 정의되어 있지 않고 default 1종만 존재합니다. ⚠ tracking -0.35px는 -2.5%로 §2.3의 -2% 규칙에서 벗어납니다(--jk-track-field -0.025em과 일치). radius 48은 pill 토큰으로 수렴시키는 것을 권장합니다. Search의 변형으로 볼지 별개 컴포넌트로 볼지 결정 필요.</div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+<pre class="code"><code>&lt;form class="jk-search-d2" role="search"&gt;
+  &lt;div class="jk-search-d2__row"&gt;
+    &lt;img class="jk-search-d2__icon" src="assets/img/components/search-depth2-icon-search.svg" alt="" width="20" height="20"&gt;
+    &lt;input class="jk-search-d2__input" type="search" placeholder="궁금한 내용을 입력해주세요." aria-label="검색"&gt;
+  &lt;/div&gt;
+&lt;/form&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

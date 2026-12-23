@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/pattern-graphic.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pattern Graphic · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Pattern Graphic</span>
+      </nav>
+      <h1>Pattern Graphic</h1>
+      <p class="doc-desc">Pattern Graphic는 상품 카드 이미지 영역의 배경을 구성하는 그래픽 규칙입니다. 제품 사진보다 낮은 시각 위계를 유지하면서 카드에 브랜드 리듬을 부여하며, 팔레트의 파스텔 스텝(50·100·200)만 사용해 에셋을 제작합니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <div class="stage">
+          <img class="fd-card-mock" src="../assets/img/foundations/pattern-card-yellow.svg" width="353" height="252" alt="Yellow 패밀리 카드 배경 예시. 옅은 노랑 바탕 왼쪽 아래에 큰 도형, 오른쪽 위에 작은 마름모가 있고 가운데에 제품 사진 자리가 놓여 있다">
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>구성 공식</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>요소</th><th>규격</th><th>컬러 스텝</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>베이스 틴트</td><td>카드 전체</td><td>50</td><td>팔레트 base</td></tr>
+              <tr><td>큰 도형</td><td>140~200px · 모서리 블리드</td><td>100</td><td>파츠 라이브러리 클론</td></tr>
+              <tr><td>에코 도형</td><td>28~40px · 반대 모서리</td><td>200</td><td>카드당 1개</td></tr>
+              <tr><td>공통</td><td>opacity 100%</td><td>—</td><td>stroke · 그림자 · 텍스트 금지</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>컬러 패밀리</h2>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Name</th><th>50 Base</th><th>100 Shape</th><th>200 Echo</th></tr></thead>
+            <tbody>
+              <tr><td>Yellow</td><td><span class="fd-sw"><i style="background:var(--yellow-50)"></i>#FFFCF5 <code>--yellow-50</code></span></td><td><span class="fd-sw"><i style="background:var(--yellow-100)"></i>#FFF9E5 <code>--yellow-100</code></span></td><td><span class="fd-sw"><i style="background:var(--yellow-200)"></i>#FFEFC5 <code>--yellow-200</code></span></td></tr>
+              <tr><td>Sky</td><td><span class="fd-sw"><i style="background:var(--sky-50)"></i>#E9F9FE <code>--sky-50</code></span></td><td><span class="fd-sw"><i style="background:var(--sky-100)"></i>#CEF2FD <code>--sky-100</code></span></td><td><span class="fd-sw"><i style="background:var(--sky-200)"></i>#A1E6FA <code>--sky-200</code></span></td></tr>
+              <tr><td>Green</td><td><span class="fd-sw"><i style="background:var(--green-50)"></i>#EBF8EE <code>--green-50</code></span></td><td><span class="fd-sw"><i style="background:var(--green-100)"></i>#D3EFD9 <code>--green-100</code></span></td><td><span class="fd-sw"><i style="background:var(--green-200)"></i>#ABE0B6 <code>--green-200</code></span></td></tr>
+              <tr><td>Blue</td><td><span class="fd-sw"><i style="background:var(--blue-50)"></i>#EBEFFB <code>--blue-50</code></span></td><td><span class="fd-sw"><i style="background:var(--blue-100)"></i>#D4DBF7 <code>--blue-100</code></span></td><td><span class="fd-sw"><i style="background:var(--blue-200)"></i>#ADBAF0 <code>--blue-200</code></span></td></tr>
+              <tr><td>Red</td><td><span class="fd-sw"><i style="background:var(--red-50)"></i>#FEF0E9 <code>--red-50</code></span></td><td><span class="fd-sw"><i style="background:var(--red-100)"></i>#FCDECE <code>--red-100</code></span></td><td><span class="fd-sw"><i style="background:var(--red-200)"></i>#FAC0A2 <code>--red-200</code></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>한 카드에는 한 패밀리만 사용합니다. 서로 다른 패밀리를 섞지 않습니다 (보색 대비 금지).</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>그리드 로테이션</h2>
+        <div class="stage">
+          <div class="fd-mini-grid" role="img" aria-label="3×3 카드 그리드 예시. 1행 Yellow, Sky, Green / 2행 Blue, Yellow, Red / 3행 Sky, Green, Blue"><div class="fd-cell fd-cell--bl fd-fam-yellow"><span>Yellow</span></div><div class="fd-cell fd-cell--br fd-fam-sky"><span>Sky</span></div><div class="fd-cell fd-cell--bl fd-fam-green"><span>Green</span></div><div class="fd-cell fd-cell--tr fd-fam-blue"><span>Blue</span></div><div class="fd-cell fd-cell--tl fd-fam-yellow"><span>Yellow</span></div><div class="fd-cell fd-cell--tr fd-fam-red"><span>Red</span></div><div class="fd-cell fd-cell--bl fd-fam-sky"><span>Sky</span></div><div class="fd-cell fd-cell--br fd-fam-green"><span>Green</span></div><div class="fd-cell fd-cell--bl fd-fam-blue"><span>Blue</span></div></div>
+        </div>
+        <p>인접 카드(상하좌우)에 같은 패밀리를 배치하지 않습니다.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Do / Don’t</h2>
+        <div class="dodont">
+          <figure class="do"><div class="dodont-stage"><img class="fd-card-mock fd-card-mock--sm" src="../assets/img/foundations/pattern-do.svg" width="252" height="180" alt="Green 패밀리의 옅은 색 도형만 쓴 카드 배경"></div><figcaption><strong>Do</strong>단일 패밀리(Green) · 50/100/200 파스텔 스텝만 사용. 도형이 사진 뒤로 물러나 위계가 분명합니다.</figcaption></figure>
+          <figure class="dont"><div class="dodont-stage"><img class="fd-card-mock fd-card-mock--sm" src="../assets/img/foundations/pattern-dont.svg" width="252" height="180" alt="옅은 노랑 바탕에 진한 하늘색 도형과 진한 노랑 마름모를 섞어 쓴 카드 배경"></div><figcaption><strong>Don’t</strong>Yellow + Sky 두 패밀리 혼합 · 500 스텝 고채도 사용. 배경이 사진보다 튀어 위계가 무너집니다.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>적용 방법</h2>
+        <ol>
+          <li>그래픽 파츠 라이브러리 프레임에서 필요한 실루엣을 <code>clone()</code> 합니다. 새로 그리지 않습니다.</li>
+          <li><code>card_img</code> 안에 <code>card_bg</code> 프레임(252×180, <code>clipsContent = true</code>)을 만들고 베이스 틴트(50)를 채웁니다.</li>
+          <li><code>insertChild(0, card_bg)</code> 로 삽입해 제품 사진 아래 레이어에 둡니다. 사진·텍스트 노드는 건드리지 않습니다.</li>
+          <li>패밀리 선택은 그리드 로테이션 규칙(인접 카드 중복 금지)을 따르고, 카드마다 다른 실루엣을 사용합니다.</li>
+        </ol>
+        <h3>사용 가능한 실루엣</h3>
+        <ul class="fd-tags">
+          <li>아치</li><li>셰브론</li><li>반원</li><li>사각</li><li>팔각</li><li>삼각</li><li>다이아</li><li>원</li><li>바</li>
+        </ul>
+        <p class="fd-note">파츠 라이브러리 기준입니다. 실루엣 도형 자체는 <a href="../brand/graphic.html">Brand › Graphic</a> 에서 확인합니다.</p>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

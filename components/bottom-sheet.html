@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/bottom-sheet.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bottom Sheet · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/bottom-sheet.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+  <script defer src="../assets/js/ui-set2.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Bottom Sheet</span>
+      </nav>
+      <h1>Bottom Sheet</h1>
+      <p class="doc-desc">모바일 375px 화면 하단에 놓이는 시트입니다. 화면 전체를 dim이 덮고, 시트는 높이 480px과 670px 두 가지로 그려져 있습니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>수업 일자 선택</h2>
+        <p>높이 480px 시트입니다. Figma에는 신청하기 버튼, 드롭다운 터치, 선택 완료, 선택 완료 후 드롭다운 재선택 네 가지 화면이 있습니다.</p>
+        <div class="stage stage--left stage--top">
+          <div class="jk-demo-sheet-grid">
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport jk-demo-sheet-viewport--crop">
+                <div class="jk-sheet-scrim is-open"></div>
+                <div class="jk-sheet is-open" role="group" aria-labelledby="bs-v1-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header"><h3 class="jk-sheet__title" id="bs-v1-title">수업 일자 선택</h3></div>
+                  <div class="jk-sheet__body">
+                  <div class="jk-sheet-select">
+                    <button type="button" class="jk-sheet-select__row jk-sheet-select__trigger" aria-haspopup="listbox" aria-expanded="false"><span>수업일자 선택</span><img class="jk-sheet-select__chevron" src="../assets/img/components/bottom-sheet-icon-chevron-up.svg" alt="" width="20" height="21"></button>
+                  </div>
+                  </div>
+                
+                <div class="jk-sheet__coupon">
+                  <button type="button" class="jk-sheet-couponlink"><span>신규 가입 10% 쿠폰 적용 시 <strong>45,900원</strong></span><img src="../assets/img/components/bottom-sheet-icon-chevron-coupon.svg" alt="" width="20" height="20"></button>
+                </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">신청하기</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">신청하기 버튼</span>
+          </div>
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport jk-demo-sheet-viewport--crop">
+                <div class="jk-sheet-scrim is-open"></div>
+                <div class="jk-sheet is-open" role="group" aria-labelledby="bs-v2-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header"><h3 class="jk-sheet__title" id="bs-v2-title">수업 일자 선택</h3></div>
+                  <div class="jk-sheet__body">
+                  <div class="jk-sheet-select is-open">
+                    <button type="button" class="jk-sheet-select__row" aria-haspopup="listbox" aria-expanded="true"><span>11월 14일 (토) · 10:00~12:00</span><img class="jk-sheet-select__chevron" src="../assets/img/components/bottom-sheet-icon-chevron-up.svg" alt="" width="20" height="21"></button>
+                    <ul class="jk-sheet-select__list">
+                      <li><button type="button" class="jk-sheet-select__row"><span>11월 28일 (토) · 10:00~12:00</span></button></li>
+                      <li class="jk-sheet-select__row is-disabled"><span>12월 오픈 예정</span><button type="button" class="jk-sheet-badge">알림 받기</button></li>
+                    </ul>
+                  </div>
+                  </div>
+                
+                <div class="jk-sheet__coupon">
+                  <button type="button" class="jk-sheet-couponlink"><span>신규 가입 10% 쿠폰 적용 시 <strong>45,900원</strong></span><img src="../assets/img/components/bottom-sheet-icon-chevron-coupon.svg" alt="" width="20" height="20"></button>
+                </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">신청하기</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">드롭다운 터치</span>
+          </div>
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport jk-demo-sheet-viewport--crop">
+                <div class="jk-sheet-scrim is-open"></div>
+                <div class="jk-sheet is-open" role="group" aria-labelledby="bs-v3-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header"><h3 class="jk-sheet__title" id="bs-v3-title">수업 일자 선택</h3></div>
+                  <div class="jk-sheet__body">
+                  <div class="jk-sheet-select">
+                    <button type="button" class="jk-sheet-select__row jk-sheet-select__trigger" aria-haspopup="listbox" aria-expanded="false"><span>11월 28일 (토) · 10:00~12:00</span><img class="jk-sheet-select__chevron" src="../assets/img/components/bottom-sheet-icon-chevron-up.svg" alt="" width="20" height="21"></button>
+                  </div>
+                  <div class="jk-sheet-selected">
+                    <div class="jk-sheet-selected__row">
+                      <span class="jk-sheet-selected__name">11월 28일 (토) · 10:00~12:00</span>
+                      <button type="button" class="jk-sheet-selected__remove" aria-label="선택 삭제"><img src="../assets/img/components/bottom-sheet-icon-remove.svg" alt="" width="12" height="12"></button>
+                    </div>
+                    <div class="jk-sheet-selected__row">
+                      <div class="jk-sheet-stepper" role="group" aria-label="수량"><button type="button" aria-label="수량 줄이기">−</button><output>1</output><button type="button" aria-label="수량 늘리기">+</button></div>
+                      <span class="jk-sheet-selected__price">60,000원</span>
+                    </div>
+                  </div>
+                  </div>
+                <div class="jk-sheet__summary">
+                  <span class="jk-sheet__summary-label">총 금액</span>
+                  <del class="jk-sheet__summary-origin">60,000원</del>
+                  <span class="jk-sheet__summary-rate">15%</span>
+                  <strong class="jk-sheet__summary-price">51,000원</strong>
+                </div>
+                <div class="jk-sheet__coupon">
+                  <button type="button" class="jk-sheet-couponlink"><span>신규 가입 10% 쿠폰 적용 시 <strong>45,900원</strong></span><img src="../assets/img/components/bottom-sheet-icon-chevron-coupon.svg" alt="" width="20" height="20"></button>
+                </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">신청하기</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">선택 완료</span>
+          </div>
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport jk-demo-sheet-viewport--crop">
+                <div class="jk-sheet-scrim is-open"></div>
+                <div class="jk-sheet is-open" role="group" aria-labelledby="bs-v4-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header"><h3 class="jk-sheet__title" id="bs-v4-title">수업 일자 선택</h3></div>
+                  <div class="jk-sheet__body">
+                  <div class="jk-sheet-select is-open">
+                    <button type="button" class="jk-sheet-select__row" aria-haspopup="listbox" aria-expanded="true"><span>11월 14일 (토) · 10:00~12:00</span><img class="jk-sheet-select__chevron" src="../assets/img/components/bottom-sheet-icon-chevron-up.svg" alt="" width="20" height="21"></button>
+                    <ul class="jk-sheet-select__list">
+                      <li><button type="button" class="jk-sheet-select__row"><span>11월 28일 (토) · 10:00~12:00</span></button></li>
+                      <li class="jk-sheet-select__row is-disabled"><span>12월 오픈 예정</span><button type="button" class="jk-sheet-badge">알림 받기</button></li>
+                    </ul>
+                  </div>
+                  <div class="jk-sheet-selected">
+                    <div class="jk-sheet-selected__row">
+                      <span class="jk-sheet-selected__name">11월 28일 (토) · 10:00~12:00</span>
+                      <button type="button" class="jk-sheet-selected__remove" aria-label="선택 삭제"><img src="../assets/img/components/bottom-sheet-icon-remove.svg" alt="" width="12" height="12"></button>
+                    </div>
+                    <div class="jk-sheet-selected__row">
+                      <div class="jk-sheet-stepper" role="group" aria-label="수량"><button type="button" aria-label="수량 줄이기">−</button><output>1</output><button type="button" aria-label="수량 늘리기">+</button></div>
+                      <span class="jk-sheet-selected__price">60,000원</span>
+                    </div>
+                  </div>
+                  </div>
+                <div class="jk-sheet__summary">
+                  <span class="jk-sheet__summary-label">총 금액</span>
+                  <del class="jk-sheet__summary-origin">60,000원</del>
+                  <span class="jk-sheet__summary-rate">15%</span>
+                  <strong class="jk-sheet__summary-price">51,000원</strong>
+                </div>
+                <div class="jk-sheet__coupon">
+                  <button type="button" class="jk-sheet-couponlink"><span>신규 가입 10% 쿠폰 적용 시 <strong>45,900원</strong></span><img src="../assets/img/components/bottom-sheet-icon-chevron-coupon.svg" alt="" width="20" height="20"></button>
+                </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">신청하기</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">선택 완료 후 드롭다운 재선택 (사이드 스크롤바 노출 x)</span>
+          </div>
+          </div>
+        </div>
+        <p class="stage-caption">sheet 375 × 480px · 화면 815px 중 아래 600px만 표시 · 재선택 화면은 Options 영역(높이 190px)이 스크롤 영역</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>쿠폰함</h2>
+        <p>높이 670px 시트입니다. 타이틀 행 오른쪽에 24px 닫기 버튼이 있고, 쿠폰 카드 3개와 전체 다운로드 버튼으로 구성됩니다.</p>
+        <div class="stage stage--left stage--top">
+          <div class="jk-demo-sheet-grid">
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport">
+                <div class="jk-sheet-scrim is-open"></div>
+                <div class="jk-sheet jk-sheet--l is-open" role="group" aria-labelledby="bs-v5-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header">
+                    <h3 class="jk-sheet__title" id="bs-v5-title">쿠폰 다운로드</h3>
+                    <button type="button" class="jk-sheet__close" aria-label="닫기"><img src="../assets/img/components/bottom-sheet-icon-close.svg" alt="" width="24" height="24"></button>
+                  </div>
+                  <div class="jk-sheet__body">
+                    <ul class="jk-sheet-coupons">
+                    <li class="jk-sheet-coupon">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">10%</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div><div class="jk-sheet-coupon__cond">50,000원 이상 구매 시</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" aria-label="쿠폰 다운로드"><span class="jk-sheet-icon-download" aria-hidden="true"><img src="../assets/img/components/bottom-sheet-icon-download-1.svg" alt="" width="14.1667" height="5.83333"><img src="../assets/img/components/bottom-sheet-icon-download-2.svg" alt="" width="8.61111" height="5.13889"><img src="../assets/img/components/bottom-sheet-icon-download-3.svg" alt="" width="1.66667" height="10"></span></button></div>
+                    </li>
+                    <li class="jk-sheet-coupon">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">5,000원</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div><div class="jk-sheet-coupon__cond">50,000원 이상 구매 시</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" aria-label="쿠폰 다운로드"><span class="jk-sheet-icon-download" aria-hidden="true"><img src="../assets/img/components/bottom-sheet-icon-download-1.svg" alt="" width="14.1667" height="5.83333"><img src="../assets/img/components/bottom-sheet-icon-download-2.svg" alt="" width="8.61111" height="5.13889"><img src="../assets/img/components/bottom-sheet-icon-download-3.svg" alt="" width="1.66667" height="10"></span></button></div>
+                    </li>
+                    <li class="jk-sheet-coupon is-disabled">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">무료배송</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" disabled aria-label="받기 완료"><img class="jk-sheet-coupon__check" src="../assets/img/components/bottom-sheet-icon-check.svg" alt="" width="18" height="18"></button></div>
+                    </li>
+                    </ul>
+                  </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">전체 다운로드</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">쿠폰 다운로드</span>
+          </div>
+          <div class="stage-item">
+            <div class="device">
+              <div class="jk-demo-sheet-viewport">
+                <div class="jk-demo-sheet-trigger"><button type="button" class="jk-sheet-btn" data-jk-sheet-open="bs-live" aria-haspopup="dialog">쿠폰 다운로드</button></div>
+                <div class="jk-sheet-scrim" data-jk-sheet-scrim="bs-live"></div>
+                <div class="jk-sheet jk-sheet--l" id="bs-live" data-jk-sheet role="dialog" aria-modal="true" aria-labelledby="bs-live-title">
+                  <div class="jk-sheet__handle" aria-hidden="true"></div>
+                  <div class="jk-sheet__header">
+                    <h3 class="jk-sheet__title" id="bs-live-title">쿠폰 다운로드</h3>
+                    <button type="button" class="jk-sheet__close" aria-label="닫기" data-jk-sheet-close><img src="../assets/img/components/bottom-sheet-icon-close.svg" alt="" width="24" height="24"></button>
+                  </div>
+                  <div class="jk-sheet__body">
+                    <ul class="jk-sheet-coupons">
+                    <li class="jk-sheet-coupon">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">10%</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div><div class="jk-sheet-coupon__cond">50,000원 이상 구매 시</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" aria-label="쿠폰 다운로드"><span class="jk-sheet-icon-download" aria-hidden="true"><img src="../assets/img/components/bottom-sheet-icon-download-1.svg" alt="" width="14.1667" height="5.83333"><img src="../assets/img/components/bottom-sheet-icon-download-2.svg" alt="" width="8.61111" height="5.13889"><img src="../assets/img/components/bottom-sheet-icon-download-3.svg" alt="" width="1.66667" height="10"></span></button></div>
+                    </li>
+                    <li class="jk-sheet-coupon">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">5,000원</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div><div class="jk-sheet-coupon__cond">50,000원 이상 구매 시</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" aria-label="쿠폰 다운로드"><span class="jk-sheet-icon-download" aria-hidden="true"><img src="../assets/img/components/bottom-sheet-icon-download-1.svg" alt="" width="14.1667" height="5.83333"><img src="../assets/img/components/bottom-sheet-icon-download-2.svg" alt="" width="8.61111" height="5.13889"><img src="../assets/img/components/bottom-sheet-icon-download-3.svg" alt="" width="1.66667" height="10"></span></button></div>
+                    </li>
+                    <li class="jk-sheet-coupon is-disabled">
+                      <div class="jk-sheet-coupon__body">
+                        <div class="jk-sheet-coupon__amount">무료배송</div>
+                        <div class="jk-sheet-coupon__info"><div class="jk-sheet-coupon__name">신학기 교구재 10% 할인</div></div>
+                        <div class="jk-sheet-coupon__date">~2026.09.30</div>
+                      </div>
+                      <div class="jk-sheet-coupon__action"><button type="button" class="jk-sheet-coupon__btn" disabled aria-label="받기 완료"><img class="jk-sheet-coupon__check" src="../assets/img/components/bottom-sheet-icon-check.svg" alt="" width="18" height="18"></button></div>
+                    </li>
+                    </ul>
+                  </div>
+                <div class="jk-sheet__cta"><button type="button" class="jk-sheet-btn">전체 다운로드</button></div>
+                <div class="jk-sheet__home" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <span class="stage-label">Live · 버튼을 눌러 열기</span>
+          </div>
+          </div>
+        </div>
+        <p class="stage-caption">sheet 375 × 670px · 화면 375 × 815px</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>구조</h2>
+        <p>Figma 레이어 순서와 각 영역의 크기입니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Size</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>dim</td><td>375 × 815px</td><td>#2D2D2D · opacity 50%</td></tr>
+              <tr><td>BottomSheet</td><td>375 × 480px / 375 × 670px</td><td>bg #FFFFFF · radius 20px 20px 0 0</td></tr>
+              <tr><td>Handle</td><td>375 × 20px</td><td>bar 40 × 4px · radius 2px · #E2E2DE · padding 10px 0 6px</td></tr>
+              <tr><td>TitleRow</td><td>375 × 54px</td><td>padding 8px 16px 19px · Title + Close</td></tr>
+              <tr><td>Options</td><td>375 × 190 / 239 / 491px</td><td>padding 0 16px 16px · gap 10px</td></tr>
+              <tr><td>ProductSummary</td><td>375 × 49px</td><td>border-top 1px #EEEEEB · padding 16px 16px 8px · gap 6px</td></tr>
+              <tr><td>Coupon</td><td>375 × 62px</td><td>padding 8px 16px</td></tr>
+              <tr><td>CTA</td><td>375 × 92px</td><td>padding 16px 20px 24px</td></tr>
+              <tr><td>HomeIndicator</td><td>375 × 13px</td><td>bar 134 × 5px · radius 3px · #2D2D2D · padding-bottom 8px</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Name</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>Width</td><td>375px</td></tr>
+              <tr><td>Height</td><td>480px (수업 일자 선택) / 670px (쿠폰 다운로드)</td></tr>
+              <tr><td>Screen height</td><td>815px</td></tr>
+              <tr><td>Radius</td><td>20px 20px 0 0</td></tr>
+              <tr><td>Background</td><td>#FFFFFF</td></tr>
+              <tr><td>Shadow</td><td>x 0 · y -8px · blur 24px · #000000 12%</td></tr>
+              <tr><td>Dim</td><td>#2D2D2D · opacity 50%</td></tr>
+              <tr><td>Handle</td><td>40 × 4px · radius 2px · #E2E2DE</td></tr>
+              <tr><td>Title</td><td>Pretendard Bold 18px / 27px · #2D2D2D</td></tr>
+              <tr><td>Close</td><td>24 × 24px</td></tr>
+              <tr><td>Dropdown</td><td>row h 48px · padding 12px · radius 8px · border 1px #E2E2DE (open #FFE36A) · Regular 14px / 21px</td></tr>
+              <tr><td>Dropdown disabled row</td><td>bg #F7F7F5 · text #CACAC5 · Badge padding 8px 12px · radius 999px · SemiBold 12px / 17px</td></tr>
+              <tr><td>Selected item</td><td>bg #F7F7F5 · padding 12px · radius 8px · gap 10px · Stepper 84 × 32px · radius 8px</td></tr>
+              <tr><td>Total</td><td>총 금액 SemiBold 14px / 21px · 60,000원 Regular 13px / 20px #9D9D97 · 15% Bold 13px / 20px #F77D01 · 51,000원 Bold 20px / 24px</td></tr>
+              <tr><td>Coupon row</td><td>padding 12px · radius 8px · border 1px #E2E2DE · Medium 13px / 1.45 · letter-spacing -2% · #777772 / #F26822</td></tr>
+              <tr><td>Coupon card</td><td>radius 12px · border 1px #E2E2DE · padding 16px 8px 16px 16px · gap 8px · list gap 12px</td></tr>
+              <tr><td>Coupon card text</td><td>Bold 18px #E79200 · Medium 14px #2D2D2D · Medium 12px #9D9D97 · Regular 12px #9D9D97 (padding 3px 8px · radius 16px · bg #F7F7F5) · line-height 1.4 · letter-spacing -2%</td></tr>
+              <tr><td>Coupon button</td><td>40 × 40px · radius 100px · #FFE36A (받기 완료 #EEEEEB) · icon 20px / 18px</td></tr>
+              <tr><td>CTA button</td><td>h 52px · radius 999px · #FFE36A · Bold 16px / 24px · #2D2D2D</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;div class="jk-sheet-scrim" data-jk-sheet-scrim="coupon-sheet">&lt;/div>
+&lt;div class="jk-sheet jk-sheet--l" id="coupon-sheet" data-jk-sheet
+     role="dialog" aria-modal="true" aria-labelledby="coupon-sheet-title">
+  &lt;div class="jk-sheet__handle" aria-hidden="true">&lt;/div>
+  &lt;div class="jk-sheet__header">
+    &lt;h3 class="jk-sheet__title" id="coupon-sheet-title">쿠폰 다운로드&lt;/h3>
+    &lt;button type="button" class="jk-sheet__close" aria-label="닫기" data-jk-sheet-close>
+      &lt;img src="assets/img/components/bottom-sheet-icon-close.svg" alt="">
+    &lt;/button>
+  &lt;/div>
+  &lt;div class="jk-sheet__body">…&lt;/div>
+  &lt;div class="jk-sheet__cta">&lt;button type="button" class="jk-sheet-btn">전체 다운로드&lt;/button>&lt;/div>
+&lt;/div>
+
+&lt;!-- trigger -->
+&lt;button type="button" data-jk-sheet-open="coupon-sheet" aria-haspopup="dialog">쿠폰 다운로드&lt;/button></code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

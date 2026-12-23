@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/dropdown.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dropdown · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/dropdown.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Dropdown</span>
+      </nav>
+      <h1>Dropdown</h1>
+      <p class="doc-desc">Dropdown은 선택 가능한 항목 목록을 표시하여, 사용자가 원하는 옵션을 빠르게 선택할 수 있도록 돕습니다. 주로 Select 컴포넌트와 함께 사용됩니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Type</h2>
+        <div class="stage">
+          <ul class="jk-dropdown" role="listbox" aria-label="드롭다운 예시">
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="true">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+            <li class="jk-dropdown__item" role="option" aria-selected="false">텍스트를 입력해주세요.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>States</h2>
+        <div class="stage stage--white stage--column">
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><div class="jk-dropdown__item" style="max-width:704px">텍스트를 입력해주세요.</div><span class="stage-label">default</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><div class="jk-dropdown__item is-active" style="max-width:704px">텍스트를 입력해주세요.</div><span class="stage-label">active</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>State</th><th>Gap</th></tr></thead>
+            <tbody>
+            <tr><td>default</td><td>-</td></tr>
+            <tr><td>active</td><td>2px</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>My</h2>
+        <div class="stage stage--top">
+          <div class="stage-item"><div class="jk-dropdown jk-dropdown--menu" role="menu" aria-label="My">
+              <div class="jk-dropdown__profile" role="none">
+                <span class="jk-dropdown__avatar" aria-hidden="true">김</span>
+                <span class="jk-dropdown__profile-text"><span class="jk-dropdown__name">김직코</span><span class="jk-dropdown__email">000000@0000.000</span></span>
+              </div>
+              <ul class="jk-dropdown__group" role="none">
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">마이페이지</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">알림</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">주문 배송 내역</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">문의 내역</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">장바구니</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">로그아웃</a></li>
+              </ul>
+            </div><span class="stage-label">My</span></div>
+          <div class="stage-item"><div class="jk-dropdown jk-dropdown--menu" role="menu" aria-label="My">
+              <div class="jk-dropdown__profile" role="none">
+                <span class="jk-dropdown__avatar" aria-hidden="true">김</span>
+                <span class="jk-dropdown__profile-text"><span class="jk-dropdown__name">김직코</span><span class="jk-dropdown__email">000000@0000.000</span></span>
+              </div>
+              <ul class="jk-dropdown__group" role="none">
+                <li role="none"><a class="jk-dropdown__item is-hover" role="menuitem" href="#">마이페이지</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">알림</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">주문 배송 내역</a></li>
+                <li role="none"><a class="jk-dropdown__item" role="menuitem" href="#">문의 내역</a></li>
+              </ul>
+            </div><span class="stage-label">My-hover</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Container</td><td>Width 740px · Padding 12px · Gap 4px · Radius 8px · 1px <code>border/default</code> #E2E2DE · Shadow 0 6px 7px rgba(0,0,0,0.04)</td></tr>
+            <tr><td>Item</td><td>Padding 8px · Radius 8px · Pretendard Regular 14px / 1.4, -2% · #767676</td></tr>
+            <tr><td>Item active</td><td>#FFF8E6 · <code>yellow/700</code> #E79200 · Check 16 × 16px</td></tr>
+            <tr><td>My</td><td>Padding 12px · Gap 8px · Radius 8px · Shadow 0 0 22px rgba(77,77,77,0.08)</td></tr>
+            <tr><td>My item</td><td>Padding 8px 12px · Pretendard Medium 14px / 1.4, -2% · Hover #F7F7F5</td></tr>
+            <tr><td>My profile</td><td>Avatar 40 × 40px <code>yellow/300</code> #FFECB0 · Name SemiBold 14px / 18px · Email Medium 12px / 1.4 <code>text/tertiary</code> #9D9D97</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;ul class=&quot;jk-dropdown&quot; role=&quot;listbox&quot; aria-label=&quot;옵션&quot;&gt;
+  &lt;li class=&quot;jk-dropdown__item&quot; role=&quot;option&quot; aria-selected=&quot;false&quot;&gt;텍스트를 입력해주세요.&lt;/li&gt;
+  &lt;li class=&quot;jk-dropdown__item&quot; role=&quot;option&quot; aria-selected=&quot;true&quot;&gt;텍스트를 입력해주세요.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- My 메뉴 --&gt;
+&lt;div class=&quot;jk-dropdown jk-dropdown--menu&quot; role=&quot;menu&quot; aria-label=&quot;My&quot;&gt;
+  &lt;div class=&quot;jk-dropdown__profile&quot; role=&quot;none&quot;&gt;
+    &lt;span class=&quot;jk-dropdown__avatar&quot; aria-hidden=&quot;true&quot;&gt;김&lt;/span&gt;
+    &lt;span class=&quot;jk-dropdown__profile-text&quot;&gt;
+      &lt;span class=&quot;jk-dropdown__name&quot;&gt;김직코&lt;/span&gt;
+      &lt;span class=&quot;jk-dropdown__email&quot;&gt;000000@0000.000&lt;/span&gt;
+    &lt;/span&gt;
+  &lt;/div&gt;
+  &lt;ul class=&quot;jk-dropdown__group&quot; role=&quot;none&quot;&gt;
+    &lt;li role=&quot;none&quot;&gt;&lt;a class=&quot;jk-dropdown__item&quot; role=&quot;menuitem&quot; href=&quot;#&quot;&gt;마이페이지&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

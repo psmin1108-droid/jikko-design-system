@@ -1,0 +1,130 @@
+/* Card — Figma "Component / Card" 915:18810 (sub_card S/L, 서비스 카드) + 원본 컴포넌트 Blog Card 686:10843, ProductCard 733:11594 */
+
+.jk-card, .jk-blog-card, .jk-product-card {
+  /* 토큰에 없는 값 (ProductCard 733:11594 의 반투명 채움) */
+  --jk-card-age-chip-bg: rgba(45, 45, 45, .75);   /* #2D2D2D 75% */
+  --jk-card-deco-square: rgba(253, 185, 19, .55); /* #FDB913 55% */
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+/* ---------- sub_card (S / L) ---------- */
+.jk-card { width: 364px; max-width: 100%; }
+.jk-card--l { width: 369.33px; }
+
+.jk-card__link { display: flex; flex-direction: column; gap: var(--space-24); color: inherit; text-decoration: none; }
+.jk-card__link:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 4px; border-radius: var(--radius-16); }
+
+/* card_img 플레이스홀더: 이미지 블록만 배경을 가진다 */
+.jk-card__img {
+  display: block; width: 100%; aspect-ratio: 364 / 200;
+  background: var(--bg-surface-subtle); border-radius: var(--radius-16); overflow: hidden;
+}
+.jk-card--l .jk-card__img { aspect-ratio: 369.33 / 360; }
+.jk-card__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.jk-card__text { display: flex; flex-direction: column; gap: var(--space-16); align-items: flex-start; min-width: 0; }
+.jk-card .jk-card__title {
+  margin: 0; width: 100%;
+  font-size: 16px; font-weight: 600; line-height: 24px; letter-spacing: -0.32px; color: var(--text-primary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.jk-card__meta {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 500; line-height: 19.5px; letter-spacing: -0.26px; color: var(--text-secondary); white-space: nowrap;
+}
+.jk-card__meta > * + *::before {
+  content: ""; display: inline-block; width: 1px; height: 13px; margin-right: 6px;
+  background: var(--border-default); vertical-align: -2px;
+}
+
+/* ---------- 서비스 카드 ---------- */
+.jk-card--service { width: 185px; }
+.jk-card--service .jk-card__link { gap: var(--space-16); align-items: center; }
+.jk-card--service .jk-card__img { aspect-ratio: 185 / 180; }
+.jk-card--service .jk-card__text { gap: var(--space-4); align-items: center; width: 160px; max-width: 100%; text-align: center; }
+.jk-card.jk-card--service .jk-card__title {
+  display: block; width: auto; white-space: nowrap;
+  font-size: 18px; font-weight: 700; line-height: 27px; letter-spacing: -0.36px;
+}
+.jk-card .jk-card__desc {
+  margin: 0; width: 100%;
+  font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: -0.32px; color: var(--text-secondary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+
+/* ---------- Blog Card (686:10843) ---------- */
+.jk-blog-card {
+  width: 358px; max-width: 100%;
+  border: 1px solid var(--border-default); border-radius: var(--radius-16); overflow: hidden;
+  letter-spacing: -0.02em;
+}
+.jk-blog-card__link { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.jk-blog-card__link:focus-visible { outline: 2px solid var(--primary-action); outline-offset: -2px; border-radius: var(--radius-16); }
+.jk-blog-card__thumb { display: block; width: 100%; aspect-ratio: 358 / 200; background: var(--yellow-100); overflow: hidden; }
+.jk-blog-card__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.jk-blog-card__body {
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-12);
+  padding: var(--space-24) var(--space-24) var(--space-32); min-width: 0;
+}
+.jk-blog-card__chip {
+  display: inline-flex; align-items: center; justify-content: center; height: 28px; padding: 0 var(--space-12);
+  background: var(--yellow-100); border-radius: 100px;
+  font-size: 13px; font-weight: 500; line-height: 1.4; color: var(--yellow-700); white-space: nowrap;
+}
+.jk-blog-card .jk-blog-card__title {
+  margin: 0; width: 100%;
+  font-size: 20px; font-weight: 700; line-height: 1.5; color: var(--text-primary);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.jk-blog-card .jk-blog-card__summary {
+  margin: 0; width: 100%;
+  font-size: 14px; font-weight: 400; line-height: 1.5; color: var(--text-secondary);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.jk-blog-card .jk-blog-card__meta { margin: 0; width: 100%; font-size: 13px; font-weight: 400; line-height: 1.4; color: var(--text-tertiary); }
+
+/* ---------- ProductCard (733:11594) ---------- */
+.jk-product-card { width: 267px; max-width: 100%; letter-spacing: -0.02em; }
+.jk-product-card__link { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.jk-product-card__link:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 4px; border-radius: var(--radius-16); }
+.jk-product-card__thumb {
+  position: relative; display: block; width: 100%; height: 240px;
+  background: var(--yellow-100); border-radius: var(--radius-16); overflow: hidden;
+}
+.jk-product-card__thumb > img.jk-product-card__photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Figma 플레이스홀더 그래픽 (deco-circle + deco-square) */
+.jk-product-card__deco-circle { position: absolute; left: 52px; top: 54px; max-width: none; }
+.jk-product-card__deco-square {
+  position: absolute; left: 131px; top: 102px; width: 84px; height: 84px;
+  background: var(--jk-card-deco-square); border-radius: 20px;
+}
+.jk-product-card__age {
+  position: absolute; left: var(--space-16); top: var(--space-16);
+  display: inline-flex; align-items: center; justify-content: center; height: 24px; padding: 0 var(--space-8);
+  background: var(--jk-card-age-chip-bg); border-radius: var(--radius-8);
+  font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--text-invert); white-space: nowrap;
+}
+.jk-product-card__body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-16); padding: var(--space-16) 0; min-width: 0; }
+.jk-product-card__info { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; min-width: 0; line-height: 1.5; }
+.jk-product-card .jk-product-card__title {
+  margin: 0; font-size: 18px; font-weight: 700; line-height: 1.5; color: var(--text-primary);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.jk-product-card .jk-product-card__desc {
+  margin: 0; font-size: 14px; font-weight: 400; line-height: 1.5; color: var(--text-secondary);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.jk-product-card .jk-product-card__labels { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 12px; line-height: 1.5; }
+.jk-product-card__labels li {
+  display: inline-flex; align-items: center; justify-content: center; height: 22px; padding: 0 var(--space-8);
+  background: var(--bg-surface-subtle); border-radius: var(--radius-4);
+  font-size: 12px; font-weight: 400; line-height: 1.5; color: var(--text-secondary); white-space: nowrap;
+}
+.jk-product-card__price { display: flex; align-items: center; gap: var(--space-8); width: 100%; white-space: nowrap; }
+.jk-product-card__discount { font-size: 16px; font-weight: 700; line-height: 1.5; color: var(--yellow-700); }
+.jk-product-card__sale { font-size: 20px; font-weight: 800; line-height: 1.4; color: var(--text-primary); }
+.jk-product-card__origin { font-size: 13px; font-weight: 400; line-height: 1.5; color: var(--text-tertiary); text-decoration: line-through; }
+
+/* 문서 페이지의 .doc-section p/ul 폭 제한 해제 */
+.jk-card p, .jk-blog-card p, .jk-product-card p, .jk-product-card ul { max-width: none; }

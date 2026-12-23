@@ -1,0 +1,24 @@
+/* JIKKO UI — Search
+   출처: Figma component "Search" (586:10191) */
+.jk-search {
+  display: flex; align-items: center; gap: 4px;
+  width: 249px; max-width: 100%; height: 36px; padding: 7px 19px;
+  border: 1px solid var(--border-default); border-radius: 100px;
+  background: var(--bg-base); cursor: text;
+  transition: border-color .15s ease;
+}
+.jk-search__icon {
+  flex: none; width: 20px; height: 20px;
+  background: url("../../img/components/search-icon.svg") center / 20px 20px no-repeat;
+}
+.jk-search__input {
+  flex: 1 0 0; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent;
+  font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.5; letter-spacing: -0.025em;
+  color: var(--text-primary); text-overflow: ellipsis; appearance: none; -webkit-appearance: none;
+}
+.jk-search__input::placeholder { color: var(--text-tertiary); opacity: 1; }
+.jk-search__input::-webkit-search-cancel-button { -webkit-appearance: none; }
+
+/* focused */
+.jk-search:focus-within, .jk-search.is-focused { border-color: var(--border-active); }
+.jk-search:has(.jk-search__input:focus-visible) { box-shadow: 0 0 0 2px var(--yellow-200); }

@@ -1,0 +1,42 @@
+/* JIKKO UI — Button
+   출처: Figma component "Btn" (395:13785), 문서 프레임 682:18805 / 682:18827 / 682:18849 */
+.jk-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  height: 56px; padding: 0 16px; max-width: 100%;
+  border: 1px solid transparent; border-radius: 30px;
+  background: var(--button-primary-bg-default); color: var(--button-text-default);
+  font-family: var(--font-sans); font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: -0.02em;
+  text-align: center; text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.jk-btn:focus-visible { outline: 2px solid var(--primary-action); outline-offset: 2px; }
+
+/* Size */
+.jk-btn--l { height: 56px; }
+.jk-btn--m { height: 48px; }
+
+/* Primary */
+.jk-btn--primary { background: var(--button-primary-bg-default); }
+.jk-btn--primary:hover, .jk-btn--primary.is-hover { background: var(--button-primary-bg-hover); }
+
+/* Secondary */
+.jk-btn--secondary { background: var(--button-secondary-bg-default); border-color: var(--button-secondary-border-default); }
+.jk-btn--secondary:hover, .jk-btn--secondary.is-hover { background: var(--bg-surface-subtle); }
+
+/* Disabled (primary / secondary 공통) */
+.jk-btn:disabled, .jk-btn.is-disabled, .jk-btn[aria-disabled="true"] {
+  background: var(--button-primary-bg-disabled); border-color: transparent;
+  color: var(--button-text-disabled); cursor: not-allowed;
+}
+
+/* Icon (20px, 텍스트와 Gap 4px) */
+.jk-btn__icon { flex: none; display: block; width: 20px; height: 20px; }
+
+/* Text + icon (24px 아이콘, Gap 8px) */
+.jk-icon-text {
+  display: inline-flex; align-items: flex-end; gap: 8px; max-width: 100%;
+  font-family: var(--font-sans); font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+.jk-icon-text__icon { flex: none; display: block; width: 24px; height: 24px; }
+.jk-icon-text__label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

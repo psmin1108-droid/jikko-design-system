@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="foundations/color.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colors · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/foundations.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Foundations</a><span aria-hidden="true">›</span><span>Colors</span>
+      </nav>
+      <h1>Colors</h1>
+      <p class="doc-desc">컬러는 직코 브랜드의 아이덴티티를 표현하는 중요한 요소입니다. 지정된 색상과 사용 규정을 숙지하여 브랜드 아이덴티티의 일관성을 유지할 수 있도록 합니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Palette</h2>
+        <p>여섯 가지 팔레트(Yellow · Gray · Blue · Red · Sky · Green)를 50–900의 10단계로 정의합니다. 값은 Figma 변수와 같고, CSS 에서는 <code>--{이름}-{단계}</code> 변수로 씁니다.</p>
+      </section>
+
+      <section class="doc-section" id="yellow">
+        <h2>Yellow</h2>
+        <div class="fd-ramp" role="img" aria-label="Yellow 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--yellow-50)"></span><span style="background:var(--yellow-100)"></span><span style="background:var(--yellow-200)"></span><span style="background:var(--yellow-300)"></span><span style="background:var(--yellow-400)"></span><span style="background:var(--yellow-500)"></span><span style="background:var(--yellow-600)"></span><span style="background:var(--yellow-700)"></span><span style="background:var(--yellow-800)"></span><span style="background:var(--yellow-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-50)"></i>Yellow 50</span></td><td><code>--yellow-50</code></td><td class="num">#FFFCF5</td><td>Background Tint</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-100)"></i>Yellow 100</span></td><td><code>--yellow-100</code></td><td class="num">#FFF9E5</td><td>Surface</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-200)"></i>Yellow 200</span></td><td><code>--yellow-200</code></td><td class="num">#FFEFC5</td><td>Soft Background</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-300)"></i>Yellow 300</span></td><td><code>--yellow-300</code></td><td class="num">#FFECB0</td><td>Illustration</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-400)"></i>Yellow 400</span></td><td><code>--yellow-400</code></td><td class="num">#FFE36A</td><td>Brand Primary / CTA / Button /Highlight</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-500)"></i>Yellow 500</span></td><td><code>--yellow-500</code></td><td class="num">#FFC84C</td><td>Hover / Strong Highlight</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-600)"></i>Yellow 600</span></td><td><code>--yellow-600</code></td><td class="num">#FDB913</td><td>Legacy Brand / Primary Action</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-700)"></i>Yellow 700</span></td><td><code>--yellow-700</code></td><td class="num">#E79200</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-800)"></i>Yellow 800</span></td><td><code>--yellow-800</code></td><td class="num">#C57307</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--yellow-900)"></i>Yellow 900</span></td><td><code>--yellow-900</code></td><td class="num">#8C4D16</td><td>Text on Light Background</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="gray">
+        <h2>Gray</h2>
+        <div class="fd-ramp" role="img" aria-label="Gray 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--gray-50)"></span><span style="background:var(--gray-100)"></span><span style="background:var(--gray-200)"></span><span style="background:var(--gray-300)"></span><span style="background:var(--gray-400)"></span><span style="background:var(--gray-500)"></span><span style="background:var(--gray-600)"></span><span style="background:var(--gray-700)"></span><span style="background:var(--gray-800)"></span><span style="background:var(--gray-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-50)"></i>Gray 50</span></td><td><code>--gray-50</code></td><td class="num">#FCFCFB</td><td>Page Background</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-100)"></i>Gray 100</span></td><td><code>--gray-100</code></td><td class="num">#F7F7F5</td><td>Surface</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-200)"></i>Gray 200</span></td><td><code>--gray-200</code></td><td class="num">#EEEEEB</td><td>Section BG</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-300)"></i>Gray 300</span></td><td><code>--gray-300</code></td><td class="num">#E2E2DE</td><td>Divider</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-400)"></i>Gray 400</span></td><td><code>--gray-400</code></td><td class="num">#CACAC5</td><td>Disabled</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-500)"></i>Gray 500</span></td><td><code>--gray-500</code></td><td class="num">#9D9D97</td><td>Placeholder</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-600)"></i>Gray 600</span></td><td><code>--gray-600</code></td><td class="num">#777772</td><td>Secondary Text</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-700)"></i>Gray 700</span></td><td><code>--gray-700</code></td><td class="num">#5A5A56</td><td>Body</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-800)"></i>Gray 800</span></td><td><code>--gray-800</code></td><td class="num">#444440</td><td>Heading</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--gray-900)"></i>Gray 900</span></td><td><code>--gray-900</code></td><td class="num">#2D2D2D</td><td>Primary Text</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="blue">
+        <h2>Blue</h2>
+        <div class="fd-ramp" role="img" aria-label="Blue 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--blue-50)"></span><span style="background:var(--blue-100)"></span><span style="background:var(--blue-200)"></span><span style="background:var(--blue-300)"></span><span style="background:var(--blue-400)"></span><span style="background:var(--blue-500)"></span><span style="background:var(--blue-600)"></span><span style="background:var(--blue-700)"></span><span style="background:var(--blue-800)"></span><span style="background:var(--blue-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-50)"></i>Blue 50</span></td><td><code>--blue-50</code></td><td class="num">#EBEFFB</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-100)"></i>Blue 100</span></td><td><code>--blue-100</code></td><td class="num">#D4DBF7</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-200)"></i>Blue 200</span></td><td><code>--blue-200</code></td><td class="num">#ADBAF0</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-300)"></i>Blue 300</span></td><td><code>--blue-300</code></td><td class="num">#8296E8</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-400)"></i>Blue 400</span></td><td><code>--blue-400</code></td><td class="num">#5A75E1</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-500)"></i>Blue 500</span></td><td><code>--blue-500</code></td><td class="num">#3B5BDB</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-600)"></i>Blue 600</span></td><td><code>--blue-600</code></td><td class="num">#3551BF</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-700)"></i>Blue 700</span></td><td><code>--blue-700</code></td><td class="num">#2C4297</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-800)"></i>Blue 800</span></td><td><code>--blue-800</code></td><td class="num">#253573</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--blue-900)"></i>Blue 900</span></td><td><code>--blue-900</code></td><td class="num">#1E2953</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="red">
+        <h2>Red</h2>
+        <div class="fd-ramp" role="img" aria-label="Red 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--red-50)"></span><span style="background:var(--red-100)"></span><span style="background:var(--red-200)"></span><span style="background:var(--red-300)"></span><span style="background:var(--red-400)"></span><span style="background:var(--red-500)"></span><span style="background:var(--red-600)"></span><span style="background:var(--red-700)"></span><span style="background:var(--red-800)"></span><span style="background:var(--red-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-50)"></i>Red 50</span></td><td><code>--red-50</code></td><td class="num">#FEF0E9</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-100)"></i>Red 100</span></td><td><code>--red-100</code></td><td class="num">#FCDECE</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-200)"></i>Red 200</span></td><td><code>--red-200</code></td><td class="num">#FAC0A2</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-300)"></i>Red 300</span></td><td><code>--red-300</code></td><td class="num">#F79E72</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-400)"></i>Red 400</span></td><td><code>--red-400</code></td><td class="num">#F48045</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-500)"></i>Red 500</span></td><td><code>--red-500</code></td><td class="num">#F26822</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-600)"></i>Red 600</span></td><td><code>--red-600</code></td><td class="num">#D25C20</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-700)"></i>Red 700</span></td><td><code>--red-700</code></td><td class="num">#A54A1D</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-800)"></i>Red 800</span></td><td><code>--red-800</code></td><td class="num">#7C3B1A</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--red-900)"></i>Red 900</span></td><td><code>--red-900</code></td><td class="num">#582D18</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="sky">
+        <h2>Sky</h2>
+        <div class="fd-ramp" role="img" aria-label="Sky 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--sky-50)"></span><span style="background:var(--sky-100)"></span><span style="background:var(--sky-200)"></span><span style="background:var(--sky-300)"></span><span style="background:var(--sky-400)"></span><span style="background:var(--sky-500)"></span><span style="background:var(--sky-600)"></span><span style="background:var(--sky-700)"></span><span style="background:var(--sky-800)"></span><span style="background:var(--sky-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-50)"></i>Sky 50</span></td><td><code>--sky-50</code></td><td class="num">#E9F9FE</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-100)"></i>Sky 100</span></td><td><code>--sky-100</code></td><td class="num">#CEF2FD</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-200)"></i>Sky 200</span></td><td><code>--sky-200</code></td><td class="num">#A1E6FA</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-300)"></i>Sky 300</span></td><td><code>--sky-300</code></td><td class="num">#70D9F8</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-400)"></i>Sky 400</span></td><td><code>--sky-400</code></td><td class="num">#44CDF6</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-500)"></i>Sky 500</span></td><td><code>--sky-500</code></td><td class="num">#20C4F4</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-600)"></i>Sky 600</span></td><td><code>--sky-600</code></td><td class="num">#1EABD5</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-700)"></i>Sky 700</span></td><td><code>--sky-700</code></td><td class="num">#1B87A8</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-800)"></i>Sky 800</span></td><td><code>--sky-800</code></td><td class="num">#18677F</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--sky-900)"></i>Sky 900</span></td><td><code>--sky-900</code></td><td class="num">#154A5B</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="green">
+        <h2>Green</h2>
+        <div class="fd-ramp" role="img" aria-label="Green 50부터 900까지의 색상 단계">
+          <div class="fd-ramp-chips"><span style="background:var(--green-50)"></span><span style="background:var(--green-100)"></span><span style="background:var(--green-200)"></span><span style="background:var(--green-300)"></span><span style="background:var(--green-400)"></span><span style="background:var(--green-500)"></span><span style="background:var(--green-600)"></span><span style="background:var(--green-700)"></span><span style="background:var(--green-800)"></span><span style="background:var(--green-900)"></span></div>
+          <div class="fd-ramp-labels" aria-hidden="true"><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-50)"></i>Green 50</span></td><td><code>--green-50</code></td><td class="num">#EBF8EE</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-100)"></i>Green 100</span></td><td><code>--green-100</code></td><td class="num">#D3EFD9</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-200)"></i>Green 200</span></td><td><code>--green-200</code></td><td class="num">#ABE0B6</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-300)"></i>Green 300</span></td><td><code>--green-300</code></td><td class="num">#7FD08F</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-400)"></i>Green 400</span></td><td><code>--green-400</code></td><td class="num">#57C16C</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-500)"></i>Green 500</span></td><td><code>--green-500</code></td><td class="num">#37B550</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-600)"></i>Green 600</span></td><td><code>--green-600</code></td><td class="num">#329E47</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-700)"></i>Green 700</span></td><td><code>--green-700</code></td><td class="num">#2A7D3B</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-800)"></i>Green 800</span></td><td><code>--green-800</code></td><td class="num">#236030</td><td>-</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip" style="background:var(--green-900)"></i>Green 900</span></td><td><code>--green-900</code></td><td class="num">#1C4527</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" id="color-token">
+        <h2>Color-Token</h2>
+        <p>팔레트 값을 역할에 따라 묶은 시맨틱 토큰입니다. 컴포넌트에서는 팔레트 값을 직접 쓰지 않고 이 토큰을 씁니다.</p>
+        <div class="table-wrap">
+          <table class="spec fd-color-table">
+            <thead><tr><th>Token</th><th>CSS variable</th><th>HEX</th><th>용도</th></tr></thead>
+            <tbody>
+              <tr class="fd-group"><th colspan="4" scope="colgroup">background</th></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--bg-base)"></i>bg-base</span></td><td><code>--bg-base</code></td><td class="num">#FFFFFF</td><td>페이지 전체 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--bg-surface)"></i>bg-surface</span></td><td><code>--bg-surface</code></td><td class="num">#FCFCFB</td><td>섹션 구분, 보조 영역 등 약한 대비가 필요한 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--bg-surface-subtle)"></i>bg-surface-subtle</span></td><td><code>--bg-surface-subtle</code></td><td class="num">#F7F7F5</td><td>카드, 모달, 팝업, 입력 영역 등 콘텐츠가 놓이는 기본 표면</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--bg-disabled)"></i>bg-disabled</span></td><td><code>--bg-disabled</code></td><td class="num">#EEEEEB</td><td>입력창, 버튼 등 비활성화된 컴포넌트의 공통 배경</td></tr>
+              <tr class="fd-group"><th colspan="4" scope="colgroup">Text</th></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-primary)"></i>text-primary</span></td><td><code>--text-primary</code></td><td class="num">#2D2D2D</td><td>제목, 본문, 주요 수치 등 가장 중요한 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-secondary)"></i>text-secondary</span></td><td><code>--text-secondary</code></td><td class="num">#777772</td><td>설명문, 부제목, 보조 레이블 등 핵심 내용을 보조하는 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-tertiary)"></i>text-tertiary</span></td><td><code>--text-tertiary</code></td><td class="num">#9D9D97</td><td>중요도가 더 낮은 부가 정보</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-disabled)"></i>text-disabled</span></td><td><code>--text-disabled</code></td><td class="num">#CACAC5</td><td>비활성화되어 사용할 수 없는 요소의 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-invert)"></i>text-invert <sup>3</sup></span></td><td><code>--text-invert</code></td><td class="num">#FFFFFF</td><td>비활성화되어 사용할 수 없는 요소의 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-accent)"></i>text-accent <sup>1</sup></span></td><td><code>--text-accent</code></td><td class="num">#F77D01</td><td>위계는 낮지만 시각적으로 눈에 띄어야 하는 정보</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-error)"></i>text-error</span></td><td><code>--text-error</code></td><td class="num">#F26822</td><td>작성한 내용에서 에러가 있는 상태</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--text-positive)"></i>text-positive</span></td><td><code>--text-positive</code></td><td class="num">#37B550</td><td>작성한 내용에 에러없이 성공적으로 작성한 상태</td></tr>
+              <tr class="fd-group"><th colspan="4" scope="colgroup">Border</th></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--border-default)"></i>border-default</span></td><td><code>--border-default</code></td><td class="num">#E2E2DE</td><td>카드, 입력창, 버튼 등 컴포넌트의 기본 테두리</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--border-active)"></i>border-active</span></td><td><code>--border-active</code></td><td class="num">#FFE36A</td><td>선택, 활성화, 포커스 상태를 강조하는 테두리</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--border-error)"></i>border-error</span></td><td><code>--border-error</code></td><td class="num">#F26822</td><td>작성한 내용에서 에러가 있는 상태</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--border-positive)"></i>border-positive <sup>2</sup></span></td><td><code>--border-positive</code></td><td class="num">#37B550</td><td>작성한 내용에서 에러가 없는 상태</td></tr>
+              <tr class="fd-group"><th colspan="4" scope="colgroup">BTN</th></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-primary-bg-default)"></i>button-primary-bg-default</span></td><td><code>--button-primary-bg-default</code></td><td class="num">#FFE36A</td><td>Primary 버튼의 기본 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-primary-bg-hover)"></i>button-primary-bg-hover</span></td><td><code>--button-primary-bg-hover</code></td><td class="num">#FDB913</td><td>Primary 버튼에 마우스를 올렸을 때의 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-primary-bg-disabled)"></i>button-primary-bg-disabled</span></td><td><code>--button-primary-bg-disabled</code></td><td class="num">#EEEEEB</td><td>비활성화된 Primary 버튼의 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-secondary-bg-default)"></i>button-secondary-bg-default</span></td><td><code>--button-secondary-bg-default</code></td><td class="num">#FFFFFF</td><td>Secondary 버튼의 기본 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-secondary-bg-hover)"></i>button-secondary-bg-hover <sup>1</sup></span></td><td><code>--button-secondary-bg-hover</code></td><td class="num">#F7F7F5</td><td>Secondary 버튼에 마우스를 올렸을 때의 배경</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-secondary-border-default)"></i>button-secondary-border-default</span></td><td><code>--button-secondary-border-default</code></td><td class="num">#E2E2DE</td><td>Secondary 버튼의 기본 테두리</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-text-default)"></i>button-text-default</span></td><td><code>--button-text-default</code></td><td class="num">#2D2D2D</td><td>활성화된 버튼의 기본 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-text-tertiary)"></i>button-text-tertiary</span></td><td><code>--button-text-tertiary</code></td><td class="num">#9D9D97</td><td>Tertiary 또는 낮은 위계 버튼의 텍스트</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--button-text-disabled)"></i>button-text-disabled</span></td><td><code>--button-text-disabled</code></td><td class="num">#CACAC5</td><td>비활성화된 버튼의 텍스트</td></tr>
+              <tr class="fd-group"><th colspan="4" scope="colgroup">Primary</th></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--primary-brand)"></i>primary-brand</span></td><td><code>--primary-brand</code></td><td class="num">#FFE36A</td><td>브랜드 대표 기본 색상, 주요 그래픽·강조 배경·브랜드 영역에 사용</td></tr>
+              <tr><td><span class="fd-token"><i class="fd-chip fd-chip--line" style="background:var(--primary-action)"></i>primary-action</span></td><td><code>--primary-action</code></td><td class="num">#FDB913</td><td>Hover, 선택, 활성화 등 사용자의 행동과 상호작용을 강조하는 색상</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fd-note"><sup>1</sup> Figma 표에는 있지만 Figma 변수로는 등록되어 있지 않은 토큰입니다. 표에 적힌 값을 그대로 옮겼습니다.<br>
+        <sup>2</sup> Figma 표에는 #FFE36A 로 적혀 있지만 Figma 변수 <code>border/positive</code> 의 실제 값은 #37B550 입니다. 변수 값을 따랐습니다.<br>
+        <sup>3</sup> 용도 문구는 Figma 표에 적힌 그대로이며, text-disabled 와 같은 문장이 들어가 있습니다.</p>
+        <div class="callout"><strong>Figma 표기와 변수 값이 다른 곳</strong> — Yellow 200 은 표에 FFF3C8, Yellow 500 은 #FFD33A 로 적혀 있지만, Figma 변수와 상단 견본 띠의 실제 색은 각각 #FFEFC5, #FFC84C 입니다. 이 문서와 <code>tokens.css</code> 는 변수 값을 기준으로 합니다.</div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

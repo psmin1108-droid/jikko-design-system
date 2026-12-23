@@ -1,0 +1,205 @@
+/* JIKKO Design System — 플랫폼 내 배너 템플릿 (카드 썸네일 배너)
+   출처: Figma "[직코] 웹사이트 리뉴얼" > Component / Banner (node 4885:2002)
+   규격: 267 × 240 (스토어 카드 썸네일) / 364 × 190 (강의 카드 커버) — 실제 사이즈(1x) 기준
+   유형: A 캐릭터형 / B 그래픽형 / C 텍스트 강조형 / D 중앙 정렬형
+
+   구조
+   .jt-banner.jt-banner--{a|b|c|d}.jt-banner--{square|wide}
+     .jt-banner__image     결과물 이미지 자리 (img 를 넣는다)
+     .jt-banner__badge     도구 배지
+     .jt-banner__desc      한 줄 설명 (364 × 190 만)
+     .jt-banner__title     강의명
+     .jt-banner__kit       사용 교구 (A: 텍스트, B·D: 필 → .jt-banner__kit--pill)
+     .jt-banner__sub       보조 텍스트 (C 364 × 190)
+     .jt-banner__guide     분홍 점선 가이드 (.jt-banner--guides 일 때만 보임)
+
+   강의별 배경색은 --jt-banner-bg 로 바꾼다. */
+
+/* 강의명 서체. 기기에 설치돼 있으면 그것을, 없으면 웹폰트를 쓴다. */
+@font-face {
+  font-family: "TAEBAEK";
+  src: local("TAEBAEK font TTF"), local("TAEBAEK font"),
+       url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2310@1.0/TAEBAEKfont.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.jt-banner {
+  /* 토큰에 없는 값 (Figma 배너 프레임에서만 쓰는 색) */
+  --jt-banner-light: #f4f3f0;   /* 밝은 배경 */
+  --jt-banner-sample: #b9b9b9;  /* Type A 회색 예시 — 강의별 컬러로 교체 */
+  --jt-banner-guide: #ff3380;   /* 가이드 점선 */
+  --jt-banner-bg: var(--jt-banner-light);
+  --jt-banner-pad: var(--space-16); /* 안전 여백 */
+
+  position: relative;
+  flex: none;
+  display: flex;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: var(--jt-banner-pad);
+  background: var(--jt-banner-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  text-align: left;
+  word-break: break-word;
+}
+.jt-banner *, .jt-banner *::before, .jt-banner *::after { box-sizing: border-box; }
+.jt-banner p { margin: 0; max-width: none; color: inherit; }
+
+/* ---------- 규격 ---------- */
+.jt-banner--square { width: 267px; height: 240px; }
+.jt-banner--wide   { width: 364px; height: 190px; }
+
+/* ---------- 공통 요소 ---------- */
+.jt-banner__title {
+  position: relative; z-index: 1;
+  font-family: "TAEBAEK", var(--font-sans);
+  font-weight: 400;
+  font-size: 22px; line-height: 1.35; letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.jt-banner__desc {
+  position: relative; z-index: 1;
+  font-size: var(--fs-caption-1); line-height: 18px;
+}
+.jt-banner__badge {
+  position: relative; z-index: 1;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: var(--space-4) 6px;
+  border-radius: 5px;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: var(--fs-caption-2); line-height: 13px;
+  white-space: nowrap;
+}
+.jt-banner__kit {
+  position: relative; z-index: 1;
+  font-size: var(--fs-caption-2); line-height: 13px;
+  white-space: nowrap;
+}
+.jt-banner__kit--pill {
+  display: inline-flex;
+  padding: var(--space-4) 10px;
+  border: 1px solid var(--text-primary);
+  border-radius: var(--radius-full);
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+.jt-banner__sub {
+  position: relative; z-index: 1;
+  font-size: var(--fs-caption-2); line-height: 13px;
+  color: rgba(45, 45, 45, .85);
+  white-space: nowrap;
+}
+.jt-banner__group { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; }
+
+/* 결과물 이미지 자리: 유형·규격별 위치는 아래에서 정한다 */
+.jt-banner__image { position: absolute; z-index: 0; }
+.jt-banner__image img { display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; }
+
+/* ---------- Type A · 캐릭터형 ---------- */
+.jt-banner--a { --jt-banner-bg: var(--jt-banner-sample); color: var(--text-invert); }
+.jt-banner--a .jt-banner__group { gap: var(--space-4); }
+.jt-banner--a .jt-banner__kit { color: rgba(255, 255, 255, .85); }
+.jt-banner--a .jt-banner__badge { position: absolute; top: var(--jt-banner-pad); right: var(--jt-banner-pad); }
+/* 원형 배경: 이미지 뒤에 배치 */
+.jt-banner--a::before { content: ""; position: absolute; z-index: 0; border-radius: 50%; }
+
+.jt-banner--a.jt-banner--square { flex-direction: column; justify-content: flex-end; align-items: flex-start; }
+.jt-banner--a.jt-banner--square::before { left: 53px; top: 24px; width: 161px; height: 161px; background: rgba(255, 255, 255, .22); }
+.jt-banner--a.jt-banner--square .jt-banner__image { left: 38px; top: 41px; width: 191px; height: 132px; }
+
+/* 364 × 190: 좌 200px 단색 / 우 164px 흰색 */
+.jt-banner--a.jt-banner--wide { padding: 0; background: var(--bg-base); }
+.jt-banner--a.jt-banner--wide .jt-banner__text {
+  display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;
+  flex: none; width: 200px; height: 100%; padding: var(--jt-banner-pad); overflow: hidden;
+  background: var(--jt-banner-bg);
+}
+.jt-banner--a.jt-banner--wide .jt-banner__desc { width: 168px; }
+.jt-banner--a.jt-banner--wide .jt-banner__title { font-size: 24px; }
+.jt-banner--a.jt-banner--wide::before { left: 230px; top: 52px; width: 104px; height: 104px; background: var(--jt-banner-bg); }
+.jt-banner--a.jt-banner--wide .jt-banner__badge { background: var(--bg-surface-subtle); }
+.jt-banner--a.jt-banner--wide .jt-banner__image { left: 216px; top: 36px; width: 132px; height: 138px; }
+
+/* ---------- Type B · 그래픽형 ---------- */
+.jt-banner--b.jt-banner--square { flex-direction: column; justify-content: space-between; align-items: flex-start; }
+.jt-banner--b.jt-banner--square .jt-banner__group { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
+.jt-banner--b.jt-banner--square .jt-banner__image { left: 16px; top: 45px; width: 235px; height: 137px; }
+
+.jt-banner--b.jt-banner--wide .jt-banner__text {
+  display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;
+  flex: none; width: 216px; height: 100%; overflow: hidden;
+}
+.jt-banner--b.jt-banner--wide .jt-banner__group { gap: 6px; }
+.jt-banner--b.jt-banner--wide .jt-banner__desc { width: 216px; }
+.jt-banner--b.jt-banner--wide .jt-banner__title { font-size: 26px; }
+.jt-banner--b.jt-banner--wide .jt-banner__image { left: 244px; top: 16px; width: 104px; height: 158px; }
+
+/* ---------- Type C · 텍스트 강조형 ---------- */
+.jt-banner--c { flex-direction: column; align-items: flex-start; }
+.jt-banner--c .jt-banner__badge { position: absolute; top: var(--jt-banner-pad); right: var(--jt-banner-pad); background: var(--bg-surface-subtle); }
+.jt-banner--c .jt-banner__group { gap: var(--space-4); }
+.jt-banner--c.jt-banner--square .jt-banner__title { font-size: 28px; }
+.jt-banner--c.jt-banner--square .jt-banner__image { left: 16px; top: 62px; width: 235px; height: 178px; }
+.jt-banner--c.jt-banner--wide .jt-banner__title { font-size: 37.5px; }
+
+/* ---------- Type D · 중앙 정렬형 ---------- */
+.jt-banner--d { flex-direction: column; align-items: center; text-align: center; }
+.jt-banner--d .jt-banner__group { align-items: center; }
+.jt-banner--d.jt-banner--square { gap: var(--space-8); }
+.jt-banner--d.jt-banner--square .jt-banner__image { left: 33px; top: 83px; width: 201px; height: 157px; }
+.jt-banner--d.jt-banner--wide { justify-content: center; gap: var(--space-12); }
+.jt-banner--d.jt-banner--wide .jt-banner__group { gap: 6px; }
+.jt-banner--d.jt-banner--wide .jt-banner__desc { width: 216px; }
+.jt-banner--d.jt-banner--wide .jt-banner__title { font-size: 26px; }
+
+/* ---------- 가이드 (분홍 점선) ----------
+   내보낼 때는 숨긴다. .jt-banner--guides 를 붙였을 때만 보인다. */
+.jt-banner__guide { display: none; }
+.jt-banner--guides .jt-banner__guide { display: block; }
+
+/* 안전 여백 16px */
+.jt-banner__guide--safe {
+  position: absolute; z-index: 2; inset: var(--space-16);
+  border: 1px dashed var(--jt-banner-guide);
+  pointer-events: none;
+}
+/* 결과물 이미지 위치 */
+.jt-banner--guides .jt-banner__image {
+  border: 1px dashed var(--jt-banner-guide);
+  border-radius: var(--radius-16);
+  background: rgba(255, 51, 128, .08);
+}
+.jt-banner--guides.jt-banner--a .jt-banner__image { border-radius: 0; }
+.jt-banner--guides.jt-banner--a.jt-banner--square .jt-banner__image { background: rgba(255, 255, 255, .5); }
+.jt-banner--guides .jt-banner__image:empty::after {
+  content: "결과물 이미지\A(키트 · 캐릭터)";
+  white-space: pre;
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--jt-banner-guide);
+  font-size: var(--fs-caption-2); line-height: 13px; text-align: center;
+}
+/* 도구 배지 위치 */
+.jt-banner--guides .jt-banner__badge { outline: 1px dashed var(--jt-banner-guide); outline-offset: -1px; }
+
+/* ---------- 문서 페이지 전용 ---------- */
+.jt-banner-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12); margin: 0 0 var(--space-16); }
+.jt-banner-toggle {
+  display: inline-flex; align-items: center; gap: var(--space-8);
+  height: 36px; padding: 0 var(--space-16);
+  border: 1px solid var(--button-secondary-border-default); border-radius: var(--radius-8);
+  background: var(--button-secondary-bg-default); color: var(--button-text-default);
+  font: inherit; font-size: var(--fs-body-2); font-weight: 600; cursor: pointer;
+}
+.jt-banner-toggle:hover { background: var(--bg-surface-subtle); }
+.jt-banner-toggle::before {
+  content: ""; width: 10px; height: 10px; border-radius: 50%;
+  border: 1px dashed #ff3380; background: transparent;
+}
+.jt-banner-toggle[aria-pressed="true"]::before { background: #ff3380; border-style: solid; }
+.jt-banner-shot { max-width: 201px; }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/bubble.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bubble · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/bubble.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Bubble</span>
+      </nav>
+      <h1>Bubble</h1>
+      <p class="doc-desc">Bubble은 꼬리가 달린 말풍선(툴팁)입니다. 폭은 hug이며 보드에 "hug" 주석과 지시선이 함께 표기되어 있습니다. border와 shadow는 없습니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Component</h2>
+        <div class="stage stage--left stage--top stage--column">
+          <div class="stage-item" style="align-items:flex-start">
+            <span class="jk-bubble">
+              <img class="jk-bubble__tail" src="../assets/img/components/bubble-tail.svg" alt="" width="6" height="8">
+              <span class="jk-bubble__body">조정 가능</span>
+            </span>
+            <span class="stage-label">기본 · 68 × 26 (본체 64)</span>
+          </div>
+          <div class="stage-item" style="align-items:flex-start">
+            <span class="jk-bubble">
+              <img class="jk-bubble__tail" src="../assets/img/components/bubble-tail.svg" alt="" width="6" height="8">
+              <span class="jk-bubble__body">상담을 통해 커리큘럼을 조정할 수 있어요!</span>
+            </span>
+            <span class="stage-label">변형 인스턴스 · 213 × 26 (본체 209)</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Part</th><th>Size</th><th>Background</th><th>Text</th></tr></thead>
+            <tbody>
+              <tr><td>꼬리 (Polygon 1)</td><td>6 × 8 · 내부 삼각형 8×6 rotate 90° + Y flip</td><td>Sky/100 #CEF2FD</td><td>-</td></tr>
+              <tr><td>본체</td><td>64 × 26 · padding 좌우 10 / 상하 4 · radius 4</td><td>Sky/100 #CEF2FD</td><td>Sky/700 #1B87A8</td></tr>
+              <tr><td>변형 인스턴스</td><td>213 × 26 (본체 209) · 동일 구조</td><td>Sky/100 (변수 바인딩)</td><td>Sky/700 (변수 바인딩)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">전체 68 × 26 · 폭 hug · row align-items center · 꼬리 margin-right -2px (본체와 2px 겹침) · border / shadow 없음 · 12px SemiBold / line-height 1.5 (=18px) / tracking -0.24px · nowrap · 텍스트 verbatim "조정 가능".</p>
+        <div class="callout">Figma에 hover / focus / disabled 등 상태가 정의되어 있지 않습니다(컴포넌트가 아닌 일반 프레임). ⚠ 12px은 §2.2 타입 스케일(11·13·14·16·20·22·24·28·40)에 없는 오프스케일 값입니다. 기본 인스턴스는 raw hex, 커리큘럼 패널 내부 변형만 Sky 변수에 바인딩되어 있어 바인딩이 일관되지 않습니다. 변형 인스턴스의 opacity 30%는 문서용 딤 처리이며 제품 상태가 아닙니다.</div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+<pre class="code"><code>&lt;span class="jk-bubble"&gt;
+  &lt;img class="jk-bubble__tail" src="assets/img/components/bubble-tail.svg" alt="" width="6" height="8"&gt;
+  &lt;span class="jk-bubble__body"&gt;조정 가능&lt;/span&gt;
+&lt;/span&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="templates/banner.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banner · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/templates/banner.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Templates</a><span aria-hidden="true">›</span><span>Banner</span>
+      </nav>
+      <h1>Banner</h1>
+      <p class="doc-desc">카드 썸네일에 들어가는 배너 템플릿입니다. 사이즈 2종(267×240, 364×190)과 레이아웃 4종(A 캐릭터형, B 그래픽형, C 텍스트 강조형, D 중앙 정렬형)으로 구성됩니다. 분홍 점선 박스는 사진·로고·아이콘의 위치 가이드이며 실제 이미지로 교체합니다. 배너 안 텍스트는 Pretendard, 최소 11px입니다.</p>
+    </header>
+
+    <div class="doc-body">
+
+      <section class="doc-section">
+        <h2>제작 방식</h2>
+        <div class="callout">
+          <strong>그래픽 제작 시, 2배수로 작업해 적용합니다.</strong><br>
+          <strong>작업 시 GUIDE 레이어는 눈을 가리고 제작합니다.</strong>
+        </div>
+        <figure class="shot jt-banner-shot">
+          <img src="../assets/img/templates/banner/guides-layer-hidden.png" width="201" height="181" alt="Figma 레이어 패널에서 작업 사이즈 2x 프레임 안의 Guides 레이어가 눈 아이콘으로 숨겨진 모습">
+          <figcaption>Guides 레이어를 숨긴 상태</figcaption>
+        </figure>
+        <p>아래 미리보기는 모두 실제 사이즈(1x)의 HTML/CSS입니다. 가이드 표시를 끄면 내보낼 때의 모습을 볼 수 있습니다.</p>
+        <div class="jt-banner-toolbar">
+          <button type="button" class="jt-banner-toggle" id="guide-toggle" aria-pressed="true">가이드 표시</button>
+          <span class="muted" style="font-size:13px">분홍 점선 = 이미지 · 배지 위치 가이드 / 안전 여백</span>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Information</h2>
+        <p>배너에 들어가는 정보와 필수 여부입니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Item</th><th>Rule</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td>강의명</td><td>필수 · 가장 크게 · 한 줄</td><td>직코베이직, 직코RC카, 직코스마트팜, 직코IoT앱</td></tr>
+              <tr><td>한 줄 설명</td><td>필수 · 무엇을 만들거나 배우는지 · 2~3줄</td><td>나만의 자율주행 RC카 만들기</td></tr>
+              <tr><td>결과물 이미지</td><td>필수 · 키트 실물 사진, 캐릭터 · 일러스트</td><td>RC카, 체온계, 드론, 앱 화면</td></tr>
+              <tr><td>도구 배지</td><td>필수 · 사용 플랫폼 · 도구 로고</td><td>직코LAB, 메이크앱, MIT 앱인벤터, Python, Arduino</td></tr>
+              <tr><td>사용 교구</td><td>선택 · 수업에 쓰는 교구명</td><td>직코 베이직 키트</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>유형 · 규격</h2>
+        <h3>Size</h3>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Size</th><th>실제 사이즈 (1x)</th><th>작업 사이즈 (2x)</th><th>Usage</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td class="num">267 × 240 · 여백 16px</td><td class="num">534 × 480 · 여백 32px</td><td>스토어 카드 썸네일 · 가로 Fill</td></tr>
+              <tr><td>2</td><td class="num">364 × 190 · 여백 16px</td><td class="num">728 × 380 · 여백 32px</td><td>강의 카드 커버 · 가로 Fill</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>두 썸네일 영역은 가로가 Fill이라 카드 폭이 달라지면 가로가 함께 변합니다. 폭이 달라지는 화면에서는 텍스트와 이미지 간격을 다시 확인해야 합니다.</p>
+        <p class="muted">Figma 원본의 섹션 제목은 “Banner _ PC”이며, 모바일 전용 규격은 따로 정의돼 있지 않습니다.</p>
+
+        <h3>Type</h3>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Type</th><th>배경</th><th>267 × 240</th><th>364 × 190</th></tr></thead>
+            <tbody>
+              <tr><td>A · 캐릭터형</td><td>강의별 단색 (템플릿은 회색 예시)</td><td>강의명 · 사용 교구 · 도구 배지 · 결과물 이미지 + 원형 배경</td><td>좌 200px 단색 / 우 164px 흰색 · 한 줄 설명 추가</td></tr>
+              <tr><td>B · 그래픽형</td><td>#F4F3F0 밝은 단색</td><td>도구 배지 · 결과물 이미지 · 강의명 · 사용 교구 필</td><td>좌 텍스트 / 우 결과물 이미지 · 한 줄 설명 추가</td></tr>
+              <tr><td>C · 텍스트 강조형</td><td>강의별 컬러 · 모티프 그래픽 포함</td><td>강의명 한 줄 + 제품 이미지</td><td>결과물 이미지 없이 강의명을 2~3줄로 크게</td></tr>
+              <tr><td>D · 중앙 정렬형</td><td>#F4F3F0 밝은 단색</td><td>도구 배지 · 강의명 · 결과물 이미지 (하단 중앙)</td><td>텍스트만 · 가운데 정렬</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ================= Type A ================= -->
+      <section class="doc-section">
+        <h2>Type A · 캐릭터형</h2>
+        <div class="stage stage--left stage--top">
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--a jt-banner--square jt-banner--guides">
+              <div class="jt-banner__image"></div>
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명</div>
+                <div class="jt-banner__kit">사용 교구 · 교구명</div>
+              </div>
+              <span class="jt-banner__badge">text</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">267 × 240</span>
+          </div>
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--a jt-banner--wide jt-banner--guides">
+              <div class="jt-banner__text">
+                <div class="jt-banner__desc">무엇을 만들고 배우는지<br>2~3줄로 입력하세요</div>
+                <div class="jt-banner__group">
+                  <div class="jt-banner__title">강의명</div>
+                  <div class="jt-banner__kit">사용 교구 · 교구명</div>
+                </div>
+              </div>
+              <div class="jt-banner__image"></div>
+              <span class="jt-banner__badge">text</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">364 × 190</span>
+          </div>
+        </div>
+        <div class="stage-caption">분홍 점선 = 이미지 · 배지 위치 가이드 / 안전 여백(작업 사이즈 기준 32px) · 작업 사이즈에서 제작해 그대로 내보냅니다</div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Element</th><th>267 × 240</th><th>364 × 190</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td>배경</td><td>단색 전체</td><td>좌 200px 단색 / 우 164px 흰색</td><td>강의별 컬러 적용 · 템플릿은 회색 예시</td></tr>
+              <tr><td>한 줄 설명</td><td>없음 · 카드 텍스트로 제공</td><td>13px Medium / 행간 18 · 좌상단</td><td>364 × 190만 · 2~3줄</td></tr>
+              <tr><td>강의명</td><td>22px TAEBAEK · 좌하단</td><td>24px TAEBAEK / 행간 30 · 좌하단</td><td>한 줄 · 가장 크게</td></tr>
+              <tr><td>사용 교구</td><td>11px Medium · 흰색 85%</td><td>11px Medium · 흰색 85%</td><td>선택 · 강의명 아래 4px</td></tr>
+              <tr><td>결과물 이미지</td><td>191 × 132 · 중앙</td><td>132 × 138 · 우측</td><td>누끼 PNG · 위치 가이드만 · 정사각형은 이미지 위주</td></tr>
+              <tr><td>원형 배경</td><td>161px · 중앙 · 흰색 22%</td><td>104px · 배경과 같은 색</td><td>이미지 뒤에 배치</td></tr>
+              <tr><td>도구 배지</td><td>11px Medium 칩 · 우상단</td><td>11px Medium 칩 · 우상단</td><td>패딩 4 / 6 · 라운드 5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code"><code>&lt;!-- 267 × 240 · 배경색은 --jt-banner-bg 로 강의별 컬러 지정 --&gt;
+&lt;div class="jt-banner jt-banner--a jt-banner--square" style="--jt-banner-bg: #b9b9b9"&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+    &lt;div class="jt-banner__kit"&gt;사용 교구 · 교구명&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;!-- 364 × 190 --&gt;
+&lt;div class="jt-banner jt-banner--a jt-banner--wide" style="--jt-banner-bg: #b9b9b9"&gt;
+  &lt;div class="jt-banner__text"&gt;
+    &lt;div class="jt-banner__desc"&gt;무엇을 만들고 배우는지&lt;br&gt;2~3줄로 입력하세요&lt;/div&gt;
+    &lt;div class="jt-banner__group"&gt;
+      &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+      &lt;div class="jt-banner__kit"&gt;사용 교구 · 교구명&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- ================= Type B ================= -->
+      <section class="doc-section">
+        <h2>Type B · 그래픽형</h2>
+        <div class="stage stage--left stage--top stage--white">
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--b jt-banner--square jt-banner--guides">
+              <div class="jt-banner__image"></div>
+              <span class="jt-banner__badge">text</span>
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명</div>
+                <span class="jt-banner__kit jt-banner__kit--pill">사용 교구 · 교구명</span>
+              </div>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">267 × 240</span>
+          </div>
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--b jt-banner--wide jt-banner--guides">
+              <div class="jt-banner__image"></div>
+              <div class="jt-banner__text">
+                <span class="jt-banner__badge">text</span>
+                <div class="jt-banner__group">
+                  <div class="jt-banner__desc">무엇을 만들고 배우는지<br>2~3줄로 입력하세요</div>
+                  <div class="jt-banner__title">강의명</div>
+                  <span class="jt-banner__kit jt-banner__kit--pill">사용 교구 · 교구명</span>
+                </div>
+              </div>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">364 × 190</span>
+          </div>
+        </div>
+        <div class="stage-caption">분홍 점선 = 이미지 · 배지 위치 가이드 / 안전 여백(작업 사이즈 기준 32px) · 작업 사이즈에서 제작해 그대로 내보냅니다</div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Element</th><th>267 × 240</th><th>364 × 190</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td>배경</td><td>#F4F3F0</td><td>#F4F3F0</td><td>밝은 단색</td></tr>
+              <tr><td>도구 배지</td><td>11px Medium 칩 · 좌상단</td><td>11px Medium 칩 · 좌상단</td><td>패딩 4 / 6 · 라운드 5</td></tr>
+              <tr><td>한 줄 설명</td><td>없음 · 카드 텍스트로 제공</td><td>13px Medium / 행간 18</td><td>364 × 190만 · 2~3줄</td></tr>
+              <tr><td>강의명</td><td>22px TAEBAEK · 좌하단</td><td>26px TAEBAEK / 행간 32</td><td>한 줄 · 가장 크게</td></tr>
+              <tr><td>사용 교구 필</td><td>11px Medium · 우하단</td><td>11px Medium · 1px 테두리</td><td>선택 · 완전 라운드</td></tr>
+              <tr><td>결과물 이미지</td><td>235 × 137 · 중앙</td><td>104 × 158 · 우측</td><td>위치 가이드만 · 정사각형은 이미지 위주</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code"><code>&lt;!-- 267 × 240 --&gt;
+&lt;div class="jt-banner jt-banner--b jt-banner--square"&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+    &lt;span class="jt-banner__kit jt-banner__kit--pill"&gt;사용 교구 · 교구명&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- 364 × 190 --&gt;
+&lt;div class="jt-banner jt-banner--b jt-banner--wide"&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;div class="jt-banner__text"&gt;
+    &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+    &lt;div class="jt-banner__group"&gt;
+      &lt;div class="jt-banner__desc"&gt;무엇을 만들고 배우는지&lt;br&gt;2~3줄로 입력하세요&lt;/div&gt;
+      &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+      &lt;span class="jt-banner__kit jt-banner__kit--pill"&gt;사용 교구 · 교구명&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- ================= Type C ================= -->
+      <section class="doc-section">
+        <h2>Type C · 텍스트 강조형</h2>
+        <div class="stage stage--left stage--top stage--white">
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--c jt-banner--square jt-banner--guides">
+              <div class="jt-banner__image"></div>
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명</div>
+              </div>
+              <span class="jt-banner__badge">아두이노</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">267 × 240</span>
+          </div>
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--c jt-banner--wide jt-banner--guides">
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명<br>크게 두-세줄</div>
+                <div class="jt-banner__sub">세줄일 때는 보조텍스트 삭제</div>
+              </div>
+              <span class="jt-banner__badge">아두이노</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">364 × 190</span>
+          </div>
+        </div>
+        <div class="stage-caption">364 × 190은 결과물 이미지 없이 강의명을 2~3줄로 크게 · 267 × 240은 강의명 한 줄 + 제품 이미지 · 작업 사이즈에서 제작해 그대로 내보냅니다</div>
+
+        <h3>배경 예시 색</h3>
+        <p>Figma의 템플릿 프레임은 밝은 배경(#F4F3F0)으로 그려져 있고, 스펙 표에는 배경 예시로 #FFE36A가 적혀 있습니다. 아래는 표의 예시 색을 <code>--jt-banner-bg</code>로 적용한 모습입니다. 모티프 그래픽은 원본에 자산이 없어 넣지 않았습니다.</p>
+        <div class="stage stage--left stage--top stage--white">
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--c jt-banner--square jt-banner--guides" style="--jt-banner-bg: var(--primary-brand)">
+              <div class="jt-banner__image"></div>
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명</div>
+              </div>
+              <span class="jt-banner__badge">아두이노</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">267 × 240 · #FFE36A (예시)</span>
+          </div>
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--c jt-banner--wide jt-banner--guides" style="--jt-banner-bg: var(--primary-brand)">
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명<br>크게 두-세줄</div>
+                <div class="jt-banner__sub">세줄일 때는 보조텍스트 삭제</div>
+              </div>
+              <span class="jt-banner__badge">아두이노</span>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">364 × 190 · #FFE36A (예시)</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Element</th><th>267 × 240</th><th>364 × 190</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td>배경</td><td>#FFE36A (예시)</td><td>#FFE36A (예시)</td><td>강의별 컬러 · 모티프 그래픽 포함</td></tr>
+              <tr><td>도구 배지</td><td>11px Medium · 우상단</td><td>11px Medium · 우상단</td><td>패딩 4 / 6 · 라운드 5 · 글자 수에 따라 폭 변동</td></tr>
+              <tr><td>강의명</td><td>28px TAEBAEK · 한 줄 · 좌상단</td><td>37.5px TAEBAEK / 행간 135%</td><td>364 × 190은 2~3줄 · 작업 사이즈 75px</td></tr>
+              <tr><td>보조 텍스트</td><td>없음</td><td>11px Medium · 강의명 아래</td><td>강의명이 3줄이면 삭제</td></tr>
+              <tr><td>모티프 그래픽</td><td>없음 · 제품 이미지 235 × 178 하단</td><td>좌측 · 원형 우측</td><td>원본 비례 유지 · 강의명 뒤 배경</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code"><code>&lt;!-- 267 × 240 --&gt;
+&lt;div class="jt-banner jt-banner--c jt-banner--square" style="--jt-banner-bg: #ffe36a"&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;아두이노&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;!-- 364 × 190 · 강의명이 3줄이면 jt-banner__sub 를 뺀다 --&gt;
+&lt;div class="jt-banner jt-banner--c jt-banner--wide" style="--jt-banner-bg: #ffe36a"&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;br&gt;크게 두-세줄&lt;/div&gt;
+    &lt;div class="jt-banner__sub"&gt;세줄일 때는 보조텍스트 삭제&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;아두이노&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- ================= Type D ================= -->
+      <section class="doc-section">
+        <h2>Type D · 중앙 정렬형</h2>
+        <div class="stage stage--left stage--top stage--white">
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--d jt-banner--square jt-banner--guides">
+              <div class="jt-banner__image"></div>
+              <span class="jt-banner__badge">text</span>
+              <div class="jt-banner__group">
+                <div class="jt-banner__title">강의명</div>
+              </div>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">267 × 240</span>
+          </div>
+          <div class="stage-item">
+            <div class="jt-banner jt-banner--d jt-banner--wide jt-banner--guides">
+              <span class="jt-banner__badge">text</span>
+              <div class="jt-banner__group">
+                <div class="jt-banner__desc">무엇을 배우는지 1줄로 입력하세요</div>
+                <div class="jt-banner__title">강의명</div>
+                <span class="jt-banner__kit jt-banner__kit--pill">사용 교구 · 교구명</span>
+              </div>
+              <span class="jt-banner__guide jt-banner__guide--safe" aria-hidden="true"></span>
+            </div>
+            <span class="stage-label">364 × 190</span>
+          </div>
+        </div>
+        <div class="stage-caption">분홍 점선 = 이미지 · 배지 위치 가이드 / 안전 여백(작업 사이즈 기준 32px) · 작업 사이즈에서 제작해 그대로 내보냅니다</div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Element</th><th>267 × 240</th><th>364 × 190</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td>배경</td><td>#F4F3F0</td><td>#F4F3F0</td><td>밝은 단색</td></tr>
+              <tr><td>도구 배지</td><td>11px Medium · 상단 중앙</td><td>11px Medium · 상단 중앙</td><td>패딩 4 / 6 · 라운드 5 · 글자 수에 따라 폭 변동</td></tr>
+              <tr><td>한 줄 설명</td><td>없음 · 카드 텍스트로 제공</td><td>13px Medium / 행간 18</td><td>364 × 190만 · 가운데 정렬</td></tr>
+              <tr><td>강의명</td><td>22px TAEBAEK</td><td>26px TAEBAEK</td><td>한 줄 · 가장 크게 · 가운데 정렬</td></tr>
+              <tr><td>사용 교구 필</td><td>없음</td><td>11px Medium · 1px 테두리</td><td>선택 · 완전 라운드 · 가운데 정렬</td></tr>
+              <tr><td>결과물 이미지</td><td>201 × 157 · 하단 중앙</td><td>없음 (텍스트만)</td><td>위치 가이드만 · 정사각형은 이미지 위주 · 하단으로 넘쳐 잘림</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code"><code>&lt;!-- 267 × 240 --&gt;
+&lt;div class="jt-banner jt-banner--d jt-banner--square"&gt;
+  &lt;div class="jt-banner__image"&gt;&lt;img src="…" alt=""&gt;&lt;/div&gt;
+  &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- 364 × 190 --&gt;
+&lt;div class="jt-banner jt-banner--d jt-banner--wide"&gt;
+  &lt;span class="jt-banner__badge"&gt;text&lt;/span&gt;
+  &lt;div class="jt-banner__group"&gt;
+    &lt;div class="jt-banner__desc"&gt;무엇을 배우는지 1줄로 입력하세요&lt;/div&gt;
+    &lt;div class="jt-banner__title"&gt;강의명&lt;/div&gt;
+    &lt;span class="jt-banner__kit jt-banner__kit--pill"&gt;사용 교구 · 교구명&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- ================= 공통 스펙 ================= -->
+      <section class="doc-section">
+        <h2>공통 스펙</h2>
+        <p>모든 유형이 함께 쓰는 값입니다. 실제 사이즈(1x) 기준이며 작업 사이즈(2x)에서는 두 배가 됩니다.</p>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Element</th><th>값 (1x)</th><th>Class / Token</th></tr></thead>
+            <tbody>
+              <tr><td>안전 여백</td><td>16px</td><td><code>--jt-banner-pad</code> · <code>--space-16</code></td></tr>
+              <tr><td>배경</td><td>강의별 단색 · 밝은 배경 #F4F3F0</td><td><code>--jt-banner-bg</code></td></tr>
+              <tr><td>강의명</td><td>TAEBAEK Regular · 행간 135% · 자간 1%</td><td><code>.jt-banner__title</code></td></tr>
+              <tr><td>한 줄 설명</td><td>Pretendard Medium 13px / 18px</td><td><code>.jt-banner__desc</code></td></tr>
+              <tr><td>도구 배지</td><td>Pretendard Medium 11px · 패딩 4 / 6 · 라운드 5 · 글자 #2D2D2D</td><td><code>.jt-banner__badge</code></td></tr>
+              <tr><td>사용 교구 필</td><td>Pretendard Medium 11px · 패딩 4 / 10 · 테두리 1px #2D2D2D · 흰색 배경 · 완전 라운드</td><td><code>.jt-banner__kit--pill</code></td></tr>
+              <tr><td>결과물 이미지 가이드</td><td>B · C · D는 라운드 16 · A는 직각</td><td><code>.jt-banner__image</code></td></tr>
+              <tr><td>가이드 점선</td><td>1px dashed #FF3380</td><td><code>.jt-banner--guides</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Rules</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Item</th><th>Rule</th></tr></thead>
+            <tbody>
+              <tr><td>최소 폰트</td><td>실제 사이즈 기준 11px (작업 사이즈 22px). 그보다 작은 글자는 쓰지 않습니다.</td></tr>
+              <tr><td>정사각형 배너</td><td>267 × 240은 제품 이미지 위주. 이미지를 가장 크게 두고, 글자는 강의명과 도구 배지만 씁니다.</td></tr>
+              <tr><td>정보 우선순위</td><td>강의명 → 결과물 이미지 → 도구 배지 → 한 줄 설명(364 × 190만) → 사용 교구(선택)</td></tr>
+              <tr><td>강의명</td><td>한 줄, 한글 7자 내외. 넘치면 글자 크기 대신 표기를 줄입니다.</td></tr>
+              <tr><td>한 줄 설명</td><td>364 × 190에만 사용. 2~3줄, 줄당 한글 12자 내외. 무엇을 만들거나 배우는지만 씁니다.</td></tr>
+              <tr><td>컬러</td><td>배경은 강의별 단색 · 본문 #2D2D2D · 밝은 배경 #F4F3F0</td></tr>
+              <tr><td>안전 여백</td><td>텍스트와 배지는 16px 안쪽에 배치. 결과물 이미지는 재단선까지 닿아도 됩니다.</td></tr>
+              <tr><td>제외 정보</td><td>강사명, 일정, 판매 상태, 가격은 이미지에 넣지 않습니다.</td></tr>
+              <tr><td>내보내기</td><td>작업 사이즈(2x) PNG</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">분홍 점선 = 이미지 · 배지 위치 가이드 / 안전 여백 · 내보내기 전 가이드 레이어는 숨기거나 실제 이미지로 교체</p>
+      </section>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('guide-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var on = btn.getAttribute('aria-pressed') !== 'true';
+        btn.setAttribute('aria-pressed', String(on));
+        document.querySelectorAll('.jt-banner').forEach(function (el) {
+          el.classList.toggle('jt-banner--guides', on);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

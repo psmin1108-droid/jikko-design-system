@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/card.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Card · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/card.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Card</span>
+      </nav>
+      <h1>Card</h1>
+      <p class="doc-desc">카드 3종 모두 card_img 플레이스홀더 + 텍스트 블록 구조입니다. 카드 자체에는 border · shadow · 배경 · 패딩이 없고 이미지 블록만 배경(bg-surface-subtle)을 가집니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Size</h2>
+        <div class="stage stage--white stage--left stage--top">
+          <div class="stage-item">
+            <article class="jk-card">
+              <a class="jk-card__link" href="#">
+                <span class="jk-card__img" aria-hidden="true"></span>
+                <div class="jk-card__text">
+                  <h3 class="jk-card__title">최대 두 줄까지 입력 가능합니다. 두 줄이 넘어가는 경우, 말 줄임 표시로 나타나게 해주세요. 최대 두 줄까지 입력 가능합니다. 두 줄이 넘어가는 경우, 말 줄임 표시로 나타나게 해주세요. </h3>
+                  <div class="jk-card__meta"><span>초등 전체/중/고/성인</span><span>00000.00.00</span></div>
+                </div>
+              </a>
+            </article>
+            <span class="stage-label">sub_card S · 364 × 308 (img 200)</span>
+          </div>
+          <div class="stage-item">
+            <article class="jk-card jk-card--l">
+              <a class="jk-card__link" href="#">
+                <span class="jk-card__img" aria-hidden="true"></span>
+                <div class="jk-card__text">
+                  <h3 class="jk-card__title">최대 두 줄까지 입력 가능합니다. 두 줄이 넘어가는 경우, 말 줄임 표시로 나타나게 해주세요. 최대 두 줄까지 입력 가능합니다. 두 줄이 넘어가는 경우, 말 줄임 표시로 나타나게 해주세요. </h3>
+                  <div class="jk-card__meta"><span>초등 전체/중/고/성인</span><span>00000.00.00</span></div>
+                </div>
+              </a>
+            </article>
+            <span class="stage-label">sub_card L · 369.33 × 468 (img 360)</span>
+          </div>
+          <div class="stage-item">
+            <article class="jk-card jk-card--service">
+              <a class="jk-card__link" href="#">
+                <span class="jk-card__img" aria-hidden="true"></span>
+                <div class="jk-card__text">
+                  <h3 class="jk-card__title">직코 그라운드</h3>
+                  <p class="jk-card__desc">직코 그라운드 서비스 설명</p>
+                </div>
+              </a>
+            </article>
+            <span class="stage-label">서비스 카드 · 185 × 275 (img 180)</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Type</th><th>Card</th><th>Image</th><th>Gap</th></tr></thead>
+            <tbody>
+              <tr><td>sub_card S</td><td>364 × 308</td><td>364 × 200 · radius 16 · bg-surface-subtle #F7F7F5</td><td>24 / 16 / 6</td></tr>
+              <tr><td>sub_card L</td><td>369.33 × 468</td><td>369.33 × 360 · radius 16 · bg-surface-subtle</td><td>24 / 16 / 6</td></tr>
+              <tr><td>서비스 카드</td><td>185 × 275</td><td>185 × 180 · radius 16 · bg-surface-subtle</td><td>16 / 4</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Grid</th><th>크기</th><th>컬럼</th><th>Gap</th></tr></thead>
+            <tbody>
+              <tr><td>675:14517</td><td>1140 × 308</td><td>3컬럼 · 카드 364</td><td>24px</td></tr>
+              <tr><td>675:14573</td><td>1140 × 468</td><td>3컬럼 · 카드 369.33</td><td>16px ⚠ §3.5는 24 단일 규정</td></tr>
+              <tr><td>675:14635</td><td>788 × 275</td><td>4컬럼 · 카드 185</td><td>16px</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="muted">sub_card 제목 16px SemiBold / line-height 1.5 / tracking -0.32px / 2줄 클램프 + ellipsis (48) · 메타 13px Medium / text-secondary #777772 / gap 6 / 1px × 13px 세로 구분선. 서비스 카드 제목 18px Bold / lh 1.5 / -0.36px · 설명 16px Medium / text-secondary / center 2줄 · 텍스트 블록 160 × 79 (좌우 12.5px 인셋).</p>
+        <div class="callout">Figma에 hover / focus / disabled 상태가 정의되어 있지 않습니다. ⚠ 프레임 이름은 전부 sub_card/hover지만 hover와 구분되는 시각 속성(배경·그림자·transform)이 전혀 없어 default 상태 스펙 자체가 없습니다 — 확인 필요. §6.7의 "no card"와 §3.4의 Card 365 × 391은 이 보드로 무효화 / superseded 됩니다. 18px은 §2.2 타입 스케일에 없는 값입니다.</div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Blog Card</h2>
+        <div class="stage stage--white">
+          <div class="stage-item">
+            <article class="jk-blog-card">
+              <a class="jk-blog-card__link" href="#">
+                <span class="jk-blog-card__thumb"><img src="../assets/img/components/card-blog-thumb.png" width="358" height="200" alt="블로그 카드 썸네일 플레이스홀더 그래픽"></span>
+                <div class="jk-blog-card__body">
+                  <span class="jk-blog-card__chip">카테고리</span>
+                  <h3 class="jk-blog-card__title">카드 제목이 두 줄까지<br>들어가는 영역입니다</h3>
+                  <p class="jk-blog-card__summary">요약문이 두 줄까지 들어가는 영역입니다. 카드 본문 설명을 여기에 작성합니다.</p>
+                  <p class="jk-blog-card__meta">2026.08.18 · 직코 에디터</p>
+                </div>
+              </a>
+            </article>
+            <span class="stage-label">Blog Card · 358 × 419 (thumb 200)</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Part</th><th>Size</th><th>Style</th></tr></thead>
+            <tbody>
+              <tr><td>Card</td><td>358 × 419</td><td>border 1px border-default #E2E2DE · radius 16</td></tr>
+              <tr><td>Thumb</td><td>358 × 200</td><td>Yellow/100 #FFF9E5</td></tr>
+              <tr><td>Body</td><td>-</td><td>padding 24 / 24 / 32 · gap 12</td></tr>
+              <tr><td>Chip</td><td>h 28 · padding 좌우 12</td><td>Yellow/100 #FFF9E5 · radius 100 · 13px Medium / lh 1.4 / Yellow/700 #E79200</td></tr>
+              <tr><td>제목</td><td>-</td><td>20px Bold / lh 1.5 / -2% / text-primary #2D2D2D</td></tr>
+              <tr><td>요약문</td><td>-</td><td>14px Regular / lh 1.5 / -2% / text-secondary #777772 · ellipsis</td></tr>
+              <tr><td>메타</td><td>-</td><td>13px Regular / lh 1.4 / -2% / text-tertiary #9D9D97</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>ProductCard</h2>
+        <p>스토어 상품 카드 — 썸네일/연령칩/특징태그/타이틀/설명/가격</p>
+        <div class="stage stage--white">
+          <div class="stage-item">
+            <article class="jk-product-card">
+              <a class="jk-product-card__link" href="#">
+                <span class="jk-product-card__thumb">
+                  <img class="jk-product-card__deco-circle" src="../assets/img/components/card-product-deco-circle.svg" width="96" height="96" alt="상품 썸네일 플레이스홀더 그래픽">
+                  <span class="jk-product-card__deco-square" aria-hidden="true"></span>
+                  <span class="jk-product-card__age">초등-고</span>
+                </span>
+                <div class="jk-product-card__body">
+                  <div class="jk-product-card__info">
+                    <h3 class="jk-product-card__title">직꼬베이지 IoT 스마트팜 키트</h3>
+                    <p class="jk-product-card__desc">센서·액추에이터·앱 연동까지 한 번에 배우는 스마트팜 실습 키트</p>
+                  </div>
+                  <ul class="jk-product-card__labels">
+                    <li>세트구성</li>
+                    <li>세트구성</li>
+                    <li>+2개</li>
+                  </ul>
+                  <div class="jk-product-card__price">
+                    <span class="jk-product-card__discount">15%</span>
+                    <span class="jk-product-card__sale">127,500원</span>
+                    <del class="jk-product-card__origin">150,000원</del>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <span class="stage-label">ProductCard · 267 × 406 (thumb 240)</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Part</th><th>Size</th><th>Style</th></tr></thead>
+            <tbody>
+              <tr><td>Card</td><td>267 × 406</td><td>-</td></tr>
+              <tr><td>Thumb</td><td>267 × 240</td><td>Yellow/100 #FFF9E5 · radius 16</td></tr>
+              <tr><td>AgeChip</td><td>h 24 · padding 좌우 8 · 좌16 / 상16</td><td>#2D2D2D 75% · radius 8 · 12px Medium / lh 1.5 / white</td></tr>
+              <tr><td>Body</td><td>-</td><td>padding 상하 16 · gap 16</td></tr>
+              <tr><td>타이틀</td><td>-</td><td>18px Bold / lh 1.5 / -2% / text-primary #2D2D2D · ellipsis</td></tr>
+              <tr><td>설명</td><td>-</td><td>14px Regular / lh 1.5 / -2% / text-secondary #777772 · ellipsis · 타이틀과 gap 4</td></tr>
+              <tr><td>특징태그</td><td>h 22 · padding 좌우 8 · gap 6</td><td>bg-surface-subtle #F7F7F5 · radius 4 · 12px Regular / text-secondary</td></tr>
+              <tr><td>가격</td><td>gap 8</td><td>할인율 16px Bold Yellow/700 #E79200 · 판매가 20px ExtraBold / lh 1.4 · 정가 13px Regular line-through text-tertiary #9D9D97</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;!-- sub_card S (L: .jk-card--l) --&gt;
+&lt;article class="jk-card"&gt;
+  &lt;a class="jk-card__link" href="…"&gt;
+    &lt;span class="jk-card__img"&gt;&lt;img src="…" alt="이미지 설명"&gt;&lt;/span&gt;
+    &lt;div class="jk-card__text"&gt;
+      &lt;h3 class="jk-card__title"&gt;제목&lt;/h3&gt;
+      &lt;div class="jk-card__meta"&gt;&lt;span&gt;초등 전체/중/고/성인&lt;/span&gt;&lt;span&gt;00000.00.00&lt;/span&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/article&gt;
+
+&lt;!-- 서비스 카드 --&gt;
+&lt;article class="jk-card jk-card--service"&gt;
+  &lt;a class="jk-card__link" href="…"&gt;
+    &lt;span class="jk-card__img"&gt;&lt;img src="…" alt="이미지 설명"&gt;&lt;/span&gt;
+    &lt;div class="jk-card__text"&gt;
+      &lt;h3 class="jk-card__title"&gt;직코 그라운드&lt;/h3&gt;
+      &lt;p class="jk-card__desc"&gt;직코 그라운드 서비스 설명&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/article&gt;
+
+&lt;!-- Blog Card --&gt;
+&lt;article class="jk-blog-card"&gt;
+  &lt;a class="jk-blog-card__link" href="…"&gt;
+    &lt;span class="jk-blog-card__thumb"&gt;&lt;img src="…" alt="이미지 설명"&gt;&lt;/span&gt;
+    &lt;div class="jk-blog-card__body"&gt;
+      &lt;span class="jk-blog-card__chip"&gt;카테고리&lt;/span&gt;
+      &lt;h3 class="jk-blog-card__title"&gt;제목&lt;/h3&gt;
+      &lt;p class="jk-blog-card__summary"&gt;요약문&lt;/p&gt;
+      &lt;p class="jk-blog-card__meta"&gt;2026.08.18 · 직코 에디터&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/article&gt;
+
+&lt;!-- ProductCard --&gt;
+&lt;article class="jk-product-card"&gt;
+  &lt;a class="jk-product-card__link" href="…"&gt;
+    &lt;span class="jk-product-card__thumb"&gt;
+      &lt;img class="jk-product-card__photo" src="…" alt="상품 이미지 설명"&gt;
+      &lt;span class="jk-product-card__age"&gt;초등-고&lt;/span&gt;
+    &lt;/span&gt;
+    &lt;div class="jk-product-card__body"&gt;
+      &lt;div class="jk-product-card__info"&gt;
+        &lt;h3 class="jk-product-card__title"&gt;상품명&lt;/h3&gt;
+        &lt;p class="jk-product-card__desc"&gt;설명&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;ul class="jk-product-card__labels"&gt;&lt;li&gt;세트구성&lt;/li&gt;&lt;li&gt;+2개&lt;/li&gt;&lt;/ul&gt;
+      &lt;div class="jk-product-card__price"&gt;
+        &lt;span class="jk-product-card__discount"&gt;15%&lt;/span&gt;
+        &lt;span class="jk-product-card__sale"&gt;127,500원&lt;/span&gt;
+        &lt;del class="jk-product-card__origin"&gt;150,000원&lt;/del&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/article&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

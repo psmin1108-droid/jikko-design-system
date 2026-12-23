@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko" data-root="../" data-page="components/textfield.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textfield · JIKKO Design System</title>
+  <link rel="icon" href="../assets/img/logo/logo-ko.svg">
+  <link rel="stylesheet" href="../assets/css/tokens.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/docs.css?v=1797996722">
+  <link rel="stylesheet" href="../assets/css/ui/textfield.css?v=1797996722">
+  <script defer src="../assets/js/site.js?v=1797996722"></script>
+</head>
+<body>
+  <main class="doc">
+    <header class="doc-header">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">Components</a><span aria-hidden="true">›</span><span>Textfield</span>
+      </nav>
+      <h1>Textfield</h1>
+      <p class="doc-desc">Textfield는 사용자로부터 텍스트 입력을 받는 가장 기본적인 UI 요소입니다.</p>
+    </header>
+
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>States</h2>
+        <div class="stage stage--column">
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield" placeholder="학교/기관을 입력해주세요" aria-label="default"><span class="stage-label">default</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield is-focused" placeholder="학교/기관을 입력해주세요" aria-label="focused"><span class="stage-label">focused</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield" placeholder="학교/기관을 입력해주세요" aria-label="selected" value="학교/기관을 입력해주세요"><span class="stage-label">selected</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield" placeholder="학교/기관을 입력해주세요" aria-label="disabled" disabled><span class="stage-label">disabled</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield is-error" placeholder="학교/기관을 입력해주세요" aria-label="error" value="학교/기관을 입력해주세요"><span class="stage-label">error</span></div>
+          <div class="stage-item" style="width:100%;max-width:728px;align-items:flex-start"><input type="text" class="jk-textfield is-positive" placeholder="학교/기관을 입력해주세요" aria-label="positive" value="학교/기관을 입력해주세요"><span class="stage-label">positive</span></div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Message</h2>
+        <div class="stage stage--column">
+          <div class="jk-field">
+            <input type="text" class="jk-textfield is-error" value="학교/기관을 입력해주세요" aria-label="에러 예시" aria-invalid="true" aria-describedby="tf-error">
+            <p class="jk-field__message jk-field__message--error" id="tf-error">에러 메시지</p>
+          </div>
+          <div class="jk-field">
+            <input type="text" class="jk-textfield is-positive" value="학교/기관을 입력해주세요" aria-label="성공 예시" aria-describedby="tf-positive">
+            <p class="jk-field__message jk-field__message--positive" id="tf-positive">성공 메시지</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Spec</h2>
+        <div class="table-wrap">
+          <table class="spec">
+            <thead><tr><th>Property</th><th>Value</th></tr></thead>
+            <tbody>
+            <tr><td>Size</td><td>728 × 48px</td></tr>
+            <tr><td>Padding</td><td>12px 16px</td></tr>
+            <tr><td>Radius</td><td>8px</td></tr>
+            <tr><td>Typography</td><td>Pretendard Regular 16px / 1.5, -2%</td></tr>
+            <tr><td>default</td><td>#FFFFFF · 1px <code>border/default</code> #E2E2DE · #999999</td></tr>
+            <tr><td>focused</td><td>1px #FAE14C · #999999</td></tr>
+            <tr><td>selected</td><td>1px <code>border/default</code> #E2E2DE · #2D2D2D</td></tr>
+            <tr><td>disabled</td><td><code>bg/disabled</code> #EEEEEB · 1px <code>border/default</code> #E2E2DE · <code>text/disabled</code> #CACAC5</td></tr>
+            <tr><td>error</td><td>1px <code>border/error</code> #F26822 · <code>text/primary</code> #2D2D2D</td></tr>
+            <tr><td>positive</td><td>1px <code>border/positive</code> #37B550 · <code>text/primary</code> #2D2D2D</td></tr>
+            <tr><td>Message</td><td>Pretendard Regular 13px / 1.5, -2.5% · <code>text/error</code> #F26822 / <code>text/positive</code> #37B550</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Code</h2>
+        <pre class="code"><code>&lt;input type=&quot;text&quot; class=&quot;jk-textfield&quot; placeholder=&quot;학교/기관을 입력해주세요&quot;&gt;
+&lt;input type=&quot;text&quot; class=&quot;jk-textfield&quot; placeholder=&quot;학교/기관을 입력해주세요&quot; disabled&gt;
+
+&lt;!-- 메시지 --&gt;
+&lt;div class=&quot;jk-field&quot;&gt;
+  &lt;input type=&quot;text&quot; class=&quot;jk-textfield is-error&quot; aria-invalid=&quot;true&quot; aria-describedby=&quot;school-error&quot;&gt;
+  &lt;p class=&quot;jk-field__message jk-field__message--error&quot; id=&quot;school-error&quot;&gt;에러 메시지&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;jk-field&quot;&gt;
+  &lt;input type=&quot;text&quot; class=&quot;jk-textfield is-positive&quot; aria-describedby=&quot;school-ok&quot;&gt;
+  &lt;p class=&quot;jk-field__message jk-field__message--positive&quot; id=&quot;school-ok&quot;&gt;성공 메시지&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

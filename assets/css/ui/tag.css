@@ -1,0 +1,33 @@
+/* JIKKO UI — Tag (Label 칩) · Figma "Component / Tag" 915:18362 */
+.jk-tag {
+  /* 토큰에 없는 Figma 원값 */
+  --jk-tag-yellow: #fff3c8; /* 미매핑 (Yellow/200은 #FFEFC5) */
+  --jk-tag-purple: #e0d4f7; /* 미매핑 (퍼플 스케일 없음) */
+  --jk-tag-pink: #fdcefb;   /* 미매핑 (핑크 스케일 없음) */
+
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 3px 6px 2px;
+  border-radius: var(--radius-4);
+  background: var(--bg-surface-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 14px; font-weight: 700; line-height: 1.5; letter-spacing: -0.28px;
+  text-align: center; white-space: nowrap;
+}
+/* Size */
+.jk-tag--s { padding: 2px 6px 1px; font-size: 11px; letter-spacing: -0.22px; }
+.jk-tag--m { padding: 3px 6px 2px; font-size: 14px; letter-spacing: -0.28px; }
+
+/* Hue */
+.jk-tag--yellow { background: var(--jk-tag-yellow); }
+.jk-tag--blue   { background: var(--blue-100); }
+.jk-tag--green  { background: var(--green-100); }
+.jk-tag--purple { background: var(--jk-tag-purple); }
+.jk-tag--red    { background: var(--red-100); }
+.jk-tag--sky    { background: var(--sky-100); }
+.jk-tag--pink   { background: var(--jk-tag-pink); }
+.jk-tag--gray   { background: var(--bg-surface-subtle); }
+
+/* 칩 행: size s gap 6px / size M gap 8px */
+.jk-tag-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.jk-tag-group--s { gap: 6px; }
